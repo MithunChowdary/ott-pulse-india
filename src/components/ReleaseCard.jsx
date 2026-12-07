@@ -98,20 +98,20 @@ export function ReleaseCard({
         </div>
 
         {/* Bottom Poster Stamp: IMDb & Release Status */}
-        <div className="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between gap-1 text-[11px]">
-          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-black/75 backdrop-blur-sm text-amber-400 font-mono font-bold">
+        <div className="absolute bottom-2 left-2 right-2 sm:bottom-2.5 sm:left-2.5 sm:right-2.5 flex items-center justify-between gap-1.5 text-[10px] sm:text-[11px]">
+          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-black/75 backdrop-blur-sm text-amber-400 font-mono font-bold shrink-0">
             <Star className="w-3 h-3 fill-current" />
             {release.imdbRating}
           </span>
 
-          <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-white/95 text-ink-950 shadow-sm truncate max-w-[140px]">
+          <span className="px-2 py-0.5 rounded-full text-[9px] sm:text-[10px] font-mono font-bold bg-white/95 text-ink-950 shadow-sm truncate min-w-0 max-w-[105px] sm:max-w-[140px]">
             {release.statusBadge}
           </span>
         </div>
       </div>
 
       {/* Card Editorial Metadata */}
-      <div className="p-3.5 sm:p-4 flex flex-col flex-1 justify-between gap-2.5">
+      <div className="p-3 sm:p-4 flex flex-col flex-1 justify-between gap-2.5 min-w-0">
         <div>
           <div className="flex items-center justify-between text-[11px] mb-1">
             <span className="font-mono font-bold text-saffron-600 dark:text-saffron-400 uppercase tracking-wider">
@@ -146,16 +146,17 @@ export function ReleaseCard({
           </div>
         </div>
 
-        <div className="pt-2.5 border-t border-paper-200 dark:border-obsidian-800 flex items-center justify-between text-xs">
-          <div className="flex items-center gap-1.5 text-ink-700 dark:text-paper-200 font-mono font-semibold text-[11px]">
-            <Calendar className="w-3.5 h-3.5 text-saffron-500 shrink-0" />
+        <div className="pt-2.5 border-t border-paper-200 dark:border-obsidian-800 flex items-center justify-between gap-1.5 text-xs min-w-0">
+          <div className="flex items-center gap-1 text-ink-700 dark:text-paper-200 font-mono font-semibold text-[10px] sm:text-[11px] min-w-0 flex-1">
+            <Calendar className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-saffron-500 shrink-0" />
             <span className="truncate">{release.releaseDateFormatted}</span>
           </div>
 
-          <div className="flex items-center gap-1 shrink-0">
+          <div className="flex items-center gap-0.5 sm:gap-1 shrink-0">
             <button
+              type="button"
               onClick={handleShare}
-              className="p-1.5 rounded-full text-ink-400 hover:text-ink-900 dark:hover:text-white hover:bg-paper-100 dark:hover:bg-obsidian-800 transition-all"
+              className="p-1 sm:p-1.5 rounded-full text-ink-400 hover:text-ink-900 dark:hover:text-white hover:bg-paper-100 dark:hover:bg-obsidian-800 transition-all"
               title="Share"
             >
               <Share2 className="w-3.5 h-3.5" />
@@ -166,7 +167,7 @@ export function ReleaseCard({
               target="_blank"
               rel="noopener noreferrer"
               onClick={(e) => e.stopPropagation()}
-              className="p-1.5 rounded-full text-ink-400 hover:text-peacock-600 dark:hover:text-peacock-400 hover:bg-paper-100 dark:hover:bg-obsidian-800 transition-all"
+              className="p-1 sm:p-1.5 rounded-full text-ink-400 hover:text-peacock-600 dark:hover:text-peacock-400 hover:bg-paper-100 dark:hover:bg-obsidian-800 transition-all"
               title={`Open on ${release.platformName}`}
             >
               <ExternalLink className="w-3.5 h-3.5" />

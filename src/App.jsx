@@ -56,7 +56,8 @@ export function App() {
 
   const [watchlist, setWatchlist] = useState(() => {
     try {
-      const saved = localStorage.getItem('ott_watchlist_india_v2');
+      localStorage.removeItem('ott_watchlist_india_v2');
+      const saved = localStorage.getItem('ott_watchlist_india_v3');
       return saved ? JSON.parse(saved) : [];
     } catch {
       return [];
@@ -65,7 +66,7 @@ export function App() {
 
   useEffect(() => {
     try {
-      localStorage.setItem('ott_watchlist_india_v2', JSON.stringify(watchlist));
+      localStorage.setItem('ott_watchlist_india_v3', JSON.stringify(watchlist));
     } catch {}
   }, [watchlist]);
 
