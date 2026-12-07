@@ -34,7 +34,7 @@ A live, daily-updating Indian OTT release tracker and curated discovery magazine
 To stay **100% free** on Netlify or Render Static Sites and avoid per-visitor scraping or rate limits, the site uses a **once-daily static snapshot** architecture:
 
 ```text
-Daily at 6:00 AM IST (GitHub Actions: .github/workflows/daily-ott-sync.yml)
+Daily at 10:00 AM IST (GitHub Actions: .github/workflows/daily-ott-sync.yml)
    │
    ▼
 1. Runs `npm run scrape` (server/liveScraper.js)
@@ -88,7 +88,7 @@ Outputs the static production bundle into `dist/`.
 2. Connect the repository to **Netlify** (`netlify.toml` is pre-configured) or **Render (Static Site)**:
    - **Build Command:** `npm run build`
    - **Publish Directory:** `dist`
-3. Trigger **Daily Live OTT Releases Sync** once from the GitHub **Actions** tab (or wait until 6:00 AM IST) to verify automated updates.
+3. Trigger **Daily Live OTT Releases Sync** once from the GitHub **Actions** tab (or wait until 10:00 AM IST) to verify automated updates.
 
 ---
 
@@ -96,7 +96,7 @@ Outputs the static production bundle into `dist/`.
 
 ```text
 ├── .github/workflows/
-│   └── daily-ott-sync.yml        # GitHub Actions daily 6:00 AM IST scraper job
+│   └── daily-ott-sync.yml        # GitHub Actions daily 10:00 AM IST scraper job
 ├── public/
 │   └── live-releases.json        # Daily scraped OTT snapshot served statically
 ├── server/

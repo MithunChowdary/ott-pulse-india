@@ -292,7 +292,7 @@ export function App() {
           </div>
           <div className="flex items-center gap-1.5 text-[11px] font-mono text-ink-500 dark:text-paper-300">
             <Clock className="w-3.5 h-3.5 text-saffron-500" />
-            <span>Auto-syncs once daily at 6:00 AM IST</span>
+            <span>Auto-syncs once daily at 10:00 AM IST</span>
           </div>
         </div>
 
