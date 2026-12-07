@@ -1,0 +1,39 @@
+name: Daily Live OTT Releases Sync
+
+on:
+  schedule:
+    # Runs every day at 06:00 AM IST (00:30 UTC)
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-ott:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run live OTT scraper
+        run: npm run scrape
+
+      - name: Commit updated live releases
+        run: |
+          git config user.name "ott-pulse-bot"
+          git config user.email "bot@ottpulse.local"
+          git add public/live-releases.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: daily live OTT releases update"
+            git push
+          fi
+
