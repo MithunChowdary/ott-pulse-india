@@ -121,13 +121,7 @@ export function App() {
             updatedAt: data.updatedAt,
             sources: data.sources || ['123telugu', 'OTTAlert', 'JustWatch India', 'IMDb']
           });
-          setWatchlist((prev) => {
-            const validSaved = prev.filter(id => validIds.has(id));
-            if (validSaved.length === 0 && freshReleases.length >= 2) {
-              return freshReleases.slice(0, 2).map(r => r.id);
-            }
-            return validSaved;
-          });
+          setWatchlist((prev) => prev.filter(id => validIds.has(id)));
         }
       } catch (err) {
         console.error('Failed to load daily releases snapshot:', err);
