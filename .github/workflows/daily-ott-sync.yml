@@ -2,8 +2,8 @@ name: Daily Live OTT Releases Sync
 
 on:
   schedule:
-    # Runs every day at 10:00 AM IST (04:30 UTC)
-    - cron: '30 4 * * *'
+    # Runs every day at 12:00 PM IST (06:30 UTC)
+    - cron: '30 6 * * *'
   workflow_dispatch:
 
 permissions:
