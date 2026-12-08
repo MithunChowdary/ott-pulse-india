@@ -110,11 +110,23 @@ export function App() {
     }
 
     async function loadDailyReleases() {
+      const RAW_GITHUB_URL = 'https://raw.githubusercontent.com/MithunChowdary/ott-pulse-india/main/public/live-releases.json';
       try {
-        // Serves static cached daily JSON (0 backend scraping requests per visitor!)
-        const res = await fetch('/live-releases.json');
-        const data = await res.json();
-        if (mounted && Array.isArray(data.releases)) {
+        // Fetch both GitHub raw CDN (updates automatically without redeploying!) and local static fallback
+        const results = await Promise.allSettled([
+          fetch(RAW_GITHUB_URL).then(r => (r.ok ? r.json() : null)),
+          fetch('/live-releases.json', { cache: 'no-cache' }).then(r => (r.ok ? r.json() : null))
+        ]);
+
+        const candidates = results
+          .filter(r => r.status === 'fulfilled' && r.value && Array.isArray(r.value.releases))
+          .map(r => r.value);
+
+        // Pick whichever snapshot has the newest updatedAt timestamp
+        candidates.sort((a, b) => new Date(b.updatedAt || 0) - new Date(a.updatedAt || 0));
+        const data = candidates[0];
+
+        if (mounted && data && Array.isArray(data.releases)) {
           const freshReleases = data.releases.map(recomputeClientTiming);
           const validIds = new Set(freshReleases.map(r => r.id));
           setReleases(freshReleases);
