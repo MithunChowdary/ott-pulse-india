@@ -2,9 +2,21 @@ name: Daily Live OTT Releases Sync
 
 on:
   schedule:
-    # Runs every day at 12:00 PM IST (06:30 UTC)
-    - cron: '30 6 * * *'
+    # Staggered off-peak morning slots (avoiding :00 and :30 global spikes)
+    # 04:17 UTC (9:47 AM IST), 04:47 UTC (10:17 AM IST), 05:23 UTC (10:53 AM IST)
+    - cron: '17 4 * * *'
+    - cron: '47 4 * * *'
+    - cron: '23 5 * * *'
   workflow_dispatch:
+    inputs:
+      force:
+        description: 'Force scrape even if already synced today (IST)'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
 
 permissions:
   contents: write
@@ -16,18 +28,36 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Check if already synced today (IST)
+        id: check_sync
+        run: |
+          TODAY_IST=$(TZ='Asia/Kolkata' date +%Y-%m-%d)
+          LAST_SYNC=$(node -e "const fs=require('fs'); try { const d=JSON.parse(fs.readFileSync('public/live-releases.json','utf8')); console.log(d.todayIST || ''); } catch { console.log(''); }")
+          echo "Today IST: $TODAY_IST | Last Synced: $LAST_SYNC"
+          if [ "$LAST_SYNC" = "$TODAY_IST" ] && [ "${{ github.event.inputs.force }}" != "true" ]; then
+            echo "Already synced today ($TODAY_IST). Skipping to avoid duplicate deployments."
+            echo "should_run=false" >> $GITHUB_OUTPUT
+          else
+            echo "should_run=true" >> $GITHUB_OUTPUT
+          fi
+
       - name: Setup Node.js
+        if: steps.check_sync.outputs.should_run == 'true'
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
+          cache: 'npm'
 
       - name: Install dependencies
+        if: steps.check_sync.outputs.should_run == 'true'
         run: npm ci
 
       - name: Run live OTT scraper
+        if: steps.check_sync.outputs.should_run == 'true'
         run: npm run scrape
 
       - name: Commit updated live releases
+        if: steps.check_sync.outputs.should_run == 'true'
         run: |
           git config user.name "ott-pulse-bot"
           git config user.email "bot@ottpulse.local"
@@ -36,4 +66,3 @@ jobs:
             git commit -m "chore: daily live OTT releases update"
             git push
           fi
-
