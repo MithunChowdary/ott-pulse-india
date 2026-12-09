@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T14:36:07.473Z",
-  "todayIST": "2026-12-08",
+  "updatedAt": "2026-12-09T03:01:42.947Z",
+  "todayIST": "2026-12-09",
   "count": 92,
   "sources": [
     "123telugu.com",
@@ -9,48 +9,6 @@
     "IMDb"
   ],
   "releases": [
-    {
-      "id": "ott-series-onlymurdersinthebuilding",
-      "title": "Only Murders in the Building Season 6",
-      "type": "Series",
-      "primaryLanguage": "English",
-      "audioLanguages": [
-        "English"
-      ],
-      "hasSubtitles": true,
-      "platform": "hotstar",
-      "platformName": "JioHotstar",
-      "releaseDate": "2026-12-08",
-      "releaseDateFormatted": "Today (7 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
-      "genre": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": 8,
-      "certification": "UA16+",
-      "duration": "35m",
-      "director": "Adam Shankman, Shari Springer Berman",
-      "cast": [
-        "Steve Martin",
-        "Martin Short",
-        "Selena Gomez",
-        "Amy Ryan"
-      ],
-      "synopsis": "Steve Martin, Martin Short and Selena Gomez head to London for the new season, which is being promoted as Only Murders in London. It premieres on Hulu in the US and on Disney+ in other countries on December 8. The Indian platform has not been confirmed in the reports we checked, so check JioHotstar that week.",
-      "poster": "https://images.justwatch.com/poster/358081280/s718/only-murders-in-the-building.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/335510971/s1440/only-murders-in-the-building.jpg",
-      "trailerYoutubeId": "reijvQC2j3I",
-      "watchUrl": "https://www.hotstar.com/in/1260067364",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Laugh Riot",
-      "source": "ottalert"
-    },
     {
       "id": "ott-series-maxtonhall",
       "title": "Maxton Hall",
@@ -69,11 +27,11 @@
       "platform": "prime",
       "platformName": "Prime Video",
       "releaseDate": "2026-12-09",
-      "releaseDateFormatted": "In 1 Day (8 Dec)",
+      "releaseDateFormatted": "Today (8 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 1 Day",
+      "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 24,
+      "countdownHours": 6,
       "genre": [
         "Drama",
         "Romance"
@@ -109,11 +67,11 @@
       "platform": "netflix",
       "platformName": "Netflix",
       "releaseDate": "2026-12-09",
-      "releaseDateFormatted": "In 1 Day (8 Dec)",
+      "releaseDateFormatted": "Today (8 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 1 Day",
+      "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 24,
+      "countdownHours": 6,
       "genre": [
         "Drama"
       ],
@@ -148,11 +106,11 @@
       "platform": "netflix",
       "platformName": "Netflix",
       "releaseDate": "2026-12-10",
-      "releaseDateFormatted": "In 2 Days (9 Dec)",
+      "releaseDateFormatted": "In 1 Day (9 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 2 Days",
-      "badgeColor": "bg-amber-500/20 text-amber-300 border-amber-500/40",
-      "countdownHours": 48,
+      "statusBadge": "Drops in 1 Day",
+      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+      "countdownHours": 24,
       "genre": [
         "Crime",
         "Horror",
@@ -188,11 +146,11 @@
       "platform": "netflix",
       "platformName": "Netflix",
       "releaseDate": "2026-12-10",
-      "releaseDateFormatted": "In 2 Days (9 Dec)",
+      "releaseDateFormatted": "In 1 Day (9 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 2 Days",
-      "badgeColor": "bg-amber-500/20 text-amber-300 border-amber-500/40",
-      "countdownHours": 48,
+      "statusBadge": "Drops in 1 Day",
+      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+      "countdownHours": 24,
       "genre": [
         "Crime",
         "Drama",
@@ -232,11 +190,11 @@
       "platform": "hotstar",
       "platformName": "JioHotstar",
       "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "In 3 Days (10 Dec)",
+      "releaseDateFormatted": "In 2 Days (10 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 3 Days",
+      "statusBadge": "Drops in 2 Days",
       "badgeColor": "bg-amber-500/20 text-amber-300 border-amber-500/40",
-      "countdownHours": 72,
+      "countdownHours": 48,
       "genre": [
         "Action & Adventure",
         "Crime",
@@ -261,6 +219,46 @@
       "source": "123telugu"
     },
     {
+      "id": "ott-movie-prahaar",
+      "title": "Prahaar",
+      "type": "Movie",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-12-11",
+      "releaseDateFormatted": "In 2 Days (10 Dec)",
+      "timing": "next_day",
+      "statusBadge": "Drops in 2 Days",
+      "badgeColor": "bg-amber-500/20 text-amber-300 border-amber-500/40",
+      "countdownHours": 48,
+      "genre": [
+        "Crime",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": 8.5,
+      "certification": "UA16+",
+      "duration": "2h 21m",
+      "director": "Avinash Arun",
+      "cast": [
+        "Wamiqa Gabbi",
+        "Jaideep Ahlawat"
+      ],
+      "synopsis": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
+      "poster": "https://images.justwatch.com/poster/350092131/s718/prahaar.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/355390418/s1440/prahaar.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://in.bookmyshow.com/movies/mumbai/prahaar/ET00502504",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Mind-Bender",
+      "source": "123telugu"
+    },
+    {
       "id": "ott-series-drhassan",
       "title": "Dr. Hassan",
       "type": "Series",
@@ -274,11 +272,11 @@
       "platform": "hotstar",
       "platformName": "JioHotstar",
       "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "In 3 Days (10 Dec)",
+      "releaseDateFormatted": "In 2 Days (10 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 3 Days",
+      "statusBadge": "Drops in 2 Days",
       "badgeColor": "bg-amber-500/20 text-amber-300 border-amber-500/40",
-      "countdownHours": 72,
+      "countdownHours": 48,
       "genre": [
         "Web Series"
       ],
@@ -321,7 +319,7 @@
       "timing": "next_week",
       "statusBadge": "Coming Soon",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 216,
+      "countdownHours": 192,
       "genre": [
         "Comedy",
         "Drama",
@@ -363,7 +361,7 @@
       "timing": "next_week",
       "statusBadge": "Coming Soon",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 216,
+      "countdownHours": 192,
       "genre": [
         "Action & Adventure",
         "Crime",
@@ -403,7 +401,7 @@
       "timing": "next_week",
       "statusBadge": "Coming Soon",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 216,
+      "countdownHours": 192,
       "genre": [
         "Drama",
         "Kids & Family",
@@ -445,7 +443,7 @@
       "timing": "next_week",
       "statusBadge": "Coming Soon",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 240,
+      "countdownHours": 216,
       "genre": [
         "Web Series"
       ],
@@ -483,7 +481,7 @@
       "timing": "upcoming_series",
       "statusBadge": "Upcoming Series",
       "badgeColor": "bg-purple-500/20 text-purple-300 border-purple-500/30",
-      "countdownHours": 912,
+      "countdownHours": 888,
       "genre": [
         "Mystery & Thriller",
         "Science-Fiction"
@@ -505,6 +503,48 @@
       "isDailyPick": false,
       "mood": "Mind-Bender",
       "source": "123telugu"
+    },
+    {
+      "id": "ott-series-onlymurdersinthebuilding",
+      "title": "Only Murders in the Building Season 6",
+      "type": "Series",
+      "primaryLanguage": "English",
+      "audioLanguages": [
+        "English"
+      ],
+      "hasSubtitles": true,
+      "platform": "hotstar",
+      "platformName": "JioHotstar",
+      "releaseDate": "2026-12-08",
+      "releaseDateFormatted": "Just Out (7 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": 8,
+      "certification": "UA16+",
+      "duration": "35m",
+      "director": "Adam Shankman, Shari Springer Berman",
+      "cast": [
+        "Steve Martin",
+        "Martin Short",
+        "Selena Gomez",
+        "Amy Ryan"
+      ],
+      "synopsis": "Steve Martin, Martin Short and Selena Gomez head to London for the new season, which is being promoted as Only Murders in London. It premieres on Hulu in the US and on Disney+ in other countries on December 8. The Indian platform has not been confirmed in the reports we checked, so check JioHotstar that week.",
+      "poster": "https://images.justwatch.com/poster/358081280/s718/only-murders-in-the-building.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/335510971/s1440/only-murders-in-the-building.jpg",
+      "trailerYoutubeId": "reijvQC2j3I",
+      "watchUrl": "https://www.hotstar.com/in/1260067364",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Laugh Riot",
+      "source": "ottalert"
     },
     {
       "id": "ott-movie-scene",
@@ -578,7 +618,7 @@
         "Comedy",
         "Drama"
       ],
-      "imdbRating": 6.8,
+      "imdbRating": 6.7,
       "certification": "UA16+",
       "duration": "2h 24m",
       "director": "Sundar C",
@@ -743,7 +783,7 @@
         "Drama",
         "Romance"
       ],
-      "imdbRating": 4.3,
+      "imdbRating": 4.4,
       "certification": "UA16+",
       "duration": "35m",
       "director": "Arif Ali",
@@ -784,7 +824,7 @@
         "Drama",
         "Mystery & Thriller"
       ],
-      "imdbRating": 7.5,
+      "imdbRating": 7.4,
       "certification": "U/A 13+",
       "duration": "2h 3m",
       "director": "Priya Aven",
@@ -797,7 +837,7 @@
       "backdrop": "https://images.justwatch.com/poster/357575204/s718/dalimb.jpg",
       "trailerYoutubeId": null,
       "watchUrl": "https://www.zee5.com/movies/details/dalimb/0-0-1z51109024",
-      "isMustWatch": true,
+      "isMustWatch": false,
       "isDailyPick": true,
       "mood": "Mind-Bender",
       "source": "123telugu"
@@ -952,8 +992,8 @@
       "duration": "28m",
       "director": "Featured Crew",
       "cast": [
-        "Pranali Singh Rathore",
-        "Kashish Kapoor"
+        "Renée Arora",
+        "Pranali Singh Rathore"
       ],
       "synopsis": "Twins Anuj and Aditya Kalra are seen as rebel and reliable. When a friend dies, Anuj takes blame for Aditya's crime and is jailed. Two years later he returns to silence, a lost love now with his brother, and a town that calls him criminal.",
       "poster": "https://images.justwatch.com/poster/358357323/s718/kiska-kasoor.jpg",
@@ -977,10 +1017,10 @@
       "platform": "netflix",
       "platformName": "Netflix",
       "releaseDate": "2026-12-01",
-      "releaseDateFormatted": "Just Out (30 Nov)",
+      "releaseDateFormatted": "30 Nov 2026",
       "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
       "countdownHours": 0,
       "genre": [
         "Crime",
@@ -1331,7 +1371,7 @@
         "Drama",
         "Romance"
       ],
-      "imdbRating": 7.2,
+      "imdbRating": 7.3,
       "certification": "U/A 13+",
       "duration": "23m",
       "director": "Featured Crew",
@@ -2459,7 +2499,7 @@
         "Drama",
         "Mystery & Thriller"
       ],
-      "imdbRating": 5.5,
+      "imdbRating": 5.4,
       "certification": "UA16+",
       "duration": "2h 46m",
       "director": "Dev",
@@ -2886,7 +2926,7 @@
         "Drama",
         "Mystery & Thriller"
       ],
-      "imdbRating": 7.5,
+      "imdbRating": 7.4,
       "certification": "UA16+",
       "duration": "2h 28m",
       "director": "Abhishek Pathak",
@@ -2901,7 +2941,7 @@
       "backdrop": "https://images.justwatch.com/backdrop/355141632/s1440/drishyam-the-conclusion.jpg",
       "trailerYoutubeId": null,
       "watchUrl": "https://www.netflix.com/title/83074116",
-      "isMustWatch": true,
+      "isMustWatch": false,
       "isDailyPick": true,
       "mood": "Mind-Bender",
       "source": "justwatch"
@@ -2945,6 +2985,46 @@
       "isMustWatch": false,
       "isDailyPick": true,
       "mood": "Mind-Bender",
+      "source": "justwatch"
+    },
+    {
+      "id": "ott-series-shayadyahihaipyaar",
+      "title": "Shayad Yahi Hai Pyaar",
+      "type": "Series",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "hotstar",
+      "platformName": "JioHotstar",
+      "releaseDate": "2026-09-28",
+      "releaseDateFormatted": "27 Sept 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": 8.9,
+      "certification": "U/A 13+",
+      "duration": "27m",
+      "director": "Featured Crew",
+      "cast": [
+        "Rakesh Kumar",
+        "Aditi Sharma"
+      ],
+      "synopsis": "Follows a woman who falls in love with a man a decade younger than her, navigating societal reactions and their relationship.",
+      "poster": "https://images.justwatch.com/poster/355012204/s718/shayad-yahi-hai-pyaar.jpg",
+      "backdrop": "https://images.justwatch.com/poster/355012204/s718/shayad-yahi-hai-pyaar.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.hotstar.com/in/1641035623",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Laugh Riot",
       "source": "justwatch"
     },
     {
@@ -3166,47 +3246,6 @@
       "source": "justwatch"
     },
     {
-      "id": "ott-movie-theparadise",
-      "title": "The Paradise",
-      "type": "Movie",
-      "primaryLanguage": "Hindi",
-      "audioLanguages": [
-        "Hindi"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-09-23",
-      "releaseDateFormatted": "22 Sept 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Action & Adventure",
-        "Drama"
-      ],
-      "imdbRating": 7.5,
-      "certification": "A",
-      "duration": "2h 50m",
-      "director": "Srikanth Odela",
-      "cast": [
-        "Nani",
-        "Sonali Kulkarni",
-        "Mohan Babu",
-        "Raghav Juyal"
-      ],
-      "synopsis": "In 1980s Secunderabad, a marginalized tribe battles discrimination and fights for citizenship under an unexpected leader's guidance, challenging systemic oppression.",
-      "poster": "https://images.justwatch.com/poster/354818331/s718/the-paradise-2026.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/354703151/s1440/the-paradise-2026.jpg",
-      "trailerYoutubeId": "NkZFnpDhdCk",
-      "watchUrl": "https://www.netflix.com/title/82134615",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Adrenaline Rush",
-      "source": "justwatch"
-    },
-    {
       "id": "ott-movie-happyjourney",
       "title": "Happy Journey",
       "type": "Movie",
@@ -3314,7 +3353,7 @@
         "Comedy",
         "Drama"
       ],
-      "imdbRating": 6.6,
+      "imdbRating": 6.5,
       "certification": "A",
       "duration": "2h 25m",
       "director": "Kunal Kemmu",
@@ -3890,54 +3929,6 @@
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Adrenaline Rush",
-      "source": "justwatch"
-    },
-    {
-      "id": "ott-series-sterlingpoint",
-      "title": "Sterling Point",
-      "type": "Series",
-      "primaryLanguage": "English",
-      "audioLanguages": [
-        "English",
-        "Hindi",
-        "Japanese",
-        "Kannada",
-        "Malayalam",
-        "Tamil",
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-08-05",
-      "releaseDateFormatted": "4 Aug 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Drama",
-        "Mystery & Thriller",
-        "Romance"
-      ],
-      "imdbRating": 7.4,
-      "certification": "U/A 13+",
-      "duration": "48m",
-      "director": "Megan Park, Andrew Ahn",
-      "cast": [
-        "Ella Rubin",
-        "Amélie Hoeferle",
-        "Bo Bragason",
-        "Jacob Whiteduck-Lavoie"
-      ],
-      "synopsis": "After discovering she's inherited a remote island in Canada from the estranged grandfather she was never allowed to meet, 17-year-old Annie Jacobson decides to investigate, pulling her into a world of buried secrets, unexpected sisterhood, and the complicated family history she was never meant to find.",
-      "poster": "https://images.justwatch.com/poster/347373626/s718/sterling-point.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/347274318/s1440/sterling-point.jpg",
-      "trailerYoutubeId": "bwwF3TuJQME",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c93c6f76-4d62-4965-95f7-887e061c13a8",
-      "isMustWatch": false,
-      "isDailyPick": true,
-      "mood": "Mind-Bender",
       "source": "justwatch"
     }
   ]
