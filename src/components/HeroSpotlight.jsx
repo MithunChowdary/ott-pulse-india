@@ -8,11 +8,9 @@ import {
   ExternalLink,
   ChevronLeft,
   ChevronRight,
-  Flame,
   Volume2,
   ArrowUpRight
 } from 'lucide-react';
-import { getPlatformMeta } from '../data/platformsData';
 
 export function HeroSpotlight({ 
   featuredReleases, 
@@ -34,8 +32,8 @@ export function HeroSpotlight({
   if (!featuredReleases || featuredReleases.length === 0) return null;
 
   const current = featuredReleases[currentIndex] || featuredReleases[0];
-  const platform = getPlatformMeta(current.platform);
   const isBookmarked = watchlist.includes(current.id);
+  const isDroppingSoon = current.timing === 'next_day';
 
   const handlePrev = () => {
     setCurrentIndex((prev) => (prev === 0 ? featuredReleases.length - 1 : prev - 1));
@@ -46,100 +44,96 @@ export function HeroSpotlight({
   };
 
   return (
-    <section className="relative rounded-[2rem] bg-white dark:bg-obsidian-900 border border-paper-200 dark:border-obsidian-800 shadow-xl shadow-ink-950/5 dark:shadow-black/40 overflow-hidden mb-10">
-      <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+    <section className="relative rounded-2xl bg-mono-900 border border-mono-700/80 overflow-hidden h-full flex flex-col justify-between">
+      <div className="grid grid-cols-1 md:grid-cols-12 items-stretch h-full">
         
-        {/* Left Editorial Column */}
-        <div className="lg:col-span-7 p-6 sm:p-10 lg:p-12 flex flex-col justify-between gap-6 order-2 lg:order-1">
+        {/* Left Monochrome Content Column */}
+        <div className="md:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-5 order-2 md:order-1">
           <div className="space-y-4">
-            {/* Editorial Tags */}
             <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-mono font-bold uppercase tracking-wider bg-saffron-500 text-white">
-                <Flame className="w-3.5 h-3.5" /> Spotlight #{currentIndex + 1}
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-mono font-semibold uppercase tracking-wider bg-white text-black">
+                {isDroppingSoon && (
+                  <span className="relative flex h-2 w-2">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75" />
+                    <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-600" />
+                  </span>
+                )}
+                Spotlight #{currentIndex + 1}
               </span>
 
-              <span 
-                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold text-white shadow-sm"
-                style={{ backgroundColor: platform.color === '#FFFFFF' ? '#18181B' : platform.color }}
-              >
+              <span className="px-3 py-1 rounded-full text-[11px] font-mono font-semibold bg-mono-800 text-zinc-200 border border-mono-700">
                 {current.platformName}
               </span>
 
-              <span className="px-3 py-1 rounded-full text-[11px] font-mono font-semibold bg-paper-100 dark:bg-obsidian-800 text-ink-700 dark:text-paper-200 border border-paper-200 dark:border-obsidian-800 flex items-center gap-1.5">
-                <Calendar className="w-3 h-3 text-saffron-500" />
+              <span className="px-3 py-1 rounded-full text-[11px] font-mono bg-mono-950 text-zinc-300 border border-mono-800 flex items-center gap-1.5">
+                <Calendar className="w-3 h-3 text-zinc-400" />
                 {current.releaseDateFormatted}
               </span>
             </div>
 
-            {/* Big Serif Headline */}
-            <h1 className="font-display font-black text-3xl sm:text-5xl text-ink-950 dark:text-paper-50 tracking-tight leading-[1.08]">
+            <h1 className="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight leading-[1.1]">
               {current.title}
             </h1>
 
-            {/* Specs Row */}
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-mono text-ink-500 dark:text-paper-300">
-              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-amber-500/15 text-amber-700 dark:text-amber-300 font-bold">
-                <Star className="w-3.5 h-3.5 fill-current" />
-                {current.imdbRating} IMDb
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs font-mono text-zinc-400">
+              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-mono-950 border border-mono-800 text-amber-400 font-semibold">
+                <Star className="w-3 h-3 fill-current" />
+                {current.imdbRating}
               </span>
-              <span className="px-2 py-0.5 rounded bg-paper-100 dark:bg-obsidian-800 font-semibold text-ink-700 dark:text-paper-200">
-                {current.primaryLanguage}
-              </span>
+              <span className="text-white font-semibold">{current.primaryLanguage}</span>
               <span>•</span>
               <span>{current.type}</span>
               <span>•</span>
               <span>{current.duration}</span>
-              <span>•</span>
-              <span>{current.certification}</span>
             </div>
 
-            {/* Synopsis */}
-            <p className="text-sm sm:text-base text-ink-700 dark:text-paper-200/90 leading-relaxed line-clamp-3">
+            <p className="text-sm text-zinc-300 leading-relaxed line-clamp-3">
               {current.synopsis}
             </p>
 
-            {/* Cast & Dubbed Audio */}
-            <div className="space-y-1.5 pt-1 text-xs text-ink-500 dark:text-paper-300">
+            <div className="space-y-1 text-xs text-zinc-400">
               {current.cast?.length > 0 && (
-                <p>
-                  <span className="font-bold text-ink-900 dark:text-paper-100">Starring: </span>
+                <p className="truncate">
+                  <span className="text-zinc-200 font-semibold">Cast: </span>
                   {current.cast.join(', ')}
                 </p>
               )}
               <p className="flex items-center gap-1.5">
-                <Volume2 className="w-3.5 h-3.5 text-peacock-600 dark:text-peacock-400 shrink-0" />
-                <span>Audio: <strong className="text-ink-900 dark:text-paper-100">{current.audioLanguages.join(', ')}</strong></span>
+                <Volume2 className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
+                <span className="truncate">Audio: <strong className="text-zinc-200">{current.audioLanguages.join(', ')}</strong></span>
               </p>
             </div>
           </div>
 
-          {/* Action Buttons */}
-          <div className="flex flex-wrap items-center gap-3 pt-2 border-t border-paper-200 dark:border-obsidian-800">
+          <div className="flex flex-wrap items-center gap-2.5 pt-4 border-t border-mono-800">
             <button
+              type="button"
               onClick={() => onOpenTrailer(current)}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-bold text-sm bg-saffron-500 hover:bg-saffron-600 text-white shadow-lg shadow-saffron-500/25 hover:-translate-y-0.5 transition-all"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full font-bold text-xs sm:text-sm bg-white hover:bg-zinc-200 text-black transition-all"
             >
-              <Play className="w-4 h-4 fill-white" />
+              <Play className="w-3.5 h-3.5 fill-black" />
               Watch Trailer
             </button>
 
             <button
+              type="button"
               onClick={() => onSelectRelease(current)}
-              className="inline-flex items-center gap-1.5 px-5 py-3 rounded-full font-bold text-sm bg-paper-100 dark:bg-obsidian-800 hover:bg-paper-200 dark:hover:bg-obsidian-850 text-ink-900 dark:text-paper-100 transition-all"
+              className="inline-flex items-center gap-1 px-4 py-2.5 rounded-full font-semibold text-xs sm:text-sm bg-mono-800 hover:bg-mono-700 text-white border border-mono-700 transition-all"
             >
-              <span>Full Details</span>
-              <ArrowUpRight className="w-4 h-4" />
+              <span>Details</span>
+              <ArrowUpRight className="w-3.5 h-3.5" />
             </button>
 
             <button
+              type="button"
               onClick={() => toggleWatchlist(current.id)}
-              className={`inline-flex items-center gap-1.5 px-4 py-3 rounded-full font-semibold text-sm border transition-all ${
+              className={`inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full font-semibold text-xs sm:text-sm border transition-all ${
                 isBookmarked
-                  ? 'bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/40'
-                  : 'bg-white dark:bg-obsidian-900 text-ink-700 dark:text-paper-200 border-paper-200 dark:border-obsidian-800 hover:border-saffron-500/50'
+                  ? 'bg-white text-black border-white'
+                  : 'bg-mono-950 text-zinc-300 border-mono-700 hover:border-white/50'
               }`}
             >
-              {isBookmarked ? <BookmarkCheck className="w-4 h-4 fill-current" /> : <Bookmark className="w-4 h-4" />}
+              {isBookmarked ? <BookmarkCheck className="w-3.5 h-3.5 fill-current" /> : <Bookmark className="w-3.5 h-3.5" />}
               <span>{isBookmarked ? 'Saved' : 'Save'}</span>
             </button>
 
@@ -147,29 +141,26 @@ export function HeroSpotlight({
               href={current.watchUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="ml-auto hidden sm:inline-flex items-center gap-1 text-xs font-bold text-peacock-600 dark:text-peacock-400 hover:underline"
+              className="ml-auto hidden sm:inline-flex items-center gap-1 text-xs font-mono text-zinc-400 hover:text-white transition-colors"
             >
-              <span>Open {current.platformName}</span>
-              <ExternalLink className="w-3.5 h-3.5" />
+              <span>{current.platformName}</span>
+              <ExternalLink className="w-3 h-3" />
             </a>
           </div>
         </div>
 
-        {/* Right Framed Poster Showcase */}
-        <div className="lg:col-span-5 relative bg-ink-950 p-6 sm:p-8 flex flex-col items-center justify-center gap-5 order-1 lg:order-2 overflow-hidden">
-          {/* Ambient Blurred Backdrop */}
+        {/* Right Poster Showcase */}
+        <div className="md:col-span-5 relative bg-mono-950 p-5 sm:p-6 flex flex-col items-center justify-center gap-4 order-1 md:order-2 overflow-hidden border-b md:border-b-0 md:border-l border-mono-800">
           <img
             src={current.backdrop || current.poster}
             alt=""
             referrerPolicy="no-referrer"
-            className="absolute inset-0 w-full h-full object-cover opacity-35 blur-2xl scale-125 pointer-events-none"
+            className="absolute inset-0 w-full h-full object-cover opacity-20 grayscale blur-2xl scale-125 pointer-events-none"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-ink-950/90 via-ink-950/40 to-ink-950/50" />
 
-          {/* Framed 2:3 Vertical Poster */}
           <div 
             onClick={() => onSelectRelease(current)}
-            className="relative z-10 w-48 sm:w-56 aspect-[2/3] rounded-2xl overflow-hidden shadow-2xl ring-1 ring-white/20 cursor-pointer group"
+            className="relative z-10 w-40 sm:w-44 aspect-[2/3] rounded-xl overflow-hidden shadow-2xl ring-1 ring-white/15 cursor-pointer group"
           >
             <img
               src={current.poster}
@@ -177,36 +168,38 @@ export function HeroSpotlight({
               referrerPolicy="no-referrer"
               onError={(e) => {
                 e.currentTarget.onerror = null;
-                e.currentTarget.src = `https://placehold.co/600x900/18181b/faf7f0?text=${encodeURIComponent(current.title)}`;
+                e.currentTarget.src = `https://placehold.co/600x900/111113/fafafa?text=${encodeURIComponent(current.title)}`;
               }}
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
             />
-            <div className="absolute top-3 left-3">
-              <span className="px-2.5 py-1 rounded-full text-[10px] font-mono font-bold bg-black/75 text-white backdrop-blur-md border border-white/15">
+            <div className="absolute top-2.5 left-2.5">
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold bg-black/80 text-white backdrop-blur-md border border-white/15">
+                {isDroppingSoon && <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />}
                 {current.statusBadge}
               </span>
             </div>
           </div>
 
-          {/* Thumbnail Selector Rail + Arrows */}
-          <div className="relative z-10 flex items-center gap-2 w-full justify-center">
+          <div className="relative z-10 flex items-center gap-1.5 w-full justify-center">
             <button
+              type="button"
               onClick={handlePrev}
-              className="p-2 rounded-full bg-white/10 hover:bg-white/20 text-white backdrop-blur transition-all"
+              className="p-1.5 rounded-full bg-mono-900 hover:bg-mono-800 text-zinc-300 border border-mono-700 transition-all"
               aria-label="Previous spotlight"
             >
-              <ChevronLeft className="w-4 h-4" />
+              <ChevronLeft className="w-3.5 h-3.5" />
             </button>
 
-            <div className="flex items-center gap-2 overflow-x-auto py-1 px-1 scrollbar-none">
+            <div className="flex items-center gap-1.5 overflow-x-auto py-1 px-1 scrollbar-none">
               {featuredReleases.map((item, i) => (
                 <button
+                  type="button"
                   key={item.id}
                   onClick={() => setCurrentIndex(i)}
-                  className={`relative w-9 h-12 rounded-lg overflow-hidden shrink-0 transition-all ${
+                  className={`relative w-7 h-10 rounded overflow-hidden shrink-0 transition-all ${
                     i === currentIndex
-                      ? 'ring-2 ring-saffron-400 scale-110 opacity-100'
-                      : 'opacity-50 hover:opacity-85'
+                      ? 'ring-2 ring-white scale-110 opacity-100'
+                      : 'opacity-40 hover:opacity-80 grayscale'
                   }`}
                   title={item.title}
                 >
@@ -221,11 +214,12 @@ export function HeroSpotlight({
             </div>
 
             <button
+              type="button"
               onClick={handleNext}
-              className="p-2 rounded-full bg-white/10 hover:bg-white/20 text-white backdrop-blur transition-all"
+              className="p-1.5 rounded-full bg-mono-900 hover:bg-mono-800 text-zinc-300 border border-mono-700 transition-all"
               aria-label="Next spotlight"
             >
-              <ChevronRight className="w-4 h-4" />
+              <ChevronRight className="w-3.5 h-3.5" />
             </button>
           </div>
         </div>

@@ -12,7 +12,6 @@ import {
   CheckCircle2,
   CalendarPlus
 } from 'lucide-react';
-import { getPlatformMeta } from '../data/platformsData';
 
 export function ReleaseModal({ 
   release, 
@@ -22,8 +21,6 @@ export function ReleaseModal({
   autoPlayTrailer = false 
 }) {
   if (!release) return null;
-
-  const platform = getPlatformMeta(release.platform);
 
   useEffect(() => {
     const handleKeyDown = (e) => {
@@ -36,13 +33,13 @@ export function ReleaseModal({
   const createGoogleCalendarLink = () => {
     const title = encodeURIComponent(`OTT Release: ${release.title} on ${release.platformName}`);
     const details = encodeURIComponent(`Watch ${release.title} streaming on ${release.platformName}. Languages: ${release.audioLanguages.join(', ')}.`);
-    const cleanDate = (release.releaseDate || '2026-12-06').replace(/-/g, '');
+    const cleanDate = (release.releaseDate || '2026-12-09').replace(/-/g, '');
     const dates = `${cleanDate}T000000Z/${cleanDate}T020000Z`;
     return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&details=${details}&dates=${dates}`;
   };
 
   const handleShare = () => {
-    const text = `🎬 *${release.title}* (${release.primaryLanguage}) on *${release.platformName}*\n🗓️ ${release.releaseDateFormatted}\n⭐ IMDb: ${release.imdbRating}\n🎧 Audio: ${release.audioLanguages.join(', ')}\n${window.location.href}`;
+    const text = `${release.title} (${release.primaryLanguage}) on ${release.platformName} — ${release.releaseDateFormatted}`;
     if (navigator.share) {
       navigator.share({ title: release.title, text, url: window.location.href }).catch(() => {});
     } else {
@@ -52,16 +49,17 @@ export function ReleaseModal({
 
   return (
     <div 
-      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/75 backdrop-blur-md overflow-y-auto animate-fade-in"
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/85 backdrop-blur-md overflow-y-auto animate-fade-in"
       onClick={onClose}
     >
       <div 
-        className="relative w-full max-w-4xl bg-paper-50 dark:bg-obsidian-900 rounded-3xl border border-paper-200 dark:border-obsidian-800 shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col"
+        className="relative w-full max-w-4xl bg-mono-900 rounded-2xl border border-mono-700 shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col"
         onClick={(e) => e.stopPropagation()}
       >
         <button
+          type="button"
           onClick={onClose}
-          className="absolute top-4 right-4 z-20 p-2 rounded-full bg-black/70 hover:bg-black text-white transition-all backdrop-blur"
+          className="absolute top-4 right-4 z-20 p-2 rounded-full bg-black/80 hover:bg-black text-white border border-white/15 transition-all"
           aria-label="Close modal"
         >
           <X className="w-5 h-5" />
@@ -79,7 +77,7 @@ export function ReleaseModal({
               />
             </div>
           ) : (
-            <div className="relative h-72 sm:h-96 w-full overflow-hidden bg-ink-950">
+            <div className="relative h-72 sm:h-96 w-full overflow-hidden bg-mono-950">
               <img
                 src={release.backdrop || release.poster}
                 alt={release.title}
@@ -90,14 +88,14 @@ export function ReleaseModal({
                 }}
                 className="w-full h-full object-cover object-center opacity-85"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/35 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-mono-900 via-black/40 to-transparent" />
               <a
                 href={`https://www.youtube.com/results?search_query=${encodeURIComponent(`${release.title} ${release.primaryLanguage} official trailer`)}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="absolute bottom-5 left-6 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-saffron-500 hover:bg-saffron-600 text-white font-bold text-xs shadow-xl transition-all"
+                className="absolute bottom-5 left-6 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white hover:bg-zinc-200 text-black font-bold text-xs shadow-xl transition-all"
               >
-                <Play className="w-4 h-4 fill-white" />
+                <Play className="w-4 h-4 fill-black" />
                 <span>Watch Trailer on YouTube</span>
               </a>
             </div>
@@ -105,70 +103,67 @@ export function ReleaseModal({
 
           <div className="p-6 sm:p-8 space-y-6">
             <div className="flex flex-wrap items-center gap-2">
-              <span 
-                className="px-3 py-1 rounded-full text-xs font-extrabold uppercase text-white"
-                style={{ backgroundColor: platform.color === '#FFFFFF' ? '#18181B' : platform.color }}
-              >
+              <span className="px-3 py-1 rounded-full text-xs font-mono font-bold uppercase bg-white text-black">
                 {release.platformName}
               </span>
 
-              <span className="px-3 py-1 rounded-full text-xs font-mono font-bold bg-paper-100 dark:bg-obsidian-800 text-ink-900 dark:text-paper-100 border border-paper-200 dark:border-obsidian-800">
+              <span className="px-3 py-1 rounded-full text-xs font-mono font-semibold bg-mono-950 text-zinc-200 border border-mono-700">
                 {release.statusBadge}
               </span>
 
-              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-mono font-bold text-amber-700 dark:text-amber-300 bg-amber-500/15">
+              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-mono font-bold text-amber-400 bg-mono-950 border border-mono-800">
                 <Star className="w-3.5 h-3.5 fill-current" />
                 {release.imdbRating} IMDb
               </span>
 
-              <span className="px-2.5 py-1 rounded-full text-xs font-mono bg-paper-100 dark:bg-obsidian-800 text-ink-700 dark:text-paper-200">
+              <span className="px-2.5 py-1 rounded-full text-xs font-mono bg-mono-950 text-zinc-300 border border-mono-800">
                 {release.certification}
               </span>
 
-              <span className="px-2.5 py-1 rounded-full text-xs font-mono bg-paper-100 dark:bg-obsidian-800 text-ink-700 dark:text-paper-200">
+              <span className="px-2.5 py-1 rounded-full text-xs font-mono bg-mono-950 text-zinc-300 border border-mono-800">
                 {release.duration}
               </span>
             </div>
 
             <div>
-              <div className="flex items-center gap-2 text-xs font-mono font-bold text-saffron-600 dark:text-saffron-400 uppercase tracking-wider mb-1">
-                <span>{release.primaryLanguage}</span>
+              <div className="flex items-center gap-2 text-xs font-mono font-semibold text-zinc-400 uppercase tracking-wider mb-1">
+                <span className="text-white">{release.primaryLanguage}</span>
                 <span>•</span>
                 <span>{release.type}</span>
               </div>
-              <h2 className="font-display font-black text-3xl sm:text-4xl text-ink-950 dark:text-paper-50">
+              <h2 className="font-display font-bold text-3xl sm:text-4xl text-white">
                 {release.title}
               </h2>
-              <div className="flex items-center gap-2 text-sm text-ink-600 dark:text-paper-300 font-medium mt-1.5">
-                <Calendar className="w-4 h-4 text-saffron-500" />
-                <span>Release Date: <strong className="font-mono">{release.releaseDateFormatted}</strong> ({release.releaseDate})</span>
+              <div className="flex items-center gap-2 text-sm text-zinc-400 font-medium mt-1.5">
+                <Calendar className="w-4 h-4 text-zinc-300" />
+                <span>Release Date: <strong className="font-mono text-white">{release.releaseDateFormatted}</strong> ({release.releaseDate})</span>
               </div>
             </div>
 
             <div>
-              <h4 className="text-[11px] font-mono font-bold uppercase tracking-wider text-ink-500 dark:text-paper-300 mb-1.5">
+              <h4 className="text-[11px] font-mono font-semibold uppercase tracking-wider text-zinc-500 mb-1.5">
                 Synopsis
               </h4>
-              <p className="text-sm sm:text-base text-ink-700 dark:text-paper-200 leading-relaxed">
+              <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
                 {release.synopsis}
               </p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 p-4 rounded-2xl bg-white dark:bg-obsidian-950 border border-paper-200 dark:border-obsidian-800">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 p-4 rounded-xl bg-mono-950 border border-mono-800">
               <div>
-                <p className="text-[11px] font-mono text-ink-500 dark:text-paper-300 font-bold uppercase tracking-wider mb-1">Cast</p>
-                <p className="text-sm text-ink-900 dark:text-paper-100 font-medium">{(release.cast || []).join(', ')}</p>
+                <p className="text-[11px] font-mono text-zinc-500 font-semibold uppercase tracking-wider mb-1">Cast</p>
+                <p className="text-sm text-zinc-200 font-medium">{(release.cast || []).join(', ')}</p>
               </div>
               <div>
-                <p className="text-[11px] font-mono text-ink-500 dark:text-paper-300 font-bold uppercase tracking-wider mb-1">Director / Crew</p>
-                <p className="text-sm text-ink-900 dark:text-paper-100 font-medium">{release.director}</p>
+                <p className="text-[11px] font-mono text-zinc-500 font-semibold uppercase tracking-wider mb-1">Director / Crew</p>
+                <p className="text-sm text-zinc-200 font-medium">{release.director}</p>
               </div>
             </div>
 
             <div>
               <div className="flex items-center gap-2 mb-2">
-                <Volume2 className="w-4 h-4 text-peacock-600 dark:text-peacock-400" />
-                <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-ink-700 dark:text-paper-200">
+                <Volume2 className="w-4 h-4 text-zinc-400" />
+                <span className="text-[11px] font-mono font-semibold uppercase tracking-wider text-zinc-400">
                   Available Audio Tracks
                 </span>
               </div>
@@ -176,32 +171,33 @@ export function ReleaseModal({
                 {(release.audioLanguages || []).map((lang, idx) => (
                   <span 
                     key={idx}
-                    className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-semibold bg-white dark:bg-obsidian-850 text-ink-900 dark:text-paper-100 border border-paper-200 dark:border-obsidian-800"
+                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-mono-950 text-zinc-200 border border-mono-800"
                   >
-                    <CheckCircle2 className="w-3 h-3 text-peacock-500" />
+                    <CheckCircle2 className="w-3 h-3 text-emerald-400" />
                     {lang}
                   </span>
                 ))}
               </div>
             </div>
 
-            <div className="flex flex-wrap items-center gap-3 pt-4 border-t border-paper-200 dark:border-obsidian-800">
+            <div className="flex flex-wrap items-center gap-3 pt-4 border-t border-mono-800">
               <a
                 href={release.watchUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-bold text-sm bg-saffron-500 hover:bg-saffron-600 text-white shadow-lg transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-bold text-sm bg-white hover:bg-zinc-200 text-black transition-all"
               >
                 <span>Stream on {release.platformName}</span>
                 <ExternalLink className="w-4 h-4" />
               </a>
 
               <button
+                type="button"
                 onClick={() => onToggleWatchlist(release.id)}
                 className={`inline-flex items-center gap-2 px-5 py-3 rounded-full font-bold text-sm border transition-all ${
                   isBookmarked
-                    ? 'bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/40'
-                    : 'bg-white dark:bg-obsidian-850 text-ink-900 dark:text-paper-100 border-paper-200 dark:border-obsidian-800'
+                    ? 'bg-white text-black border-white'
+                    : 'bg-mono-950 text-white border-mono-700 hover:border-white/50'
                 }`}
               >
                 {isBookmarked ? <BookmarkCheck className="w-4 h-4 fill-current" /> : <Bookmark className="w-4 h-4" />}
@@ -212,15 +208,16 @@ export function ReleaseModal({
                 href={createGoogleCalendarLink()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-3 rounded-full font-semibold text-sm bg-white dark:bg-obsidian-850 text-ink-700 dark:text-paper-200 border border-paper-200 dark:border-obsidian-800 hover:border-peacock-500/50 transition-all"
+                className="inline-flex items-center gap-2 px-4 py-3 rounded-full font-semibold text-sm bg-mono-950 text-zinc-200 border border-mono-700 hover:border-white/50 transition-all"
               >
-                <CalendarPlus className="w-4 h-4 text-peacock-600 dark:text-peacock-400" />
+                <CalendarPlus className="w-4 h-4" />
                 <span>Calendar</span>
               </a>
 
               <button
+                type="button"
                 onClick={handleShare}
-                className="inline-flex items-center gap-2 px-4 py-3 rounded-full font-bold text-sm bg-peacock-600 hover:bg-peacock-500 text-white transition-all ml-auto"
+                className="inline-flex items-center gap-2 px-4 py-3 rounded-full font-semibold text-sm bg-mono-800 hover:bg-mono-700 text-white border border-mono-700 transition-all ml-auto"
               >
                 <Share2 className="w-4 h-4" />
                 <span>Share</span>

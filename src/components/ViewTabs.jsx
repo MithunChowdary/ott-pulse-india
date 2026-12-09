@@ -5,21 +5,23 @@ import {
   Tv, 
   History, 
   Sparkles,
-  Layers
+  Layers,
+  Clock
 } from 'lucide-react';
 
 export function ViewTabs({ activeTab, setActiveTab, counts }) {
   const tabs = [
-    { id: 'all', label: 'All Releases', icon: Layers, count: counts.all },
-    { id: 'next_day', label: 'Next Day / Soon', icon: Zap, count: counts.next_day, tag: 'LIVE' },
+    { id: 'upcoming', label: 'Upcoming Releases', icon: Clock, count: counts.upcoming, liveDot: true },
+    { id: 'next_day', label: 'Next Day / Soon', icon: Zap, count: counts.next_day },
     { id: 'next_week', label: 'Next Week', icon: Calendar, count: counts.next_week },
     { id: 'upcoming_series', label: 'Web Series', icon: Tv, count: counts.upcoming_series },
     { id: 'last_month', label: 'Recent / Last Month', icon: History, count: counts.last_month },
-    { id: 'daily_pick', label: 'Daily Suggestions', icon: Sparkles, count: counts.daily_pick }
+    { id: 'daily_pick', label: 'Daily Suggestions', icon: Sparkles, count: counts.daily_pick },
+    { id: 'all', label: 'All Releases', icon: Layers, count: counts.all }
   ];
 
   return (
-    <div className="w-full mb-6">
+    <div className="w-full mb-5">
       <div className="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none">
         {tabs.map((tab) => {
           const Icon = tab.icon;
@@ -27,25 +29,28 @@ export function ViewTabs({ activeTab, setActiveTab, counts }) {
 
           return (
             <button
+              type="button"
               key={tab.id}
               onClick={() => setActiveTab(tab.id)}
-              className={`flex items-center gap-2 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-bold shrink-0 transition-all border ${
+              className={`flex items-center gap-2 px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold shrink-0 transition-all border ${
                 isActive
-                  ? 'bg-ink-950 dark:bg-saffron-500 text-paper-50 dark:text-white border-ink-950 dark:border-saffron-500 shadow-md'
-                  : 'bg-white dark:bg-obsidian-900 text-ink-700 dark:text-paper-200 border-paper-200 dark:border-obsidian-800 hover:border-saffron-500/60'
+                  ? 'bg-white text-black border-white font-bold'
+                  : 'bg-mono-900 text-zinc-400 border-mono-700 hover:border-zinc-500 hover:text-white'
               }`}
             >
-              <Icon className={`w-4 h-4 ${isActive ? 'text-saffron-400 dark:text-white' : 'text-saffron-500'}`} />
-              <span>{tab.label}</span>
-              {tab.tag && (
-                <span className="px-1.5 py-0.5 text-[9px] font-mono font-bold rounded bg-peacock-500 text-white">
-                  {tab.tag}
+              {tab.liveDot ? (
+                <span className="relative flex h-2 w-2">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
                 </span>
+              ) : (
+                <Icon className="w-3.5 h-3.5" />
               )}
-              <span className={`font-mono text-[11px] px-2 py-0.5 rounded-full ${
+              <span>{tab.label}</span>
+              <span className={`font-mono text-[11px] px-2 py-0.2 rounded-full ${
                 isActive
-                  ? 'bg-white/15 text-white'
-                  : 'bg-paper-100 dark:bg-obsidian-800 text-ink-500 dark:text-paper-300'
+                  ? 'bg-black/10 text-black'
+                  : 'bg-mono-950 text-zinc-400 border border-mono-800'
               }`}>
                 {tab.count ?? 0}
               </span>

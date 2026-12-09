@@ -128,12 +128,13 @@ function computeTimingAndLabels(isoDate, type, todayIST) {
 
   const target = new Date(`${isoDate}T00:00:00+05:30`);
   const diffDays = Math.round((target.getTime() - todayIST.getTime()) / (1000 * 60 * 60 * 24));
-  const formattedDate = target.toLocaleDateString('en-IN', { month: 'short', day: 'numeric', year: 'numeric' });
+  const formattedDate = target.toLocaleDateString('en-IN', { timeZone: 'Asia/Kolkata', month: 'short', day: 'numeric', year: 'numeric' });
+  const shortDate = target.toLocaleDateString('en-IN', { timeZone: 'Asia/Kolkata', month: 'short', day: 'numeric' });
 
   if (diffDays === 0) {
     return {
       timing: 'next_day',
-      releaseDateFormatted: `Today (${target.toLocaleDateString('en-IN', { month: 'short', day: 'numeric' })})`,
+      releaseDateFormatted: `Today (${shortDate})`,
       statusBadge: 'Releasing Today',
       badgeColor: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
       countdownHours: 6
@@ -142,7 +143,7 @@ function computeTimingAndLabels(isoDate, type, todayIST) {
   if (diffDays === 1) {
     return {
       timing: 'next_day',
-      releaseDateFormatted: `In 1 Day (${target.toLocaleDateString('en-IN', { month: 'short', day: 'numeric' })})`,
+      releaseDateFormatted: `In 1 Day (${shortDate})`,
       statusBadge: 'Drops in 1 Day',
       badgeColor: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
       countdownHours: 24
@@ -151,7 +152,7 @@ function computeTimingAndLabels(isoDate, type, todayIST) {
   if (diffDays > 1 && diffDays <= 3) {
     return {
       timing: 'next_day',
-      releaseDateFormatted: `In ${diffDays} Days (${target.toLocaleDateString('en-IN', { month: 'short', day: 'numeric' })})`,
+      releaseDateFormatted: `In ${diffDays} Days (${shortDate})`,
       statusBadge: `Drops in ${diffDays} Days`,
       badgeColor: 'bg-amber-500/20 text-amber-300 border-amber-500/40',
       countdownHours: diffDays * 24
@@ -180,7 +181,7 @@ function computeTimingAndLabels(isoDate, type, todayIST) {
   if (daysAgo <= 7) {
     return {
       timing: 'last_month',
-      releaseDateFormatted: `Just Out (${target.toLocaleDateString('en-IN', { month: 'short', day: 'numeric' })})`,
+      releaseDateFormatted: `Just Out (${shortDate})`,
       statusBadge: 'New This Week',
       badgeColor: 'bg-rose-500/20 text-rose-300 border-rose-500/30',
       countdownHours: 0
@@ -213,63 +214,122 @@ function formatRuntime(mins) {
   return h > 0 ? `${h}h ${m}m` : `${m}m`;
 }
 
-// 1. Scrape 123telugu live OTT releases table
+// 1. Scrape 123telugu live OTT releases table + RSS OTT news enrichment
 async function scrape123Telugu(todayIST) {
   const results = [];
   try {
-    const url = 'https://www.123telugu.com/mnews/latest-telugu-movie-theatrical-and-ott-release-dates-list.html';
-    const res = await axios.get(url, { headers: HEADERS, timeout: 12000 });
-    const $ = cheerio.load(res.data);
+    const listUrl = 'https://www.123telugu.com/mnews/latest-telugu-movie-theatrical-and-ott-release-dates-list.html';
+    const feedUrl = 'https://www.123telugu.com/feed';
 
-    $('table').each((_, table) => {
-      $(table).find('tr').each((__, tr) => {
-        const cells = $(tr).find('td, th').map((___, td) => $(td).text().trim()).get();
-        if (cells.length < 2) return;
-        const left = cells[0];
-        const right = cells[1];
+    const [listRes, feedRes] = await Promise.allSettled([
+      axios.get(listUrl, { headers: HEADERS, timeout: 12000 }),
+      axios.get(feedUrl, { headers: HEADERS, timeout: 10000 })
+    ]);
 
-        // Strict word boundaries so 'Mahakali' does not match 'Aha'
-        const platMatch = left.match(/\b(Amazon Prime Video|Prime Video|Jio\s*Hotstar|Netflix|Sony\s*LIV|ZEE\s*5|Zee5|Aha\s*Video|Aha|Sun\s*NXT|ETV\s*Win|Apple\s*TV\+?)\b/i);
-        if (!platMatch) return;
-
-        const platform = normalizePlatform(platMatch[1]);
-        const beforePlat = left.slice(0, platMatch.index).trim().replace(/[-–]+$/, '').trim();
-        const parenMatch = beforePlat.match(/\(([^)]+)\)/);
-        let cleanTitle = beforePlat.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s*[-–]\s*$/, '').trim();
-        cleanTitle = cleanTitle.replace(/\bS(\d+)\b/, 'Season $1');
-
-        const metaStr = parenMatch ? parenMatch[1] : '';
-        const isSeries = /series|show/i.test(metaStr);
-        const type = isSeries ? 'Series' : 'Movie';
-
-        let primaryLanguage = 'Telugu';
-        const audioLanguages = [];
-        if (/hindi/i.test(metaStr)) primaryLanguage = 'Hindi';
-        else if (/tamil/i.test(metaStr)) primaryLanguage = 'Tamil';
-        else if (/kannada/i.test(metaStr)) primaryLanguage = 'Kannada';
-        else if (/malayalam/i.test(metaStr)) primaryLanguage = 'Malayalam';
-        else if (/english/i.test(metaStr)) primaryLanguage = 'English';
-        else if (/bengali/i.test(metaStr)) primaryLanguage = 'Hindi';
-
-        audioLanguages.push(primaryLanguage);
-        if (/telugu/i.test(metaStr) && !audioLanguages.includes('Telugu')) audioLanguages.push('Telugu');
-        if (/dub/i.test(metaStr) && !audioLanguages.includes('Telugu')) audioLanguages.push('Telugu');
-
-        const releaseDate = parseMonthDay(right, todayIST);
-        if (cleanTitle && cleanTitle.length > 1 && releaseDate) {
-          results.push({
-            title: cleanTitle,
-            type,
-            primaryLanguage,
-            audioLanguages,
-            platform: platform.id,
-            platformName: platform.name,
-            releaseDate,
-            source: '123telugu'
-          });
+    const rssArticles = [];
+    if (feedRes.status === 'fulfilled') {
+      const $feed = cheerio.load(feedRes.value.data, { xmlMode: true });
+      $feed('item').each((_, el) => {
+        const t = $feed(el).find('title').text().trim();
+        const link = $feed(el).find('link').text().trim();
+        if (t && link && /ott|netflix|prime|hotstar|aha|zee5|sony|etv|stream/i.test(t)) {
+          rssArticles.push({ title: t, link });
         }
       });
-    });
+    }
+
+    if (listRes.status === 'fulfilled') {
+      const $ = cheerio.load(listRes.value.data);
+      $('table').each((_, table) => {
+        $(table).find('tr').each((__, tr) => {
+          const cells = $(tr).find('td, th').map((___, td) => $(td).text().trim()).get();
+          if (cells.length < 2) return;
+          const left = cells[0];
+          const right = cells[1];
+
+          // Strict word boundaries so 'Mahakali' does not match 'Aha'
+          const platMatch = left.match(/\b(Amazon Prime Video|Prime Video|Jio\s*Hotstar|Netflix|Sony\s*LIV|ZEE\s*5|Zee5|Aha\s*Video|Aha|Sun\s*NXT|ETV\s*Win|Apple\s*TV\+?)\b/i);
+          if (!platMatch) return;
+
+          const platform = normalizePlatform(platMatch[1]);
+          const beforePlat = left.slice(0, platMatch.index).trim().replace(/[-–]+$/, '').trim();
+          const parenMatch = beforePlat.match(/\(([^)]+)\)/);
+          let cleanTitle = beforePlat.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s*[-–]\s*$/, '').trim();
+          cleanTitle = cleanTitle.replace(/\bS(\d+)\b/, 'Season $1');
+
+          const metaStr = parenMatch ? parenMatch[1] : '';
+          const isSeries = /series|show/i.test(metaStr);
+          const type = isSeries ? 'Series' : 'Movie';
+
+          let primaryLanguage = 'Telugu';
+          const audioLanguages = [];
+          if (/hindi/i.test(metaStr)) primaryLanguage = 'Hindi';
+          else if (/tamil/i.test(metaStr)) primaryLanguage = 'Tamil';
+          else if (/kannada/i.test(metaStr)) primaryLanguage = 'Kannada';
+          else if (/malayalam/i.test(metaStr)) primaryLanguage = 'Malayalam';
+          else if (/english/i.test(metaStr)) primaryLanguage = 'English';
+          else if (/bengali/i.test(metaStr)) primaryLanguage = 'Hindi';
+
+          audioLanguages.push(primaryLanguage);
+          if (/telugu/i.test(metaStr) && !audioLanguages.includes('Telugu')) audioLanguages.push('Telugu');
+          if (/dub/i.test(metaStr) && !audioLanguages.includes('Telugu')) audioLanguages.push('Telugu');
+
+          const releaseDate = parseMonthDay(right, todayIST);
+          if (cleanTitle && cleanTitle.length > 1 && releaseDate) {
+            results.push({
+              title: cleanTitle,
+              type,
+              primaryLanguage,
+              audioLanguages,
+              platform: platform.id,
+              platformName: platform.name,
+              releaseDate,
+              source: '123telugu'
+            });
+          }
+        });
+      });
+    }
+
+    // Enrich matching 123telugu table items from recent RSS OTT articles (e.g. "DNK" -> "Donga Naa Koduku (DNK)")
+    for (const item of results) {
+      const shortPrefix = item.title.split(/\s+/)[0].toLowerCase();
+      const matchArt = rssArticles.find(a =>
+        a.title.toLowerCase().includes(item.title.toLowerCase()) ||
+        (shortPrefix.length >= 3 && new RegExp(`\\b${shortPrefix}\\b`, 'i').test(a.title))
+      );
+      if (!matchArt) continue;
+      try {
+        const artRes = await axios.get(matchArt.link, { headers: HEADERS, timeout: 7000 });
+        const $art = cheerio.load(artRes.data);
+        const ogImg = $art('meta[property="og:image"]').attr('content');
+        if (ogImg) item.posterFallback = ogImg;
+
+        const paras = $art('.entry-content p, .penci-entry-content p, article p')
+          .map((_, p) => $art(p).text().trim())
+          .get()
+          .filter(t => t.length > 30);
+
+        const combinedText = paras.slice(0, 3).join(' ');
+        if (combinedText && !item.synopsis) {
+          item.synopsis = paras.slice(0, 2).join(' ').slice(0, 320);
+        }
+
+        // Detect renamed abbreviation like "Donga Naa Koduku, was renamed DNK"
+        const renameMatch = combinedText.match(/([A-Z][A-Za-z0-9\s']+?),?\s+was renamed\s+([A-Z0-9]+)/i);
+        if (renameMatch && renameMatch[2].toLowerCase() === item.title.toLowerCase()) {
+          item.searchTitle = renameMatch[1].trim();
+          item.title = `${renameMatch[1].trim()} (${item.title})`;
+        }
+
+        // Extract dubbed languages mentioned in the article
+        for (const lang of ['Telugu', 'Tamil', 'Hindi', 'Kannada', 'Malayalam', 'English']) {
+          if (new RegExp(`\\b${lang}\\b`, 'i').test(combinedText) && !item.audioLanguages.includes(lang)) {
+            item.audioLanguages.push(lang);
+          }
+        }
+      } catch {}
+    }
   } catch (err) {
     console.warn('123telugu scrape warning:', err.message);
   }
@@ -298,7 +358,7 @@ async function scrapeOttAlert(todayIST) {
       }
     });
 
-    const targets = Array.from(articleUrls).slice(0, 3);
+    const targets = Array.from(articleUrls).slice(0, 5);
     for (const url of targets) {
       try {
         const page = await axios.get(url, { headers: HEADERS, timeout: 10000 });
@@ -413,18 +473,18 @@ async function fetchJustWatchRecent(todayIST) {
     {
       country: 'IN',
       language: 'en',
-      first: 45,
+      first: 60,
       sortBy: 'POPULAR',
       filter: {
         packages: ['nfx', 'prv', 'jhs', 'zee', 'snl', 'aha', 'snx', 'atp'],
-        releaseYear: { min: 2026, max: 2027 },
+        releaseYear: { min: 2025, max: 2027 },
         productionCountries: ['IN']
       }
     },
     {
       country: 'IN',
       language: 'en',
-      first: 35,
+      first: 50,
       sortBy: 'TRENDING',
       filter: {
         packages: ['nfx', 'prv', 'jhs', 'zee', 'snl', 'aha', 'snx', 'atp'],
@@ -435,10 +495,10 @@ async function fetchJustWatchRecent(todayIST) {
     {
       country: 'IN',
       language: 'en',
-      first: 25,
+      first: 45,
       sortBy: 'POPULAR',
       filter: {
-        packages: ['aha', 'snx', 'zee'],
+        packages: ['aha', 'snx', 'zee', 'snl'],
         releaseYear: { min: 2025, max: 2027 },
         productionCountries: ['IN']
       }
@@ -446,18 +506,29 @@ async function fetchJustWatchRecent(todayIST) {
     {
       country: 'IN',
       language: 'en',
-      first: 25,
+      first: 40,
       sortBy: 'POPULAR',
       filter: {
         packages: ['nfx', 'prv', 'jhs', 'atp'],
         releaseYear: { min: 2026, max: 2027 },
+        productionCountries: ['US', 'GB', 'KR', 'JP', 'ES']
+      }
+    },
+    {
+      country: 'IN',
+      language: 'en',
+      first: 35,
+      sortBy: 'TRENDING',
+      filter: {
+        packages: ['nfx', 'prv', 'jhs', 'atp'],
+        releaseYear: { min: 2025, max: 2027 },
         productionCountries: ['US', 'GB', 'KR']
       }
     }
   ];
 
   const cutoff = new Date(todayIST);
-  cutoff.setDate(cutoff.getDate() - 125);
+  cutoff.setDate(cutoff.getDate() - 180);
 
   for (const variables of queries) {
     try {
@@ -608,7 +679,7 @@ async function lookupJustWatchSingle(cleanTitle) {
 }
 
 async function enrichItem(item) {
-  const cleanTitle = item.title
+  const cleanTitle = (item.searchTitle || item.title)
     .replace(/\s*\(?(Season|S)\s*\d+\)?/gi, '')
     .trim();
 
@@ -636,7 +707,7 @@ async function enrichItem(item) {
     if (imdbPoster && (imdbYear >= 2025 && jwYear < 2024)) {
       poster = imdbPoster;
     } else {
-      poster = jwPoster || imdbPoster;
+      poster = jwPoster || imdbPoster || item.posterFallback || null;
     }
   }
   if (!backdrop) {
@@ -660,8 +731,8 @@ async function enrichItem(item) {
 
   const audioLanguages = Array.from(new Set([...(item.audioLanguages || [item.primaryLanguage]), ...audioFromJW]));
 
-  const jwOfferUrl = jwNode?.offers?.find(o => o.package?.clearName?.toLowerCase().includes(item.platformName.toLowerCase().split(' ')[0]))?.standardWebURL
-    || jwNode?.offers?.[0]?.standardWebURL;
+  const platToken = (item.platformName || '').toLowerCase().split(' ')[0];
+  const jwOfferUrl = jwNode?.offers?.find(o => o.package?.clearName?.toLowerCase().includes(platToken))?.standardWebURL || null;
 
   const trailerId = item.trailerYoutubeId || (jwContent?.clips || []).find(cl => cl.provider === 'YOUTUBE')?.externalId || null;
 
@@ -720,7 +791,9 @@ const KNOWN_OVERRIDES = {
   bladerunner2099: { primaryLanguage: 'English', audioLanguages: ['English', 'Hindi', 'Tamil', 'Telugu'], isMustWatch: true },
   thehuntingwives: { primaryLanguage: 'English', audioLanguages: ['English', 'Hindi'] },
   anbilavan: { primaryLanguage: 'Tamil', audioLanguages: ['Tamil', 'Telugu', 'Hindi', 'Kannada', 'Malayalam'] },
-  vibe: { primaryLanguage: 'Telugu', audioLanguages: ['Telugu', 'Tamil', 'Hindi'] }
+  vibe: { primaryLanguage: 'Telugu', audioLanguages: ['Telugu', 'Tamil', 'Hindi'] },
+  dnk: { primaryLanguage: 'Telugu', audioLanguages: ['Telugu', 'Tamil', 'Hindi', 'Kannada', 'Malayalam'], isMustWatch: true },
+  donganaakodukudnk: { primaryLanguage: 'Telugu', audioLanguages: ['Telugu', 'Tamil', 'Hindi', 'Kannada', 'Malayalam'], isMustWatch: true }
 };
 
 export async function scrapeLiveReleases() {
@@ -803,17 +876,17 @@ export async function scrapeLiveReleases() {
     }
   }
 
-  const rawItems = Array.from(mergedMap.values()).slice(0, 110);
+  const rawItems = Array.from(mergedMap.values()).slice(0, 175);
   const enriched = [];
-  for (let i = 0; i < rawItems.length; i += 6) {
-    const batch = rawItems.slice(i, i + 6);
+  for (let i = 0; i < rawItems.length; i += 10) {
+    const batch = rawItems.slice(i, i + 10);
     const done = await Promise.all(batch.map(enrichItem));
     enriched.push(...done);
   }
 
   const usedIds = new Set();
   const finalItems = enriched
-    .filter(item => Boolean(item.poster))
+    .filter(item => Boolean(item.poster) || item.source === '123telugu' || item.source === 'ottalert')
     .map((item) => {
       const key = normalizeTitleKey(item.title);
       const override = KNOWN_OVERRIDES[key] || {};
@@ -822,6 +895,7 @@ export async function scrapeLiveReleases() {
       const effectiveDate = override.releaseDate || item.releaseDate || formatISTDate(todayIST);
       const timingInfo = computeTimingAndLabels(effectiveDate, item.type, todayIST);
       const imdbRating = Number(item.imdbRating) || 7.2;
+      const safePoster = item.poster || `https://placehold.co/600x900/1b1916/faf7f0?text=${encodeURIComponent(item.title)}`;
 
       let stableId = `ott-${item.type.toLowerCase()}-${key.slice(0, 28)}`;
       if (usedIds.has(stableId)) {
@@ -851,8 +925,8 @@ export async function scrapeLiveReleases() {
         director: item.director,
         cast: item.cast,
         synopsis: item.synopsis,
-        poster: item.poster,
-        backdrop: item.backdrop || item.poster,
+        poster: safePoster,
+        backdrop: item.backdrop || safePoster,
         trailerYoutubeId: item.trailerYoutubeId,
         watchUrl: item.watchUrl,
         isMustWatch: override.isMustWatch || imdbRating >= 7.5 || timingInfo.timing === 'next_day',
@@ -861,17 +935,7 @@ export async function scrapeLiveReleases() {
         source: item.source
       };
     })
-    .sort((a, b) => {
-      const order = { next_day: 0, next_week: 1, upcoming_series: 2, last_month: 3 };
-      const diffOrder = (order[a.timing] ?? 4) - (order[b.timing] ?? 4);
-      if (diffOrder !== 0) return diffOrder;
-      // Upcoming releases: soonest date first (ascending)
-      if (a.timing !== 'last_month') {
-        return a.releaseDate.localeCompare(b.releaseDate);
-      }
-      // Past releases: most recent date first (descending)
-      return b.releaseDate.localeCompare(a.releaseDate);
-    });
+    .sort((a, b) => (b.releaseDate || '').localeCompare(a.releaseDate || ''));
 
   return {
     updatedAt: new Date().toISOString(),
