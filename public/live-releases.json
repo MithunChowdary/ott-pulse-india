@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T06:51:10.199Z",
-  "todayIST": "2026-12-09",
-  "count": 146,
+  "updatedAt": "2026-12-09T19:02:44.680Z",
+  "todayIST": "2026-12-10",
+  "count": 148,
   "sources": [
     "123telugu.com",
     "ottalert.com.in",
@@ -26,7 +26,7 @@
       "timing": "upcoming_series",
       "statusBadge": "Upcoming Series",
       "badgeColor": "bg-purple-500/20 text-purple-300 border-purple-500/30",
-      "countdownHours": 888,
+      "countdownHours": 864,
       "genre": [
         "Mystery & Thriller",
         "Science-Fiction"
@@ -65,7 +65,7 @@
       "timing": "next_week",
       "statusBadge": "Coming Soon",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 216,
+      "countdownHours": 192,
       "genre": [
         "Web Series"
       ],
@@ -105,9 +105,9 @@
       "releaseDate": "2026-12-17",
       "releaseDateFormatted": "17 Dec 2026",
       "timing": "next_week",
-      "statusBadge": "Coming Soon",
+      "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 192,
+      "countdownHours": 168,
       "genre": [
         "Comedy",
         "Drama",
@@ -147,9 +147,9 @@
       "releaseDate": "2026-12-17",
       "releaseDateFormatted": "17 Dec 2026",
       "timing": "next_week",
-      "statusBadge": "Coming Soon",
+      "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 192,
+      "countdownHours": 168,
       "genre": [
         "Action & Adventure",
         "Crime",
@@ -187,9 +187,9 @@
       "releaseDate": "2026-12-17",
       "releaseDateFormatted": "17 Dec 2026",
       "timing": "next_week",
-      "statusBadge": "Coming Soon",
+      "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 192,
+      "countdownHours": 168,
       "genre": [
         "Drama",
         "Kids & Family",
@@ -216,6 +216,44 @@
       "source": "ottalert"
     },
     {
+      "id": "ott-movie-lethamanasulu",
+      "title": "Letha Manasulu",
+      "type": "Movie",
+      "primaryLanguage": "Telugu",
+      "audioLanguages": [
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "etvwin",
+      "platformName": "ETV Win",
+      "releaseDate": "2026-12-13",
+      "releaseDateFormatted": "In 3 Days (13 Dec)",
+      "timing": "next_day",
+      "statusBadge": "Drops in 3 Days",
+      "badgeColor": "bg-amber-500/20 text-amber-300 border-amber-500/40",
+      "countdownHours": 72,
+      "genre": [
+        "Drama"
+      ],
+      "imdbRating": 7.5,
+      "certification": "U/A 13+",
+      "duration": "2h 15m",
+      "director": "Featured Crew",
+      "cast": [
+        "Jamuna",
+        "Varalakshmi G."
+      ],
+      "synopsis": "Letha Manasulu streaming in Telugu on ETV Win.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYmU1OGEyYjYtNjJiMS00MTRiLTkxYzktYzQ4YWYxMGFlOTM2XkEyXkFqcGc@._V1_.jpg",
+      "backdrop": "https://m.media-amazon.com/images/M/MV5BYmU1OGEyYjYtNjJiMS00MTRiLTkxYzktYzQ4YWYxMGFlOTM2XkEyXkFqcGc@._V1_.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.justwatch.com/in",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Feel Good",
+      "source": "123telugu"
+    },
+    {
       "id": "ott-movie-itluarjuna",
       "title": "Itlu Arjuna",
       "type": "Movie",
@@ -231,11 +269,11 @@
       "platform": "hotstar",
       "platformName": "JioHotstar",
       "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "In 2 Days (11 Dec)",
+      "releaseDateFormatted": "In 1 Day (11 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 2 Days",
-      "badgeColor": "bg-amber-500/20 text-amber-300 border-amber-500/40",
-      "countdownHours": 48,
+      "statusBadge": "Drops in 1 Day",
+      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+      "countdownHours": 24,
       "genre": [
         "Action & Adventure",
         "Crime",
@@ -260,8 +298,8 @@
       "source": "123telugu"
     },
     {
-      "id": "ott-movie-donganaakoduku",
-      "title": "Donga Naa Koduku (DNK)",
+      "id": "ott-movie-dnk",
+      "title": "DNK",
       "type": "Movie",
       "primaryLanguage": "Telugu",
       "audioLanguages": [
@@ -275,31 +313,69 @@
       "platform": "netflix",
       "platformName": "Netflix",
       "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "In 2 Days (11 Dec)",
+      "releaseDateFormatted": "In 1 Day (11 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 2 Days",
-      "badgeColor": "bg-amber-500/20 text-amber-300 border-amber-500/40",
-      "countdownHours": 48,
+      "statusBadge": "Drops in 1 Day",
+      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+      "countdownHours": 24,
       "genre": [
-        "Comedy",
-        "Crime"
+        "Drama"
       ],
-      "imdbRating": 9.2,
+      "imdbRating": 7.5,
       "certification": "U/A 13+",
-      "duration": "2h 30m",
+      "duration": "2h 15m",
       "director": "Featured Crew",
       "cast": [
-        "Raghu Babu",
-        "Mouli Tanuj Prasanth"
+        "Sabi"
       ],
-      "synopsis": "<img fetchpriority=\"high\" fetchpriority=\"high\" decoding=\"async\" src=\"https://cdn.123telugu.com/content/wp-content/uploads/2026/12/dnk-.jpg\" alt=\"\" width=\"340\" height=\"425\" class=\"aligncenter size-full wp-image-858568\" srcset=\"https://cdn.123telugu.com/content/wp-content/uploads/2026/12/dnk-.jpg 340w, https://cdn.123tel",
-      "poster": "https://images.justwatch.com/poster/356695955/s718/donga-naa-koduku-2026.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/355304490/s1440/donga-naa-koduku-2026.jpg",
+      "synopsis": "DNK streaming in Telugu on Netflix.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYTMyNTAwYzMtNzVjYy00OWZiLTkwZWYtMzJkODZkMDVmYmI4XkEyXkFqcGc@._V1_.jpg",
+      "backdrop": "https://m.media-amazon.com/images/M/MV5BYTMyNTAwYzMtNzVjYy00OWZiLTkwZWYtMzJkODZkMDVmYmI4XkEyXkFqcGc@._V1_.jpg",
       "trailerYoutubeId": null,
       "watchUrl": "https://www.netflix.com/in/",
       "isMustWatch": true,
       "isDailyPick": true,
-      "mood": "Laugh Riot",
+      "mood": "Feel Good",
+      "source": "123telugu"
+    },
+    {
+      "id": "ott-movie-bhogi",
+      "title": "Bhogi",
+      "type": "Movie",
+      "primaryLanguage": "Telugu",
+      "audioLanguages": [
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-12-11",
+      "releaseDateFormatted": "In 1 Day (11 Dec)",
+      "timing": "next_day",
+      "statusBadge": "Drops in 1 Day",
+      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+      "countdownHours": 24,
+      "genre": [
+        "Action & Adventure",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": 9.5,
+      "certification": "A",
+      "duration": "2h 34m",
+      "director": "Sampath Nandi",
+      "cast": [
+        "Dimple Hayathi",
+        "Lal"
+      ],
+      "synopsis": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
+      "poster": "https://images.justwatch.com/poster/350590749/s718/bhogi.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/358257104/s1440/bhogi.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.primevideo.com/",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Adrenaline Rush",
       "source": "123telugu"
     },
     {
@@ -314,11 +390,11 @@
       "platform": "netflix",
       "platformName": "Netflix",
       "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "In 2 Days (11 Dec)",
+      "releaseDateFormatted": "In 1 Day (11 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 2 Days",
-      "badgeColor": "bg-amber-500/20 text-amber-300 border-amber-500/40",
-      "countdownHours": 48,
+      "statusBadge": "Drops in 1 Day",
+      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+      "countdownHours": 24,
       "genre": [
         "Crime",
         "Drama",
@@ -332,7 +408,7 @@
         "Wamiqa Gabbi",
         "Jaideep Ahlawat"
       ],
-      "synopsis": "<img fetchpriority=\"high\" fetchpriority=\"high\" decoding=\"async\" src=\"https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Prahaar.webp\" alt=\"\" width=\"1200\" height=\"675\" class=\"aligncenter size-full wp-image-858538\" srcset=\"https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Prahaar.webp 1200w, https://",
+      "synopsis": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
       "poster": "https://images.justwatch.com/poster/350092131/s718/prahaar.jpg",
       "backdrop": "https://images.justwatch.com/backdrop/355390418/s1440/prahaar.jpg",
       "trailerYoutubeId": null,
@@ -356,11 +432,11 @@
       "platform": "hotstar",
       "platformName": "JioHotstar",
       "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "In 2 Days (11 Dec)",
+      "releaseDateFormatted": "In 1 Day (11 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 2 Days",
-      "badgeColor": "bg-amber-500/20 text-amber-300 border-amber-500/40",
-      "countdownHours": 48,
+      "statusBadge": "Drops in 1 Day",
+      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+      "countdownHours": 24,
       "genre": [
         "Web Series"
       ],
@@ -372,7 +448,7 @@
         "Nawazuddin Siddiqui",
         "Jason Tham"
       ],
-      "synopsis": "An Indian take on the medical drama House, with Nawazuddin Siddiqui as the brilliant but difficult Dr. Hassan and Dia Mirza also starring. Rohan Sippy directs, and the series streams on JioHotstar from December 11. The teaser and premiere date are out.",
+      "synopsis": "An Indian take on the medical drama House, with Nawazuddin Siddiqui as the brilliant but difficult Dr. Hassan and Dia Mirza also starring. Rohan Sippy directs. It was due on December 11, but JioHotstar has moved it to early 2027, with no new date yet. We will update this page when a date is announced.",
       "poster": "https://m.media-amazon.com/images/M/MV5BNDA1NDcwOGEtZjJlMC00ZmNmLTgzOWYtYmQyMjZlYjUxZjM2XkEyXkFqcGc@._V1_.jpg",
       "backdrop": "https://m.media-amazon.com/images/M/MV5BNDA1NDcwOGEtZjJlMC00ZmNmLTgzOWYtYmQyMjZlYjUxZjM2XkEyXkFqcGc@._V1_.jpg",
       "trailerYoutubeId": null,
@@ -395,11 +471,11 @@
       "platform": "netflix",
       "platformName": "Netflix",
       "releaseDate": "2026-12-10",
-      "releaseDateFormatted": "In 1 Day (10 Dec)",
+      "releaseDateFormatted": "Today (10 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 1 Day",
+      "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 24,
+      "countdownHours": 6,
       "genre": [
         "Crime",
         "Horror",
@@ -424,6 +500,46 @@
       "source": "123telugu"
     },
     {
+      "id": "ott-movie-eepaatakorinavaaru",
+      "title": "Ee Paata Korinavaaru",
+      "type": "Movie",
+      "primaryLanguage": "Telugu",
+      "audioLanguages": [
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "etvwin",
+      "platformName": "ETV Win",
+      "releaseDate": "2026-12-10",
+      "releaseDateFormatted": "Today (10 Dec)",
+      "timing": "next_day",
+      "statusBadge": "Releasing Today",
+      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+      "countdownHours": 6,
+      "genre": [
+        "Drama",
+        "Music & Musical",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 9.2,
+      "certification": "U/A 13+",
+      "duration": "1h 55m",
+      "director": "Featured Crew",
+      "cast": [
+        "Harsha",
+        "Ammayra"
+      ],
+      "synopsis": "In a flooded village, a mysterious broadcast repeats endlessly. As residents investigate, they uncover erased identities and hidden truths in a tense thriller where reality shifts and nothing is as it seems.",
+      "poster": "https://images.justwatch.com/poster/354748112/s718/ee-paata-korinavaaru-nemalipaalem-nundi.jpg",
+      "backdrop": "https://images.justwatch.com/poster/354748112/s718/ee-paata-korinavaaru-nemalipaalem-nundi.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.justwatch.com/in",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Mind-Bender",
+      "source": "123telugu"
+    },
+    {
       "id": "ott-series-themurderofjonbentramsey",
       "title": "The Murder of JonBenét Ramsey",
       "type": "Series",
@@ -435,11 +551,11 @@
       "platform": "netflix",
       "platformName": "Netflix",
       "releaseDate": "2026-12-10",
-      "releaseDateFormatted": "In 1 Day (10 Dec)",
+      "releaseDateFormatted": "Today (10 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 1 Day",
+      "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 24,
+      "countdownHours": 6,
       "genre": [
         "Crime",
         "Drama",
@@ -474,8 +590,8 @@
       "hasSubtitles": true,
       "platform": "netflix",
       "platformName": "Netflix",
-      "releaseDate": "2026-12-09",
-      "releaseDateFormatted": "Today (9 Dec)",
+      "releaseDate": "2026-12-10",
+      "releaseDateFormatted": "Today (10 Dec)",
       "timing": "next_day",
       "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
@@ -516,8 +632,8 @@
       "hasSubtitles": true,
       "platform": "prime",
       "platformName": "Prime Video",
-      "releaseDate": "2026-12-09",
-      "releaseDateFormatted": "Today (9 Dec)",
+      "releaseDate": "2026-12-10",
+      "releaseDateFormatted": "Today (10 Dec)",
       "timing": "next_day",
       "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
@@ -563,11 +679,11 @@
       "platform": "prime",
       "platformName": "Prime Video",
       "releaseDate": "2026-12-09",
-      "releaseDateFormatted": "Today (9 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
+      "releaseDateFormatted": "Just Out (9 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
       "genre": [
         "Drama",
         "Romance"
@@ -603,11 +719,11 @@
       "platform": "netflix",
       "platformName": "Netflix",
       "releaseDate": "2026-12-09",
-      "releaseDateFormatted": "Today (9 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
+      "releaseDateFormatted": "Just Out (9 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
       "genre": [
         "Drama"
       ],
@@ -623,7 +739,7 @@
       "poster": "https://images.justwatch.com/poster/357160280/s718/the-riot.jpg",
       "backdrop": "https://images.justwatch.com/backdrop/355489569/s1440/the-riot.jpg",
       "trailerYoutubeId": "XDijWrfR0-I",
-      "watchUrl": "https://www.netflix.com/in/",
+      "watchUrl": "https://www.netflix.com/title/81756630",
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Feel Good",
@@ -722,7 +838,8 @@
         "Telugu",
         "Kannada",
         "Malayalam",
-        "Hindi"
+        "Hindi",
+        "English"
       ],
       "hasSubtitles": true,
       "platform": "netflix",
@@ -748,7 +865,7 @@
         "Naslen Gafoor",
         "Anandaraj"
       ],
-      "synopsis": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+      "synopsis": "<img fetchpriority=\"high\" fetchpriority=\"high\" decoding=\"async\" src=\"https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Untitled-4-2.webp\" alt=\"\" width=\"1200\" height=\"630\" class=\"aligncenter size-full wp-image-858662\" srcset=\"https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Untitled-4-2.webp 1200w",
       "poster": "https://images.justwatch.com/poster/347888402/s718/scene.jpg",
       "backdrop": "https://images.justwatch.com/backdrop/356216949/s1440/scene.jpg",
       "trailerYoutubeId": "1Zydh3CSMYA",
@@ -1148,10 +1265,10 @@
       "platform": "prime",
       "platformName": "Prime Video",
       "releaseDate": "2026-12-02",
-      "releaseDateFormatted": "Just Out (2 Dec)",
+      "releaseDateFormatted": "2 Dec 2026",
       "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
       "countdownHours": 0,
       "genre": [
         "Crime",
@@ -1173,45 +1290,6 @@
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Mind-Bender",
-      "source": "justwatch"
-    },
-    {
-      "id": "ott-series-worldwariibehindenemylines",
-      "title": "World War II: Behind Enemy Lines",
-      "type": "Series",
-      "primaryLanguage": "English",
-      "audioLanguages": [
-        "English"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-12-02",
-      "releaseDateFormatted": "Just Out (2 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Documentary",
-        "History",
-        "War & Military"
-      ],
-      "imdbRating": 7.6,
-      "certification": "U/A 13+",
-      "duration": "45m",
-      "director": "Rob Coldstream",
-      "cast": [
-        "Josh Brolin"
-      ],
-      "synopsis": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
-      "poster": "https://images.justwatch.com/poster/358376573/s718/world-war-ii-behind-enemy-lines.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/357722745/s1440/world-war-ii-behind-enemy-lines.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.netflix.com/title/81958050",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Family Binge",
       "source": "justwatch"
     },
     {
@@ -1546,6 +1624,51 @@
       "isDailyPick": false,
       "mood": "Adrenaline Rush",
       "source": "ottalert"
+    },
+    {
+      "id": "ott-series-ninetosix",
+      "title": "Nine to Six",
+      "type": "Series",
+      "primaryLanguage": "English",
+      "audioLanguages": [
+        "English",
+        "Hindi",
+        "Japanese",
+        "Korean"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-11-25",
+      "releaseDateFormatted": "25 Nov 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": 8.2,
+      "certification": "U/A 13+",
+      "duration": "1h 0m",
+      "director": "Lee Hyung-min",
+      "cast": [
+        "Park Min-young",
+        "Yook Sung-jae",
+        "Go Soo",
+        "Joo Hyun-young"
+      ],
+      "synopsis": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?",
+      "poster": "https://images.justwatch.com/poster/356994699/s718/nine-to-six.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/358306537/s1440/nine-to-six.jpg",
+      "trailerYoutubeId": "b9khfFqfB9Q",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bc2acf22-8970-4623-9fbb-7685be56c025",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Laugh Riot",
+      "source": "justwatch"
     },
     {
       "id": "ott-series-notebook90skadhalflashback",
@@ -3121,7 +3244,7 @@
       "synopsis": "Inspired by real customs investigations, a relentless battle unfolds against organized smuggling networks, exposing the hidden world of coastal operations, airport cartels and the officers determined to stop them.",
       "poster": "https://images.justwatch.com/poster/356904716/s718/enemy-of-the-smuggler-2026.jpg",
       "backdrop": "https://images.justwatch.com/backdrop/358410951/s1440/enemy-of-the-smuggler-2026.jpg",
-      "trailerYoutubeId": null,
+      "trailerYoutubeId": "kZagJSkk4zo",
       "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dcf00cca-841b-4422-9450-8128cc89d48f",
       "isMustWatch": false,
       "isDailyPick": false,
@@ -4872,54 +4995,6 @@
       "isMustWatch": false,
       "isDailyPick": false,
       "mood": "Laugh Riot",
-      "source": "justwatch"
-    },
-    {
-      "id": "ott-series-neagley",
-      "title": "Neagley",
-      "type": "Series",
-      "primaryLanguage": "English",
-      "audioLanguages": [
-        "English",
-        "Hindi",
-        "Japanese",
-        "Kannada",
-        "Malayalam",
-        "Tamil",
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-09-16",
-      "releaseDateFormatted": "16 Sept 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Action & Adventure",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": 7.6,
-      "certification": "U/A 13+",
-      "duration": "49m",
-      "director": "Gary Fleder, MJ Bassett",
-      "cast": [
-        "Maria Sten",
-        "Greyston Holt",
-        "Adeline Rudolph",
-        "Jasper Jones"
-      ],
-      "synopsis": "Neagley, drawing from her experience with Jack Reacher and the 110 Special Investigators, embarks on a perilous mission to expose a sinister threat, risking her life to unravel the mystery.",
-      "poster": "https://images.justwatch.com/poster/354898861/s718/neagley.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/346871386/s1440/neagley.jpg",
-      "trailerYoutubeId": "e4R4guZS0WU",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0c878a9a-52c2-480f-bc3e-5f833b511f87",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Adrenaline Rush",
       "source": "justwatch"
     },
     {
