@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T19:02:44.680Z",
-  "todayIST": "2026-12-10",
-  "count": 148,
+  "updatedAt": "2026-12-10T19:41:20.478Z",
+  "todayIST": "2026-12-11",
+  "count": 147,
   "sources": [
     "123telugu.com",
     "ottalert.com.in",
@@ -26,7 +26,7 @@
       "timing": "upcoming_series",
       "statusBadge": "Upcoming Series",
       "badgeColor": "bg-purple-500/20 text-purple-300 border-purple-500/30",
-      "countdownHours": 864,
+      "countdownHours": 840,
       "genre": [
         "Mystery & Thriller",
         "Science-Fiction"
@@ -63,9 +63,9 @@
       "releaseDate": "2026-12-18",
       "releaseDateFormatted": "18 Dec 2026",
       "timing": "next_week",
-      "statusBadge": "Coming Soon",
+      "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 192,
+      "countdownHours": 168,
       "genre": [
         "Web Series"
       ],
@@ -107,7 +107,7 @@
       "timing": "next_week",
       "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 168,
+      "countdownHours": 144,
       "genre": [
         "Comedy",
         "Drama",
@@ -149,9 +149,8 @@
       "timing": "next_week",
       "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 168,
+      "countdownHours": 144,
       "genre": [
-        "Action & Adventure",
         "Crime",
         "Mystery & Thriller"
       ],
@@ -170,7 +169,7 @@
       "watchUrl": "https://www.netflix.com/in/",
       "isMustWatch": true,
       "isDailyPick": true,
-      "mood": "Adrenaline Rush",
+      "mood": "Mind-Bender",
       "source": "123telugu"
     },
     {
@@ -189,7 +188,7 @@
       "timing": "next_week",
       "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 168,
+      "countdownHours": 144,
       "genre": [
         "Drama",
         "Kids & Family",
@@ -227,11 +226,11 @@
       "platform": "etvwin",
       "platformName": "ETV Win",
       "releaseDate": "2026-12-13",
-      "releaseDateFormatted": "In 3 Days (13 Dec)",
+      "releaseDateFormatted": "In 2 Days (13 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 3 Days",
+      "statusBadge": "Drops in 2 Days",
       "badgeColor": "bg-amber-500/20 text-amber-300 border-amber-500/40",
-      "countdownHours": 72,
+      "countdownHours": 48,
       "genre": [
         "Drama"
       ],
@@ -269,11 +268,11 @@
       "platform": "hotstar",
       "platformName": "JioHotstar",
       "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "In 1 Day (11 Dec)",
+      "releaseDateFormatted": "Today (11 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 1 Day",
+      "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 24,
+      "countdownHours": 6,
       "genre": [
         "Action & Adventure",
         "Crime",
@@ -313,11 +312,11 @@
       "platform": "netflix",
       "platformName": "Netflix",
       "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "In 1 Day (11 Dec)",
+      "releaseDateFormatted": "Today (11 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 1 Day",
+      "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 24,
+      "countdownHours": 6,
       "genre": [
         "Drama"
       ],
@@ -344,17 +343,18 @@
       "type": "Movie",
       "primaryLanguage": "Telugu",
       "audioLanguages": [
-        "Telugu"
+        "Telugu",
+        "Tamil"
       ],
       "hasSubtitles": true,
       "platform": "prime",
       "platformName": "Prime Video",
       "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "In 1 Day (11 Dec)",
+      "releaseDateFormatted": "Today (11 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 1 Day",
+      "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 24,
+      "countdownHours": 6,
       "genre": [
         "Action & Adventure",
         "Drama",
@@ -365,14 +365,15 @@
       "duration": "2h 34m",
       "director": "Sampath Nandi",
       "cast": [
-        "Dimple Hayathi",
-        "Lal"
+        "Sharwanand",
+        "Anupama Parameswaran",
+        "Dimple Hayathi"
       ],
       "synopsis": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
       "poster": "https://images.justwatch.com/poster/350590749/s718/bhogi.jpg",
       "backdrop": "https://images.justwatch.com/backdrop/358257104/s1440/bhogi.jpg",
       "trailerYoutubeId": null,
-      "watchUrl": "https://www.primevideo.com/",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ab4aeae-5cb1-47f2-8cbb-1076bf25f006",
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Adrenaline Rush",
@@ -390,11 +391,11 @@
       "platform": "netflix",
       "platformName": "Netflix",
       "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "In 1 Day (11 Dec)",
+      "releaseDateFormatted": "Today (11 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 1 Day",
+      "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 24,
+      "countdownHours": 6,
       "genre": [
         "Crime",
         "Drama",
@@ -432,11 +433,11 @@
       "platform": "hotstar",
       "platformName": "JioHotstar",
       "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "In 1 Day (11 Dec)",
+      "releaseDateFormatted": "Today (11 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 1 Day",
+      "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 24,
+      "countdownHours": 6,
       "genre": [
         "Web Series"
       ],
@@ -459,127 +460,6 @@
       "source": "ottalert"
     },
     {
-      "id": "ott-movie-bouma",
-      "title": "Bouma",
-      "type": "Movie",
-      "primaryLanguage": "Malayalam",
-      "audioLanguages": [
-        "Malayalam",
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-12-10",
-      "releaseDateFormatted": "Today (10 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
-      "genre": [
-        "Crime",
-        "Horror",
-        "Mystery & Thriller"
-      ],
-      "imdbRating": 8.4,
-      "certification": "A",
-      "duration": "1h 55m",
-      "director": "Featured Crew",
-      "cast": [
-        "Dileesh Pothan",
-        "Sagar Surya"
-      ],
-      "synopsis": "Bound to an estate shrouded in tragic secrets, a struggling singer journeys to a place she barely remembers, only to find the line between her past and present blurring.",
-      "poster": "https://images.justwatch.com/poster/356133907/s718/bouma-2026.jpg",
-      "backdrop": "https://images.justwatch.com/poster/356133907/s718/bouma-2026.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.netflix.com/in/",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Spine Chiller",
-      "source": "123telugu"
-    },
-    {
-      "id": "ott-movie-eepaatakorinavaaru",
-      "title": "Ee Paata Korinavaaru",
-      "type": "Movie",
-      "primaryLanguage": "Telugu",
-      "audioLanguages": [
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "etvwin",
-      "platformName": "ETV Win",
-      "releaseDate": "2026-12-10",
-      "releaseDateFormatted": "Today (10 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
-      "genre": [
-        "Drama",
-        "Music & Musical",
-        "Mystery & Thriller"
-      ],
-      "imdbRating": 9.2,
-      "certification": "U/A 13+",
-      "duration": "1h 55m",
-      "director": "Featured Crew",
-      "cast": [
-        "Harsha",
-        "Ammayra"
-      ],
-      "synopsis": "In a flooded village, a mysterious broadcast repeats endlessly. As residents investigate, they uncover erased identities and hidden truths in a tense thriller where reality shifts and nothing is as it seems.",
-      "poster": "https://images.justwatch.com/poster/354748112/s718/ee-paata-korinavaaru-nemalipaalem-nundi.jpg",
-      "backdrop": "https://images.justwatch.com/poster/354748112/s718/ee-paata-korinavaaru-nemalipaalem-nundi.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.justwatch.com/in",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Mind-Bender",
-      "source": "123telugu"
-    },
-    {
-      "id": "ott-series-themurderofjonbentramsey",
-      "title": "The Murder of JonBenét Ramsey",
-      "type": "Series",
-      "primaryLanguage": "English",
-      "audioLanguages": [
-        "English"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-12-10",
-      "releaseDateFormatted": "Today (10 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
-      "genre": [
-        "Crime",
-        "Drama",
-        "Mystery & Thriller"
-      ],
-      "imdbRating": 7.5,
-      "certification": "U/A 13+",
-      "duration": "Season Release",
-      "director": "Anne Sewitsky",
-      "cast": [
-        "Melissa McCarthy",
-        "Clive Owen"
-      ],
-      "synopsis": "A limited series with Melissa McCarthy as Patsy Ramsey and Clive Owen as John Ramsey, arriving weeks before the 30th anniversary of the case. Netflix lists the release date as December 10.",
-      "poster": "https://images.justwatch.com/poster/358413307/s718/the-murder-of-jonbenet-ramsey.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/357719968/s1440/the-murder-of-jonbenet-ramsey.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.netflix.com/in/",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Mind-Bender",
-      "source": "ottalert"
-    },
-    {
       "id": "ott-movie-drishyamtheconclusion",
       "title": "Drishyam: The Conclusion",
       "type": "Movie",
@@ -590,8 +470,8 @@
       "hasSubtitles": true,
       "platform": "netflix",
       "platformName": "Netflix",
-      "releaseDate": "2026-12-10",
-      "releaseDateFormatted": "Today (10 Dec)",
+      "releaseDate": "2026-12-11",
+      "releaseDateFormatted": "Today (11 Dec)",
       "timing": "next_day",
       "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
@@ -627,13 +507,15 @@
       "type": "Movie",
       "primaryLanguage": "Hindi",
       "audioLanguages": [
-        "Hindi"
+        "Hindi",
+        "Tamil",
+        "Telugu"
       ],
       "hasSubtitles": true,
       "platform": "prime",
       "platformName": "Prime Video",
-      "releaseDate": "2026-12-10",
-      "releaseDateFormatted": "Today (10 Dec)",
+      "releaseDate": "2026-12-11",
+      "releaseDateFormatted": "Today (11 Dec)",
       "timing": "next_day",
       "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
@@ -648,17 +530,142 @@
       "duration": "2h 18m",
       "director": "Balaji Mohan",
       "cast": [
-        "Yami Gautam",
-        "Addinath M. Kothare"
+        "Yami Gautam Dhar",
+        "Anurag Thakur",
+        "Adinath Kothare",
+        "Sushmita Mukherjee"
       ],
       "synopsis": "Yami Gautam Dhar’s horror-comedy about a new bride suspected of being a witch opened in theatres on October 16, 2026. It is an Amazon MGM Studios film, so it will stream on Prime Video. The streaming date has not been announced yet.",
       "poster": "https://images.justwatch.com/poster/355579824/s718/nayyi-navelli-2026.jpg",
       "backdrop": "https://images.justwatch.com/backdrop/355386715/s1440/nayyi-navelli-2026.jpg",
       "trailerYoutubeId": null,
-      "watchUrl": "https://www.primevideo.com/",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.74741fc7-d42b-4189-bebb-2735a371c05b",
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Laugh Riot",
+      "source": "ottalert"
+    },
+    {
+      "id": "ott-movie-bouma",
+      "title": "Bouma",
+      "type": "Movie",
+      "primaryLanguage": "Malayalam",
+      "audioLanguages": [
+        "Malayalam",
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-12-10",
+      "releaseDateFormatted": "Just Out (10 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Crime",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 8.3,
+      "certification": "A",
+      "duration": "1h 55m",
+      "director": "Featured Crew",
+      "cast": [
+        "Dileesh Pothan",
+        "Sagar Surya"
+      ],
+      "synopsis": "Bound to an estate shrouded in tragic secrets, a struggling singer journeys to a place she barely remembers, only to find the line between her past and present blurring.",
+      "poster": "https://images.justwatch.com/poster/356133907/s718/bouma-2026.jpg",
+      "backdrop": "https://images.justwatch.com/poster/356133907/s718/bouma-2026.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.netflix.com/in/",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Spine Chiller",
+      "source": "123telugu"
+    },
+    {
+      "id": "ott-movie-eepaatakorinavaaru",
+      "title": "Ee Paata Korinavaaru",
+      "type": "Movie",
+      "primaryLanguage": "Telugu",
+      "audioLanguages": [
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "etvwin",
+      "platformName": "ETV Win",
+      "releaseDate": "2026-12-10",
+      "releaseDateFormatted": "Just Out (10 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Drama",
+        "Music & Musical",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 9.2,
+      "certification": "U/A 13+",
+      "duration": "1h 55m",
+      "director": "Featured Crew",
+      "cast": [
+        "Harsha",
+        "Ammayra"
+      ],
+      "synopsis": "In a flooded village, a mysterious broadcast repeats endlessly. As residents investigate, they uncover erased identities and hidden truths in a tense thriller where reality shifts and nothing is as it seems.",
+      "poster": "https://images.justwatch.com/poster/354748112/s718/ee-paata-korinavaaru-nemalipaalem-nundi.jpg",
+      "backdrop": "https://images.justwatch.com/poster/354748112/s718/ee-paata-korinavaaru-nemalipaalem-nundi.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.justwatch.com/in",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Mind-Bender",
+      "source": "123telugu"
+    },
+    {
+      "id": "ott-series-themurderofjonbentramsey",
+      "title": "The Murder of JonBenét Ramsey",
+      "type": "Series",
+      "primaryLanguage": "English",
+      "audioLanguages": [
+        "English"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-12-10",
+      "releaseDateFormatted": "Just Out (10 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 7.5,
+      "certification": "U/A 13+",
+      "duration": "55m",
+      "director": "Anne Sewitsky",
+      "cast": [
+        "Melissa McCarthy",
+        "Clive Owen",
+        "Emily Mitchell",
+        "Garrett Hedlund"
+      ],
+      "synopsis": "A limited series with Melissa McCarthy as Patsy Ramsey and Clive Owen as John Ramsey, arriving weeks before the 30th anniversary of the case. Netflix lists the release date as December 10.",
+      "poster": "https://images.justwatch.com/poster/358413307/s718/the-murder-of-jonbenet-ramsey.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/357719968/s1440/the-murder-of-jonbenet-ramsey.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.netflix.com/title/82925778",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Mind-Bender",
       "source": "ottalert"
     },
     {
@@ -727,7 +734,7 @@
       "genre": [
         "Drama"
       ],
-      "imdbRating": 7.5,
+      "imdbRating": 8.2,
       "certification": "U/A 13+",
       "duration": "45m",
       "director": "Marek Lechki, Mateusz Rakowicz",
@@ -810,7 +817,7 @@
       ],
       "imdbRating": 7.5,
       "certification": "UA16+",
-      "duration": "1h 4m",
+      "duration": "1h 5m",
       "director": "Kim Kyu-tae",
       "cast": [
         "Kim Woo-bin",
@@ -827,223 +834,6 @@
       "isDailyPick": true,
       "mood": "Feel Good",
       "source": "justwatch"
-    },
-    {
-      "id": "ott-movie-scene",
-      "title": "Scene",
-      "type": "Movie",
-      "primaryLanguage": "Tamil",
-      "audioLanguages": [
-        "Tamil",
-        "Telugu",
-        "Kannada",
-        "Malayalam",
-        "Hindi",
-        "English"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-12-04",
-      "releaseDateFormatted": "Just Out (4 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Action & Adventure",
-        "Comedy",
-        "Crime"
-      ],
-      "imdbRating": 7.9,
-      "certification": "UA16+",
-      "duration": "2h 29m",
-      "director": "Jithu Madhavan",
-      "cast": [
-        "Suriya",
-        "Nazriya Nazim Fahadh",
-        "Naslen Gafoor",
-        "Anandaraj"
-      ],
-      "synopsis": "<img fetchpriority=\"high\" fetchpriority=\"high\" decoding=\"async\" src=\"https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Untitled-4-2.webp\" alt=\"\" width=\"1200\" height=\"630\" class=\"aligncenter size-full wp-image-858662\" srcset=\"https://cdn.123telugu.com/content/wp-content/uploads/2026/12/Untitled-4-2.webp 1200w",
-      "poster": "https://images.justwatch.com/poster/347888402/s718/scene.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/356216949/s1440/scene.jpg",
-      "trailerYoutubeId": "1Zydh3CSMYA",
-      "watchUrl": "https://www.netflix.com/title/82685003",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Laugh Riot",
-      "source": "123telugu"
-    },
-    {
-      "id": "ott-movie-mookuthiamman2",
-      "title": "Mookuthi Amman 2",
-      "type": "Movie",
-      "primaryLanguage": "Tamil",
-      "audioLanguages": [
-        "Tamil",
-        "Telugu",
-        "Hindi",
-        "Kannada",
-        "Malayalam"
-      ],
-      "hasSubtitles": true,
-      "platform": "hotstar",
-      "platformName": "JioHotstar",
-      "releaseDate": "2026-12-04",
-      "releaseDateFormatted": "Just Out (4 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Action & Adventure",
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": 6.7,
-      "certification": "UA16+",
-      "duration": "2h 24m",
-      "director": "Sundar C",
-      "cast": [
-        "Nayanthara",
-        "Urvashi",
-        "Regena Cassandrra",
-        "Yogi Babu"
-      ],
-      "synopsis": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil.",
-      "poster": "https://images.justwatch.com/poster/358614237/s718/mookuthi-amman-2-2026.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/357302406/s1440/mookuthi-amman-2-2026.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.hotstar.com/in/movies/mookuthi-amman-2-mahasakthi/1271728260",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Laugh Riot",
-      "source": "123telugu"
-    },
-    {
-      "id": "ott-series-chaalchitra",
-      "title": "Chaalchitra",
-      "type": "Series",
-      "primaryLanguage": "Hindi",
-      "audioLanguages": [
-        "Hindi",
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-12-04",
-      "releaseDateFormatted": "Just Out (4 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Web Series"
-      ],
-      "imdbRating": 7.5,
-      "certification": "U/A 13+",
-      "duration": "Season Release",
-      "director": "Featured Crew",
-      "cast": [
-        "Ushnak Basu",
-        "Bidipta Chakraborty"
-      ],
-      "synopsis": "Chaalchitra streaming in Hindi, Telugu on Netflix.",
-      "poster": "https://m.media-amazon.com/images/M/MV5BODIwZGVmYzMtZTQ2Yi00OGVlLWE1NGEtMmMyNzQyYWUzMGFlXkEyXkFqcGc@._V1_.jpg",
-      "backdrop": "https://m.media-amazon.com/images/M/MV5BODIwZGVmYzMtZTQ2Yi00OGVlLWE1NGEtMmMyNzQyYWUzMGFlXkEyXkFqcGc@._V1_.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.netflix.com/in/",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Family Binge",
-      "source": "123telugu"
-    },
-    {
-      "id": "ott-movie-summerholidays",
-      "title": "Summer Holidays",
-      "type": "Movie",
-      "primaryLanguage": "Telugu",
-      "audioLanguages": [
-        "Telugu",
-        "Hindi",
-        "Kannada",
-        "Malayalam",
-        "Tamil"
-      ],
-      "hasSubtitles": true,
-      "platform": "sonyliv",
-      "platformName": "Sony LIV",
-      "releaseDate": "2026-12-04",
-      "releaseDateFormatted": "Just Out (4 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Comedy",
-        "Drama",
-        "Kids & Family"
-      ],
-      "imdbRating": 9.1,
-      "certification": "UA7+",
-      "duration": "2h 24m",
-      "director": "Featured Crew",
-      "cast": [
-        "G Rohan Roy",
-        "Vasuki Anand",
-        "Ramana Bhargava",
-        "Harsha Vardhan"
-      ],
-      "synopsis": "A city boy's summer at his grandparents' Godavari village transforms when he befriends a spirited local paper boy. Together they explore rural life through adventures that forge an unforgettable childhood bond.",
-      "poster": "https://images.justwatch.com/poster/356465901/s718/summer-holidays.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/356465902/s1440/summer-holidays.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.sonyliv.com/movies/summer-holidays-1090557859",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Laugh Riot",
-      "source": "123telugu"
-    },
-    {
-      "id": "ott-movie-srimathi",
-      "title": "Srimathi",
-      "type": "Movie",
-      "primaryLanguage": "Telugu",
-      "audioLanguages": [
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "zee5",
-      "platformName": "ZEE5",
-      "releaseDate": "2026-12-04",
-      "releaseDateFormatted": "Just Out (4 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Drama",
-        "Kids & Family"
-      ],
-      "imdbRating": 7.5,
-      "certification": "UA13+",
-      "duration": "1h 34m",
-      "director": "Vishvak Khanderao",
-      "cast": [
-        "Nivetha Thomas",
-        "Thiruveer"
-      ],
-      "synopsis": "A newlywed woman defies patriarchal traditions when marriage reduces her dreams to endless chores.",
-      "poster": "https://m.media-amazon.com/images/M/MV5BYjk2MjJlZDctNTUwOS00ZjE2LTgxMzctZGMyODk5Y2EyNDI4XkEyXkFqcGc@._V1_.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/357431183/s1440/srimathi.jpg",
-      "trailerYoutubeId": "KO5_RVDiZik",
-      "watchUrl": "https://www.zee5.com/movies/details/srimathi/0-0-1z51111478",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Feel Good",
-      "source": "123telugu"
     },
     {
       "id": "ott-series-osaathire",
@@ -1084,46 +874,7 @@
       "isMustWatch": true,
       "isDailyPick": false,
       "mood": "Feel Good",
-      "source": "123telugu"
-    },
-    {
-      "id": "ott-movie-dalimb",
-      "title": "Dalimb",
-      "type": "Movie",
-      "primaryLanguage": "Hindi",
-      "audioLanguages": [
-        "Hindi"
-      ],
-      "hasSubtitles": true,
-      "platform": "zee5",
-      "platformName": "ZEE5",
-      "releaseDate": "2026-12-04",
-      "releaseDateFormatted": "Just Out (4 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Drama",
-        "Mystery & Thriller"
-      ],
-      "imdbRating": 7.4,
-      "certification": "U/A 13+",
-      "duration": "2h 3m",
-      "director": "Priya Aven",
-      "cast": [
-        "Jitendra Kumar",
-        "Priya Bapat"
-      ],
-      "synopsis": "Dalimb is a psychological thriller that follows a desperate father's search for his missing child, drawing audiences into a mystery where memory, guilt, and perception collide.",
-      "poster": "https://images.justwatch.com/poster/357575204/s718/dalimb.jpg",
-      "backdrop": "https://images.justwatch.com/poster/357575204/s718/dalimb.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.zee5.com/movies/details/dalimb/0-0-1z51109024",
-      "isMustWatch": false,
-      "isDailyPick": true,
-      "mood": "Mind-Bender",
-      "source": "123telugu"
+      "source": "ottalert"
     },
     {
       "id": "ott-movie-themanwiththebag",
@@ -1153,7 +904,7 @@
         "Comedy",
         "Crime"
       ],
-      "imdbRating": 5.7,
+      "imdbRating": 5.6,
       "certification": "U/A 13+",
       "duration": "1h 54m",
       "director": "Adam Shankman",
@@ -1174,6 +925,87 @@
       "source": "ottalert"
     },
     {
+      "id": "ott-movie-dalimb",
+      "title": "Dalimb",
+      "type": "Movie",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "zee5",
+      "platformName": "ZEE5",
+      "releaseDate": "2026-12-04",
+      "releaseDateFormatted": "Just Out (4 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 7.2,
+      "certification": "U/A 13+",
+      "duration": "2h 3m",
+      "director": "Priya Aven",
+      "cast": [
+        "Jitendra Kumar",
+        "Priya Bapat"
+      ],
+      "synopsis": "Dalimb is a psychological thriller that follows a desperate father's search for his missing child, drawing audiences into a mystery where memory, guilt, and perception collide.",
+      "poster": "https://images.justwatch.com/poster/357575204/s718/dalimb.jpg",
+      "backdrop": "https://images.justwatch.com/poster/357575204/s718/dalimb.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.zee5.com/movies/details/dalimb/0-0-1z51109024",
+      "isMustWatch": false,
+      "isDailyPick": true,
+      "mood": "Mind-Bender",
+      "source": "justwatch"
+    },
+    {
+      "id": "ott-movie-thegallerist",
+      "title": "The Gallerist",
+      "type": "Movie",
+      "primaryLanguage": "English",
+      "audioLanguages": [
+        "English"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-12-04",
+      "releaseDateFormatted": "Just Out (4 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": 5.5,
+      "certification": "UA16+",
+      "duration": "1h 34m",
+      "director": "Cathy Yan",
+      "cast": [
+        "Natalie Portman",
+        "Jenna Ortega",
+        "Catherine Zeta-Jones",
+        "Da'Vine Joy Randolph"
+      ],
+      "synopsis": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+      "poster": "https://images.justwatch.com/poster/358614025/s718/the-gallerist.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/340130808/s1440/the-gallerist.jpg",
+      "trailerYoutubeId": "2ZW9QDB_PHA",
+      "watchUrl": "https://www.netflix.com/title/82004845",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Laugh Riot",
+      "source": "justwatch"
+    },
+    {
       "id": "ott-series-panchayat",
       "title": "Panchayat Season 5",
       "type": "Series",
@@ -1185,10 +1017,10 @@
       "platform": "prime",
       "platformName": "Prime Video",
       "releaseDate": "2026-12-03",
-      "releaseDateFormatted": "Just Out (3 Dec)",
+      "releaseDateFormatted": "3 Dec 2026",
       "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
       "countdownHours": 0,
       "genre": [
         "Web Series"
@@ -1209,7 +1041,7 @@
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Family Binge",
-      "source": "123telugu"
+      "source": "ottalert"
     },
     {
       "id": "ott-series-prideandprejudice",
@@ -1223,17 +1055,17 @@
       "platform": "netflix",
       "platformName": "Netflix",
       "releaseDate": "2026-12-03",
-      "releaseDateFormatted": "Just Out (3 Dec)",
+      "releaseDateFormatted": "3 Dec 2026",
       "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
       "countdownHours": 0,
       "genre": [
         "Comedy",
         "Drama",
         "Romance"
       ],
-      "imdbRating": 6.5,
+      "imdbRating": 6.6,
       "certification": "U/A 13+",
       "duration": "53m",
       "director": "Euros Lyn",
@@ -1274,13 +1106,13 @@
         "Crime",
         "Drama"
       ],
-      "imdbRating": 9.1,
+      "imdbRating": 8.8,
       "certification": "U/A 13+",
       "duration": "28m",
       "director": "Featured Crew",
       "cast": [
         "Renée Arora",
-        "Pranali Singh Rathore"
+        "Manish Gaharwar"
       ],
       "synopsis": "Twins Anuj and Aditya Kalra are seen as rebel and reliable. When a friend dies, Anuj takes blame for Aditya's crime and is jailed. Two years later he returns to silence, a lost love now with his brother, and a town that calls him criminal.",
       "poster": "https://images.justwatch.com/poster/358357323/s718/kiska-kasoor.jpg",
@@ -1316,7 +1148,7 @@
       ],
       "imdbRating": 5,
       "certification": "UA16+",
-      "duration": "38m",
+      "duration": "37m",
       "director": "Michael Cuesta, Anna Foerster",
       "cast": [
         "Gugu Mbatha-Raw",
@@ -1373,44 +1205,6 @@
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Feel Good",
-      "source": "justwatch"
-    },
-    {
-      "id": "ott-series-theboywhostolebillions",
-      "title": "The Boy Who Stole Billions",
-      "type": "Series",
-      "primaryLanguage": "English",
-      "audioLanguages": [
-        "English"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-11-30",
-      "releaseDateFormatted": "30 Nov 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Crime",
-        "Documentary"
-      ],
-      "imdbRating": 6.3,
-      "certification": "U/A 13+",
-      "duration": "46m",
-      "director": "Featured Crew",
-      "cast": [
-        "Sam Bankman-Fried"
-      ],
-      "synopsis": "At 30, Sam Bankman-Fried ran a $32 billion crypto empire until he was convicted of stealing $8 billion in customer funds, one of the biggest frauds in U.S. history. For the first time, he tells his story from prison.",
-      "poster": "https://images.justwatch.com/poster/356245652/s718/the-boy-who-stole-billions.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/356322984/s1440/the-boy-who-stole-billions.jpg",
-      "trailerYoutubeId": "mrAqd_Yxq00",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2fb60fa3-3c2c-482f-a2d9-1a1eb94e21db",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Mind-Bender",
       "source": "justwatch"
     },
     {
@@ -1475,7 +1269,7 @@
       "genre": [
         "Drama"
       ],
-      "imdbRating": 8.2,
+      "imdbRating": 8.1,
       "certification": "U",
       "duration": "2h 30m",
       "director": "Vishal Chaturvedi",
@@ -1650,7 +1444,7 @@
         "Drama",
         "Romance"
       ],
-      "imdbRating": 8.2,
+      "imdbRating": 8.3,
       "certification": "U/A 13+",
       "duration": "1h 0m",
       "director": "Lee Hyung-min",
@@ -1668,46 +1462,6 @@
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Laugh Riot",
-      "source": "justwatch"
-    },
-    {
-      "id": "ott-series-notebook90skadhalflashback",
-      "title": "Notebook 90s – Kadhal Flashback",
-      "type": "Series",
-      "primaryLanguage": "Tamil",
-      "audioLanguages": [
-        "Tamil"
-      ],
-      "hasSubtitles": true,
-      "platform": "sonyliv",
-      "platformName": "Sony LIV",
-      "releaseDate": "2026-11-23",
-      "releaseDateFormatted": "23 Nov 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Drama",
-        "Kids & Family"
-      ],
-      "imdbRating": 7.5,
-      "certification": "UA13+",
-      "duration": "20m",
-      "director": "Featured Crew",
-      "cast": [
-        "Bhavana",
-        "Muzzammil Elias",
-        "Yuva Latchumi"
-      ],
-      "synopsis": "Watch Notebook 90s streaming soon on Sony Vizha and Sony LIV.",
-      "poster": "https://images.justwatch.com/poster/355690083/s718/notebook-90s-kadhal-flashback.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/355690085/s1440/notebook-90s-kadhal-flashback.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.145e2efa-5b00-4525-a677-d12c7d694b28",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Feel Good",
       "source": "justwatch"
     },
     {
@@ -1837,6 +1591,48 @@
       "source": "justwatch"
     },
     {
+      "id": "ott-movie-418",
+      "title": "418",
+      "type": "Movie",
+      "primaryLanguage": "Telugu",
+      "audioLanguages": [
+        "Telugu",
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-11-20",
+      "releaseDateFormatted": "20 Nov 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 6.9,
+      "certification": "A",
+      "duration": "2h 37m",
+      "director": "Featured Crew",
+      "cast": [
+        "Charan Lakkaraju",
+        "Chaithra Achar",
+        "Ramesh Indira",
+        "Kota Jayaram"
+      ],
+      "synopsis": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
+      "poster": "https://images.justwatch.com/poster/354594106/s718/418.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/356242544/s1440/418.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.netflix.com/title/82193859",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Spine Chiller",
+      "source": "justwatch"
+    },
+    {
       "id": "ott-movie-premadaoorali",
       "title": "Premada Oorali",
       "type": "Movie",
@@ -1880,48 +1676,6 @@
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Feel Good",
-      "source": "justwatch"
-    },
-    {
-      "id": "ott-movie-418",
-      "title": "418",
-      "type": "Movie",
-      "primaryLanguage": "Telugu",
-      "audioLanguages": [
-        "Telugu",
-        "Hindi"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-11-20",
-      "releaseDateFormatted": "20 Nov 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Horror",
-        "Mystery & Thriller"
-      ],
-      "imdbRating": 6.9,
-      "certification": "A",
-      "duration": "2h 37m",
-      "director": "Featured Crew",
-      "cast": [
-        "Charan Lakkaraju",
-        "Chaithra Achar",
-        "Ramesh Indira",
-        "Kota Jayaram"
-      ],
-      "synopsis": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
-      "poster": "https://images.justwatch.com/poster/354594106/s718/418.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/356242544/s1440/418.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.netflix.com/title/82193859",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Spine Chiller",
       "source": "justwatch"
     },
     {
@@ -1989,7 +1743,7 @@
         "Drama",
         "Romance"
       ],
-      "imdbRating": 7.3,
+      "imdbRating": 7.2,
       "certification": "U/A 13+",
       "duration": "23m",
       "director": "Featured Crew",
@@ -2029,7 +1783,7 @@
         "Drama",
         "Mystery & Thriller"
       ],
-      "imdbRating": 7.1,
+      "imdbRating": 7,
       "certification": "U/A 13+",
       "duration": "45m",
       "director": "Han Jun-hee",
@@ -2176,54 +1930,6 @@
       "watchUrl": "https://www.hotstar.com/in/1271718306",
       "isMustWatch": true,
       "isDailyPick": true,
-      "mood": "Laugh Riot",
-      "source": "justwatch"
-    },
-    {
-      "id": "ott-movie-madden",
-      "title": "Madden",
-      "type": "Movie",
-      "primaryLanguage": "English",
-      "audioLanguages": [
-        "English",
-        "Hindi",
-        "Japanese",
-        "Kannada",
-        "Malayalam",
-        "Tamil",
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-11-18",
-      "releaseDateFormatted": "18 Nov 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Comedy",
-        "Drama",
-        "Sport"
-      ],
-      "imdbRating": 5.5,
-      "certification": "U/A 13+",
-      "duration": "1h 50m",
-      "director": "David O. Russell",
-      "cast": [
-        "Nicolas Cage",
-        "Christian Bale",
-        "Kathryn Hahn",
-        "Sienna Miller"
-      ],
-      "synopsis": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis—from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game.",
-      "poster": "https://images.justwatch.com/poster/347947101/s718/madden.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/340493239/s1440/madden.jpg",
-      "trailerYoutubeId": "KjOL6n0F0T8",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.084449d5-219e-4b76-b45d-5eeae15bcb93",
-      "isMustWatch": false,
-      "isDailyPick": false,
       "mood": "Laugh Riot",
       "source": "justwatch"
     },
@@ -2595,7 +2301,7 @@
       ],
       "imdbRating": 5.6,
       "certification": "A",
-      "duration": "54m",
+      "duration": "53m",
       "director": "Kari Skogland, Ellen Kuras",
       "cast": [
         "Anthony Mackie",
@@ -2992,6 +2698,98 @@
       "source": "justwatch"
     },
     {
+      "id": "ott-movie-mookuthiamman2",
+      "title": "Mookuthi Amman 2",
+      "type": "Movie",
+      "primaryLanguage": "Tamil",
+      "audioLanguages": [
+        "Tamil",
+        "Telugu",
+        "Hindi",
+        "Kannada",
+        "Malayalam"
+      ],
+      "hasSubtitles": true,
+      "platform": "hotstar",
+      "platformName": "JioHotstar",
+      "releaseDate": "2026-11-06",
+      "releaseDateFormatted": "6 Nov 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Action & Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": 6.6,
+      "certification": "UA16+",
+      "duration": "2h 25m",
+      "director": "Sundar C",
+      "cast": [
+        "Nayanthara",
+        "Urvashi",
+        "Regena Cassandrra",
+        "Yogi Babu"
+      ],
+      "synopsis": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil.",
+      "poster": "https://images.justwatch.com/poster/358614237/s718/mookuthi-amman-2-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/357302406/s1440/mookuthi-amman-2-2026.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.hotstar.com/in/movies/mookuthi-amman-2-mahasakthi/1271728260",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Laugh Riot",
+      "source": "justwatch"
+    },
+    {
+      "id": "ott-movie-summerholidays",
+      "title": "Summer Holidays",
+      "type": "Movie",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi",
+        "Kannada",
+        "Malayalam",
+        "Tamil",
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "sonyliv",
+      "platformName": "Sony LIV",
+      "releaseDate": "2026-11-06",
+      "releaseDateFormatted": "6 Nov 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "imdbRating": 8.9,
+      "certification": "UA7+",
+      "duration": "2h 24m",
+      "director": "Featured Crew",
+      "cast": [
+        "G Rohan Roy",
+        "Vasuki Anand",
+        "Ramana Bhargava",
+        "Harsha Vardhan"
+      ],
+      "synopsis": "A city boy's summer at his grandparents' Godavari village transforms when he befriends a spirited local paper boy. Together they explore rural life through adventures that forge an unforgettable childhood bond.",
+      "poster": "https://images.justwatch.com/poster/356465901/s718/summer-holidays.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/356465902/s1440/summer-holidays.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.sonyliv.com/movies/summer-holidays-1090557859",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Laugh Riot",
+      "source": "justwatch"
+    },
+    {
       "id": "ott-series-campusdrivers",
       "title": "Campus Drivers",
       "type": "Series",
@@ -3036,6 +2834,52 @@
       "isMustWatch": false,
       "isDailyPick": true,
       "mood": "Feel Good",
+      "source": "justwatch"
+    },
+    {
+      "id": "ott-movie-scene",
+      "title": "Scene",
+      "type": "Movie",
+      "primaryLanguage": "Tamil",
+      "audioLanguages": [
+        "Tamil",
+        "Telugu",
+        "Kannada",
+        "Malayalam",
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-11-05",
+      "releaseDateFormatted": "5 Nov 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Action & Adventure",
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": 7.9,
+      "certification": "UA16+",
+      "duration": "2h 29m",
+      "director": "Jithu Madhavan",
+      "cast": [
+        "Suriya",
+        "Nazriya Nazim Fahadh",
+        "Naslen Gafoor",
+        "Anandaraj"
+      ],
+      "synopsis": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+      "poster": "https://images.justwatch.com/poster/347888402/s718/scene.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/356216949/s1440/scene.jpg",
+      "trailerYoutubeId": "1Zydh3CSMYA",
+      "watchUrl": "https://www.netflix.com/title/82685003",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Laugh Riot",
       "source": "justwatch"
     },
     {
@@ -3231,7 +3075,7 @@
         "Crime",
         "Mystery & Thriller"
       ],
-      "imdbRating": 5.7,
+      "imdbRating": 5.6,
       "certification": "U/A 13+",
       "duration": "2h 10m",
       "director": "Featured Crew",
@@ -3241,7 +3085,7 @@
         "Lal",
         "Smeha Manimegalai"
       ],
-      "synopsis": "Inspired by real customs investigations, a relentless battle unfolds against organized smuggling networks, exposing the hidden world of coastal operations, airport cartels and the officers determined to stop them.",
+      "synopsis": "Amar and his friend Dheena make a living doing odd jobs around Chennai port. Burdened by debt, Amar faces losing the house his late father built, where he lives with his mother. He and Dheena approach Lingam, a local smuggling boss, hoping to earn enough money to recover the property. Using stolen customs login details and forged clearance documents, the friends help Lingam move containers through the port. Then Lingam is entrusted with clearing a container carrying 3,000 kilograms of heroin through Mundra port in Gujarat, where a newly appointed customs officer, Murali Krishna, has tightened checks on smuggling.",
       "poster": "https://images.justwatch.com/poster/356904716/s718/enemy-of-the-smuggler-2026.jpg",
       "backdrop": "https://images.justwatch.com/backdrop/358410951/s1440/enemy-of-the-smuggler-2026.jpg",
       "trailerYoutubeId": "kZagJSkk4zo",
@@ -3402,8 +3246,8 @@
         "Mystery & Thriller"
       ],
       "imdbRating": 5.4,
-      "certification": "U/A 13+",
-      "duration": "22m",
+      "certification": "UA16+",
+      "duration": "23m",
       "director": "Featured Crew",
       "cast": [
         "Rachana Mistry",
@@ -3528,7 +3372,7 @@
         "Drama",
         "Mystery & Thriller"
       ],
-      "imdbRating": 6.4,
+      "imdbRating": 6.3,
       "certification": "UA13+",
       "duration": "2h 12m",
       "director": "Featured Crew",
@@ -3540,7 +3384,7 @@
       ],
       "synopsis": "Orijinal is a time-travel story that blends humour, fantasy, thriller, and emotion. At its heart is the unusual bond between two versions of the same person from different timelines.",
       "poster": "https://images.justwatch.com/poster/355340103/s718/orijinal.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/358612447/s1440/orijinal.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/359023566/s1440/orijinal.jpg",
       "trailerYoutubeId": null,
       "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.86fb40b5-436c-4210-807d-bb646ef1bf69",
       "isMustWatch": false,
@@ -3594,6 +3438,48 @@
       "isMustWatch": false,
       "isDailyPick": false,
       "mood": "Mind-Bender",
+      "source": "justwatch"
+    },
+    {
+      "id": "ott-movie-titans",
+      "title": "Titans",
+      "type": "Movie",
+      "primaryLanguage": "Malayalam",
+      "audioLanguages": [
+        "Malayalam"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-10-22",
+      "releaseDateFormatted": "22 Oct 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Comedy",
+        "Fantasy",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 5.4,
+      "certification": "UA16+",
+      "duration": "2h 35m",
+      "director": "Prince Joy",
+      "cast": [
+        "Jayasurya",
+        "Vinayakan",
+        "Sunny Wayne",
+        "Indrans"
+      ],
+      "synopsis": "Antony Yakuza and roommate Anwar pull one last job for respect in Fort Kochi. Their getaway driver Rejimon has hidden motives that turn a straightforward heist into a chaotic mix of crime, mystery, and fantasy.",
+      "poster": "https://images.justwatch.com/poster/346729857/s718/titans-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/358356538/s1440/titans-2026.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d478ae45-53d3-4017-b969-d4518e0ecb5b",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Laugh Riot",
       "source": "justwatch"
     },
     {
@@ -3722,52 +3608,6 @@
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Laugh Riot",
-      "source": "justwatch"
-    },
-    {
-      "id": "ott-movie-garividilakshmi",
-      "title": "Garividi Lakshmi",
-      "type": "Movie",
-      "primaryLanguage": "Hindi",
-      "audioLanguages": [
-        "Hindi",
-        "Kannada",
-        "Malayalam",
-        "Tamil",
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-10-17",
-      "releaseDateFormatted": "17 Oct 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Drama",
-        "Kids & Family",
-        "Music & Musical"
-      ],
-      "imdbRating": 8,
-      "certification": "UA13+",
-      "duration": "2h 30m",
-      "director": "Featured Crew",
-      "cast": [
-        "Anandhi",
-        "Naresh",
-        "Raasi",
-        "Rag Mayur"
-      ],
-      "synopsis": "The life of Garividi Lakshmi, a legendary folk singer from Andhra Pradesh who performed Burrakatha and transformed the traditional art form into a movement, winning thousands of hearts with her songs.",
-      "poster": "https://images.justwatch.com/poster/358231360/s718/garividi-lakshmi.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/355649358/s1440/garividi-lakshmi.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2a87b81b-1a6b-42d3-b0e3-d90ddab4c049",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Feel Good",
       "source": "justwatch"
     },
     {
@@ -3965,7 +3805,7 @@
         "Crime",
         "Mystery & Thriller"
       ],
-      "imdbRating": 7.2,
+      "imdbRating": 7.1,
       "certification": "A",
       "duration": "2h 11m",
       "director": "Featured Crew",
@@ -4023,6 +3863,48 @@
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Mind-Bender",
+      "source": "justwatch"
+    },
+    {
+      "id": "ott-series-avatarsevenhavens",
+      "title": "Avatar: Seven Havens",
+      "type": "Series",
+      "primaryLanguage": "English",
+      "audioLanguages": [
+        "English"
+      ],
+      "hasSubtitles": true,
+      "platform": "hotstar",
+      "platformName": "JioHotstar",
+      "releaseDate": "2026-10-09",
+      "releaseDateFormatted": "9 Oct 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Action & Adventure",
+        "Animation",
+        "Fantasy"
+      ],
+      "imdbRating": 8.1,
+      "certification": "U/A 13+",
+      "duration": "23m",
+      "director": "Kenji Ono, Jen Bennett",
+      "cast": [
+        "Saheli Khan",
+        "Aishwarya 'Aishu' Devan",
+        "Major Curda",
+        "Akshay Khanna"
+      ],
+      "synopsis": "In a world shattered by a devastating cataclysm, a young Earthbender discovers she's the new Avatar after Korra. But in this dangerous era, that title marks her as humanity's destroyer, not its savior. Hunted by both human and spirit enemies, she and her long-lost twin must uncover their mysterious origins and save the Seven Havens before civilization's last strongholds collapse.",
+      "poster": "https://images.justwatch.com/poster/348584130/s718/avatar-seven-havens.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/332514302/s1440/avatar-seven-havens.jpg",
+      "trailerYoutubeId": "nhdh962_ee0",
+      "watchUrl": "https://www.hotstar.com/in/1271714399",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Adrenaline Rush",
       "source": "justwatch"
     },
     {
@@ -4114,44 +3996,6 @@
       "source": "justwatch"
     },
     {
-      "id": "ott-series-ishqaishqa",
-      "title": "Ishqa Ishqa",
-      "type": "Series",
-      "primaryLanguage": "Hindi",
-      "audioLanguages": [
-        "Hindi"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-10-02",
-      "releaseDateFormatted": "2 Oct 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Romance"
-      ],
-      "imdbRating": 8.2,
-      "certification": "U/A 13+",
-      "duration": "23m",
-      "director": "Featured Crew",
-      "cast": [
-        "Helly Shah",
-        "Satyajeet Dubey"
-      ],
-      "synopsis": "Successful writer Kabir dates Suhani, who brings peace to his life. While writing the sequel to his hit novel Ishqa Ishqa, inspired by childhood love Arohi, her return brings fresh inspiration but threatens his relationship with Suhani.",
-      "poster": "https://images.justwatch.com/poster/355267204/s718/ishqa-ishqa.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/355258505/s1440/ishqa-ishqa.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.329d20dd-269d-4609-90a6-4da4d8d37745",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Feel Good",
-      "source": "justwatch"
-    },
-    {
       "id": "ott-movie-anbilavan",
       "title": "Anbil Avan",
       "type": "Movie",
@@ -4177,7 +4021,7 @@
         "Drama",
         "Mystery & Thriller"
       ],
-      "imdbRating": 7,
+      "imdbRating": 6.9,
       "certification": "UA16+",
       "duration": "2h 38m",
       "director": "Featured Crew",
@@ -4193,7 +4037,7 @@
       "trailerYoutubeId": "h5UFAz7LsSo",
       "watchUrl": "https://www.sonyliv.com/movies/anbil-avan-1090554778",
       "isMustWatch": false,
-      "isDailyPick": true,
+      "isDailyPick": false,
       "mood": "Adrenaline Rush",
       "source": "justwatch"
     },
@@ -4264,7 +4108,7 @@
       "imdbRating": 7.5,
       "certification": "A",
       "duration": "1h 58m",
-      "director": "Navjot Gulati, Vipasha Arvind",
+      "director": "Vipasha Arvind, Navjot Gulati",
       "cast": [
         "Mrunal Thakur",
         "Huma Qureshi",
@@ -4472,7 +4316,7 @@
         "Drama",
         "Mystery & Thriller"
       ],
-      "imdbRating": 8.4,
+      "imdbRating": 8.3,
       "certification": "A",
       "duration": "56m",
       "director": "Nitya Mehra, Karan Kapadia",
@@ -4684,12 +4528,11 @@
       "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
       "countdownHours": 0,
       "genre": [
-        "Action & Adventure",
         "Drama"
       ],
       "imdbRating": 7.5,
       "certification": "A",
-      "duration": "2h 50m",
+      "duration": "2h 54m",
       "director": "Srikanth Odela",
       "cast": [
         "Nani",
@@ -4704,7 +4547,7 @@
       "watchUrl": "https://www.netflix.com/title/82134615",
       "isMustWatch": true,
       "isDailyPick": true,
-      "mood": "Adrenaline Rush",
+      "mood": "Feel Good",
       "source": "justwatch"
     },
     {
@@ -4893,7 +4736,7 @@
         "Crime",
         "Mystery & Thriller"
       ],
-      "imdbRating": 5.7,
+      "imdbRating": 5.6,
       "certification": "UA16+",
       "duration": "2h 27m",
       "director": "Balaaji",
@@ -4998,6 +4841,54 @@
       "source": "justwatch"
     },
     {
+      "id": "ott-series-neagley",
+      "title": "Neagley",
+      "type": "Series",
+      "primaryLanguage": "English",
+      "audioLanguages": [
+        "English",
+        "Hindi",
+        "Japanese",
+        "Kannada",
+        "Malayalam",
+        "Tamil",
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-09-16",
+      "releaseDateFormatted": "16 Sept 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": 7.6,
+      "certification": "U/A 13+",
+      "duration": "49m",
+      "director": "Gary Fleder, MJ Bassett",
+      "cast": [
+        "Maria Sten",
+        "Greyston Holt",
+        "Adeline Rudolph",
+        "Jasper Jones"
+      ],
+      "synopsis": "Neagley, drawing from her experience with Jack Reacher and the 110 Special Investigators, embarks on a perilous mission to expose a sinister threat, risking her life to unravel the mystery.",
+      "poster": "https://images.justwatch.com/poster/354898861/s718/neagley.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/346871386/s1440/neagley.jpg",
+      "trailerYoutubeId": "e4R4guZS0WU",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0c878a9a-52c2-480f-bc3e-5f833b511f87",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Adrenaline Rush",
+      "source": "justwatch"
+    },
+    {
       "id": "ott-movie-pradhamadrishtiyakuttakkar",
       "title": "Pradhama Drishtiya Kuttakkar",
       "type": "Movie",
@@ -5064,7 +4955,7 @@
       "imdbRating": 7.5,
       "certification": "U/A 13+",
       "duration": "29m",
-      "director": "Konarak Mukherjee, Kenny Basumatary",
+      "director": "Kenny Basumatary, Rohan Ghose",
       "cast": [
         "Asha Negi",
         "Vishal Vashishtha",
@@ -5205,6 +5096,50 @@
       "isMustWatch": false,
       "isDailyPick": false,
       "mood": "Laugh Riot",
+      "source": "justwatch"
+    },
+    {
+      "id": "ott-series-theordinaryjackpot",
+      "title": "The Ordinary Jackpot",
+      "type": "Series",
+      "primaryLanguage": "English",
+      "audioLanguages": [
+        "English",
+        "Hindi",
+        "Korean",
+        "Tamil",
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-09-10",
+      "releaseDateFormatted": "10 Sept 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Drama"
+      ],
+      "imdbRating": 7.5,
+      "certification": "U/A 13+",
+      "duration": "47m",
+      "director": "Yoon Young-bin",
+      "cast": [
+        "Lee Jun-hyuk",
+        "Seo Hyun-woo",
+        "Oh Dae-hwan",
+        "Ok Ja-yeon"
+      ],
+      "synopsis": "An ordinary office worker wins the lottery – the amount isn't enough for him to quit his job, but it's enough to give him a new outlook on life.",
+      "poster": "https://images.justwatch.com/poster/354790116/s718/the-ordinary-jackpot.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/354790121/s1440/the-ordinary-jackpot.jpg",
+      "trailerYoutubeId": "vAtzkLX_8no",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c9810964-b358-48cc-ad6b-223b3209e1b8",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Feel Good",
       "source": "justwatch"
     },
     {
@@ -5387,6 +5322,51 @@
       "source": "justwatch"
     },
     {
+      "id": "ott-movie-hi",
+      "title": "Hi :)",
+      "type": "Movie",
+      "primaryLanguage": "Kannada",
+      "audioLanguages": [
+        "Kannada",
+        "Malayalam",
+        "Tamil",
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "zee5",
+      "platformName": "ZEE5",
+      "releaseDate": "2026-08-28",
+      "releaseDateFormatted": "28 Aug 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Comedy",
+        "Drama",
+        "Kids & Family"
+      ],
+      "imdbRating": 7.7,
+      "certification": "UA13+",
+      "duration": "2h 24m",
+      "director": "Vishnu Edavan",
+      "cast": [
+        "Kavin Raj",
+        "Nayanthara",
+        "K. Bhagyaraj",
+        "Prabhu"
+      ],
+      "synopsis": "Two individuals initially exchange a simple \"Hi,\" but through a series of chance encounters, shared experiences, and deep conversations, they gradually develop a strong connection and eventually fall in love.",
+      "poster": "https://images.justwatch.com/poster/351490796/s718/hi.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/354213836/s1440/hi.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.zee5.com/movies/details/hi/0-0-1z51083605",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Laugh Riot",
+      "source": "justwatch"
+    },
+    {
       "id": "ott-movie-thedogstars",
       "title": "The Dog Stars",
       "type": "Movie",
@@ -5410,7 +5390,7 @@
       ],
       "imdbRating": 6.2,
       "certification": "U/A 13+",
-      "duration": "1h 59m",
+      "duration": "1h 58m",
       "director": "Ridley Scott",
       "cast": [
         "Jacob Elordi",
@@ -5691,6 +5671,47 @@
       "source": "justwatch"
     },
     {
+      "id": "ott-series-yehfitoortera",
+      "title": "Yeh Fitoor Tera",
+      "type": "Series",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "hotstar",
+      "platformName": "JioHotstar",
+      "releaseDate": "2026-08-05",
+      "releaseDateFormatted": "5 Aug 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": 8.7,
+      "certification": "UA13+",
+      "duration": "25m",
+      "director": "Featured Crew",
+      "cast": [
+        "Ishaan Dhawan",
+        "Debchandrima Singha Roy",
+        "Sanjeev Seth",
+        "Aman Verma"
+      ],
+      "synopsis": "Saumya, a reclusive young woman burdened by traumatic past fears, lives a quiet life shielded from the world. Everything changes when she meets Jeet, a bold, free-spirited rebel who enters her life with fierce intensity.",
+      "poster": "https://images.justwatch.com/poster/354526503/s718/yeh-fitoor-tera.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/348278998/s1440/yeh-fitoor-tera.jpg",
+      "trailerYoutubeId": "qt7PUsnJIvI",
+      "watchUrl": "https://www.hotstar.com/in/1641029374",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Feel Good",
+      "source": "justwatch"
+    },
+    {
       "id": "ott-series-sterlingpoint",
       "title": "Sterling Point",
       "type": "Series",
@@ -5761,7 +5782,7 @@
       ],
       "imdbRating": 7.8,
       "certification": "UA13+",
-      "duration": "2h 25m",
+      "duration": "2h 30m",
       "director": "Destin Daniel Cretton",
       "cast": [
         "Tom Holland",
@@ -6247,48 +6268,6 @@
       "isMustWatch": false,
       "isDailyPick": true,
       "mood": "Adrenaline Rush",
-      "source": "justwatch"
-    },
-    {
-      "id": "ott-series-iwillfindyou",
-      "title": "I Will Find You",
-      "type": "Series",
-      "primaryLanguage": "English",
-      "audioLanguages": [
-        "English"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-06-18",
-      "releaseDateFormatted": "18 Jun 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Crime",
-        "Drama",
-        "Mystery & Thriller"
-      ],
-      "imdbRating": 7.1,
-      "certification": "UA16+",
-      "duration": "41m",
-      "director": "Adam Davidson, Maggie Kiley",
-      "cast": [
-        "Sam Worthington",
-        "Britt Lower",
-        "Chi McBride",
-        "Logan Browning"
-      ],
-      "synopsis": "Wrongfully imprisoned for murdering his own son, a father sets out on a desperate rescue mission after learning the boy may still be alive.",
-      "poster": "https://images.justwatch.com/poster/346499080/s718/i-will-find-you.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/350701563/s1440/i-will-find-you.jpg",
-      "trailerYoutubeId": "ZRDp88kZn2A",
-      "watchUrl": "https://www.netflix.com/title/81509368",
-      "isMustWatch": false,
-      "isDailyPick": true,
-      "mood": "Mind-Bender",
       "source": "justwatch"
     }
   ]
