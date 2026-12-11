@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T19:41:20.478Z",
-  "todayIST": "2026-12-11",
-  "count": 147,
+  "updatedAt": "2026-12-11T20:51:11.353Z",
+  "todayIST": "2026-12-12",
+  "count": 150,
   "sources": [
     "123telugu.com",
     "ottalert.com.in",
@@ -26,7 +26,7 @@
       "timing": "upcoming_series",
       "statusBadge": "Upcoming Series",
       "badgeColor": "bg-purple-500/20 text-purple-300 border-purple-500/30",
-      "countdownHours": 840,
+      "countdownHours": 816,
       "genre": [
         "Mystery & Thriller",
         "Science-Fiction"
@@ -65,7 +65,7 @@
       "timing": "next_week",
       "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 168,
+      "countdownHours": 144,
       "genre": [
         "Web Series"
       ],
@@ -84,6 +84,47 @@
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Family Binge",
+      "source": "123telugu"
+    },
+    {
+      "id": "ott-movie-ramayana",
+      "title": "Ramayana",
+      "type": "Movie",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi",
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "hotstar",
+      "platformName": "JioHotstar",
+      "releaseDate": "2026-12-17",
+      "releaseDateFormatted": "17 Dec 2026",
+      "timing": "next_week",
+      "statusBadge": "Releasing Next Week",
+      "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
+      "countdownHours": 120,
+      "genre": [
+        "Action & Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": 8.1,
+      "certification": "U",
+      "duration": "3h 13m",
+      "director": "Nitesh Tiwari",
+      "cast": [
+        "Ranbir Kapoor",
+        "Yash"
+      ],
+      "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "poster": "https://images.justwatch.com/poster/357176145/s718/ramayana.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/356460805/s1440/ramayana.jpg",
+      "trailerYoutubeId": "1zip1rNaNYs",
+      "watchUrl": "https://www.hotstar.com/in",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Adrenaline Rush",
       "source": "123telugu"
     },
     {
@@ -107,7 +148,7 @@
       "timing": "next_week",
       "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 144,
+      "countdownHours": 120,
       "genre": [
         "Comedy",
         "Drama",
@@ -149,8 +190,9 @@
       "timing": "next_week",
       "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 144,
+      "countdownHours": 120,
       "genre": [
+        "Action & Adventure",
         "Crime",
         "Mystery & Thriller"
       ],
@@ -169,7 +211,7 @@
       "watchUrl": "https://www.netflix.com/in/",
       "isMustWatch": true,
       "isDailyPick": true,
-      "mood": "Mind-Bender",
+      "mood": "Adrenaline Rush",
       "source": "123telugu"
     },
     {
@@ -188,7 +230,7 @@
       "timing": "next_week",
       "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 144,
+      "countdownHours": 120,
       "genre": [
         "Drama",
         "Kids & Family",
@@ -226,11 +268,11 @@
       "platform": "etvwin",
       "platformName": "ETV Win",
       "releaseDate": "2026-12-13",
-      "releaseDateFormatted": "In 2 Days (13 Dec)",
+      "releaseDateFormatted": "In 1 Day (13 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 2 Days",
-      "badgeColor": "bg-amber-500/20 text-amber-300 border-amber-500/40",
-      "countdownHours": 48,
+      "statusBadge": "Drops in 1 Day",
+      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+      "countdownHours": 24,
       "genre": [
         "Drama"
       ],
@@ -253,213 +295,6 @@
       "source": "123telugu"
     },
     {
-      "id": "ott-movie-itluarjuna",
-      "title": "Itlu Arjuna",
-      "type": "Movie",
-      "primaryLanguage": "Telugu",
-      "audioLanguages": [
-        "Telugu",
-        "Tamil",
-        "Hindi",
-        "Kannada",
-        "Malayalam"
-      ],
-      "hasSubtitles": true,
-      "platform": "hotstar",
-      "platformName": "JioHotstar",
-      "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "Today (11 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
-      "genre": [
-        "Action & Adventure",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": 9.7,
-      "certification": "UA16+",
-      "duration": "2h 44m",
-      "director": "Mahesh Uppala",
-      "cast": [
-        "Anaswara Rajan",
-        "Nagarjuna Akkineni"
-      ],
-      "synopsis": "A mute man with exceptional skills falls in love, proving that true feelings do not always need words.",
-      "poster": "https://images.justwatch.com/poster/358272628/s718/itllu-arjuna.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/357623168/s1440/itllu-arjuna.jpg",
-      "trailerYoutubeId": "ODlW6PdzAYE",
-      "watchUrl": "https://www.hotstar.com/in",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Adrenaline Rush",
-      "source": "123telugu"
-    },
-    {
-      "id": "ott-movie-dnk",
-      "title": "DNK",
-      "type": "Movie",
-      "primaryLanguage": "Telugu",
-      "audioLanguages": [
-        "Telugu",
-        "Tamil",
-        "Hindi",
-        "Kannada",
-        "Malayalam"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "Today (11 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
-      "genre": [
-        "Drama"
-      ],
-      "imdbRating": 7.5,
-      "certification": "U/A 13+",
-      "duration": "2h 15m",
-      "director": "Featured Crew",
-      "cast": [
-        "Sabi"
-      ],
-      "synopsis": "DNK streaming in Telugu on Netflix.",
-      "poster": "https://m.media-amazon.com/images/M/MV5BYTMyNTAwYzMtNzVjYy00OWZiLTkwZWYtMzJkODZkMDVmYmI4XkEyXkFqcGc@._V1_.jpg",
-      "backdrop": "https://m.media-amazon.com/images/M/MV5BYTMyNTAwYzMtNzVjYy00OWZiLTkwZWYtMzJkODZkMDVmYmI4XkEyXkFqcGc@._V1_.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.netflix.com/in/",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Feel Good",
-      "source": "123telugu"
-    },
-    {
-      "id": "ott-movie-bhogi",
-      "title": "Bhogi",
-      "type": "Movie",
-      "primaryLanguage": "Telugu",
-      "audioLanguages": [
-        "Telugu",
-        "Tamil"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "Today (11 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
-      "genre": [
-        "Action & Adventure",
-        "Drama",
-        "History"
-      ],
-      "imdbRating": 9.5,
-      "certification": "A",
-      "duration": "2h 34m",
-      "director": "Sampath Nandi",
-      "cast": [
-        "Sharwanand",
-        "Anupama Parameswaran",
-        "Dimple Hayathi"
-      ],
-      "synopsis": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
-      "poster": "https://images.justwatch.com/poster/350590749/s718/bhogi.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/358257104/s1440/bhogi.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ab4aeae-5cb1-47f2-8cbb-1076bf25f006",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Adrenaline Rush",
-      "source": "123telugu"
-    },
-    {
-      "id": "ott-movie-prahaar",
-      "title": "Prahaar",
-      "type": "Movie",
-      "primaryLanguage": "Hindi",
-      "audioLanguages": [
-        "Hindi"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "Today (11 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
-      "genre": [
-        "Crime",
-        "Drama",
-        "History"
-      ],
-      "imdbRating": 8.5,
-      "certification": "UA16+",
-      "duration": "2h 21m",
-      "director": "Avinash Arun",
-      "cast": [
-        "Wamiqa Gabbi",
-        "Jaideep Ahlawat"
-      ],
-      "synopsis": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
-      "poster": "https://images.justwatch.com/poster/350092131/s718/prahaar.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/355390418/s1440/prahaar.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.netflix.com/in/",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Mind-Bender",
-      "source": "123telugu"
-    },
-    {
-      "id": "ott-series-drhassan",
-      "title": "Dr. Hassan",
-      "type": "Series",
-      "primaryLanguage": "Hindi",
-      "audioLanguages": [
-        "Hindi",
-        "Tamil",
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "hotstar",
-      "platformName": "JioHotstar",
-      "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "Today (11 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
-      "genre": [
-        "Web Series"
-      ],
-      "imdbRating": 7.5,
-      "certification": "U/A 13+",
-      "duration": "Season Release",
-      "director": "Featured Crew",
-      "cast": [
-        "Nawazuddin Siddiqui",
-        "Jason Tham"
-      ],
-      "synopsis": "An Indian take on the medical drama House, with Nawazuddin Siddiqui as the brilliant but difficult Dr. Hassan and Dia Mirza also starring. Rohan Sippy directs. It was due on December 11, but JioHotstar has moved it to early 2027, with no new date yet. We will update this page when a date is announced.",
-      "poster": "https://m.media-amazon.com/images/M/MV5BNDA1NDcwOGEtZjJlMC00ZmNmLTgzOWYtYmQyMjZlYjUxZjM2XkEyXkFqcGc@._V1_.jpg",
-      "backdrop": "https://m.media-amazon.com/images/M/MV5BNDA1NDcwOGEtZjJlMC00ZmNmLTgzOWYtYmQyMjZlYjUxZjM2XkEyXkFqcGc@._V1_.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.hotstar.com/in",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Family Binge",
-      "source": "ottalert"
-    },
-    {
       "id": "ott-movie-drishyamtheconclusion",
       "title": "Drishyam: The Conclusion",
       "type": "Movie",
@@ -470,8 +305,8 @@
       "hasSubtitles": true,
       "platform": "netflix",
       "platformName": "Netflix",
-      "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "Today (11 Dec)",
+      "releaseDate": "2026-12-12",
+      "releaseDateFormatted": "Today (12 Dec)",
       "timing": "next_day",
       "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
@@ -514,8 +349,8 @@
       "hasSubtitles": true,
       "platform": "prime",
       "platformName": "Prime Video",
-      "releaseDate": "2026-12-11",
-      "releaseDateFormatted": "Today (11 Dec)",
+      "releaseDate": "2026-12-12",
+      "releaseDateFormatted": "Today (12 Dec)",
       "timing": "next_day",
       "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
@@ -546,6 +381,255 @@
       "source": "ottalert"
     },
     {
+      "id": "ott-movie-itluarjuna",
+      "title": "Itlu Arjuna",
+      "type": "Movie",
+      "primaryLanguage": "Telugu",
+      "audioLanguages": [
+        "Telugu",
+        "Tamil",
+        "Hindi",
+        "Kannada",
+        "Malayalam"
+      ],
+      "hasSubtitles": true,
+      "platform": "hotstar",
+      "platformName": "JioHotstar",
+      "releaseDate": "2026-12-11",
+      "releaseDateFormatted": "Just Out (11 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": 9.7,
+      "certification": "UA16+",
+      "duration": "2h 44m",
+      "director": "Mahesh Uppala",
+      "cast": [
+        "Anaswara Rajan",
+        "Nagarjuna Akkineni"
+      ],
+      "synopsis": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past — until an unexpected encounter draws him into a massive criminal plot.",
+      "poster": "https://images.justwatch.com/poster/358272628/s718/itllu-arjuna.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/357623168/s1440/itllu-arjuna.jpg",
+      "trailerYoutubeId": "ODlW6PdzAYE",
+      "watchUrl": "https://www.hotstar.com/in/movies/itllu-arjuna/1271729323",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Adrenaline Rush",
+      "source": "123telugu"
+    },
+    {
+      "id": "ott-movie-dnk",
+      "title": "DNK",
+      "type": "Movie",
+      "primaryLanguage": "Telugu",
+      "audioLanguages": [
+        "Telugu",
+        "Tamil",
+        "Hindi",
+        "Kannada",
+        "Malayalam"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-12-11",
+      "releaseDateFormatted": "Just Out (11 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Drama"
+      ],
+      "imdbRating": 7.5,
+      "certification": "U/A 13+",
+      "duration": "2h 15m",
+      "director": "Featured Crew",
+      "cast": [
+        "Sabi"
+      ],
+      "synopsis": "Social media fame Mouli’s second movie, Donga Naa Koduku, was later renamed DNK due to censor issues. The movie has now started streaming on Netflix. The film didn’t get much attention in theatres, but it is now available in five languages on OTT – Telugu, Hindi, Tamil, Kannada and Malayalam. This could help the movie ",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYTMyNTAwYzMtNzVjYy00OWZiLTkwZWYtMzJkODZkMDVmYmI4XkEyXkFqcGc@._V1_.jpg",
+      "backdrop": "https://m.media-amazon.com/images/M/MV5BYTMyNTAwYzMtNzVjYy00OWZiLTkwZWYtMzJkODZkMDVmYmI4XkEyXkFqcGc@._V1_.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.netflix.com/in/",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Feel Good",
+      "source": "123telugu"
+    },
+    {
+      "id": "ott-movie-bhogi",
+      "title": "Bhogi",
+      "type": "Movie",
+      "primaryLanguage": "Telugu",
+      "audioLanguages": [
+        "Telugu",
+        "Hindi",
+        "Kannada",
+        "Tamil"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-12-11",
+      "releaseDateFormatted": "Just Out (11 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Action & Adventure",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": 9.5,
+      "certification": "A",
+      "duration": "2h 34m",
+      "director": "Sampath Nandi",
+      "cast": [
+        "Sharwanand",
+        "Anupama Parameswaran",
+        "Dimple Hayathi"
+      ],
+      "synopsis": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
+      "poster": "https://images.justwatch.com/poster/350590749/s718/bhogi.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/358257104/s1440/bhogi.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ab4aeae-5cb1-47f2-8cbb-1076bf25f006",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Adrenaline Rush",
+      "source": "123telugu"
+    },
+    {
+      "id": "ott-movie-mayalady",
+      "title": "Maya Lady",
+      "type": "Movie",
+      "primaryLanguage": "Telugu",
+      "audioLanguages": [
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-12-11",
+      "releaseDateFormatted": "Just Out (11 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Comedy",
+        "Mystery & Thriller",
+        "Romance"
+      ],
+      "imdbRating": 9.2,
+      "certification": "U/A 13+",
+      "duration": "2h 8m",
+      "director": "Featured Crew",
+      "cast": [
+        "Rakesh Varre",
+        "Satya"
+      ],
+      "synopsis": "A self-defence coach falls for a gentle girl who finds lost things, until a wild, fearless woman starts appearing at every turn. To win his love, he must face a past she wont talk about and a rival he cant fight.",
+      "poster": "https://images.justwatch.com/poster/357155772/s718/maya-lady.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/359050530/s1440/maya-lady.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1a7d92e9-af6d-41c9-964f-54579eedd02d",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Laugh Riot",
+      "source": "123telugu"
+    },
+    {
+      "id": "ott-movie-prahaar",
+      "title": "Prahaar",
+      "type": "Movie",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-12-11",
+      "releaseDateFormatted": "Just Out (11 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Crime",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": 8.5,
+      "certification": "UA16+",
+      "duration": "2h 21m",
+      "director": "Avinash Arun",
+      "cast": [
+        "Wamiqa Gabbi",
+        "Jaideep Ahlawat"
+      ],
+      "synopsis": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
+      "poster": "https://images.justwatch.com/poster/350092131/s718/prahaar.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/355390418/s1440/prahaar.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.netflix.com/title/83075035",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Mind-Bender",
+      "source": "123telugu"
+    },
+    {
+      "id": "ott-series-drhassan",
+      "title": "Dr. Hassan",
+      "type": "Series",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi",
+        "Tamil",
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "hotstar",
+      "platformName": "JioHotstar",
+      "releaseDate": "2026-12-11",
+      "releaseDateFormatted": "Just Out (11 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Web Series"
+      ],
+      "imdbRating": 7.5,
+      "certification": "U/A 13+",
+      "duration": "Season Release",
+      "director": "Featured Crew",
+      "cast": [
+        "Nawazuddin Siddiqui",
+        "Jason Tham"
+      ],
+      "synopsis": "An Indian take on the medical drama House, with Nawazuddin Siddiqui as the brilliant but difficult Dr. Hassan and Dia Mirza also starring. Rohan Sippy directs. It was due on December 11, but JioHotstar has moved it to early 2027, with no new date yet. We will update this page when a date is announced.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDA1NDcwOGEtZjJlMC00ZmNmLTgzOWYtYmQyMjZlYjUxZjM2XkEyXkFqcGc@._V1_.jpg",
+      "backdrop": "https://m.media-amazon.com/images/M/MV5BNDA1NDcwOGEtZjJlMC00ZmNmLTgzOWYtYmQyMjZlYjUxZjM2XkEyXkFqcGc@._V1_.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.hotstar.com/in",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Family Binge",
+      "source": "ottalert"
+    },
+    {
       "id": "ott-movie-bouma",
       "title": "Bouma",
       "type": "Movie",
@@ -568,7 +652,7 @@
         "Horror",
         "Mystery & Thriller"
       ],
-      "imdbRating": 8.3,
+      "imdbRating": 8.2,
       "certification": "A",
       "duration": "1h 55m",
       "director": "Featured Crew",
@@ -648,23 +732,21 @@
         "Drama",
         "Mystery & Thriller"
       ],
-      "imdbRating": 7.5,
+      "imdbRating": 6.9,
       "certification": "U/A 13+",
       "duration": "55m",
       "director": "Anne Sewitsky",
       "cast": [
         "Melissa McCarthy",
-        "Clive Owen",
-        "Emily Mitchell",
-        "Garrett Hedlund"
+        "Clive Owen"
       ],
       "synopsis": "A limited series with Melissa McCarthy as Patsy Ramsey and Clive Owen as John Ramsey, arriving weeks before the 30th anniversary of the case. Netflix lists the release date as December 10.",
       "poster": "https://images.justwatch.com/poster/358413307/s718/the-murder-of-jonbenet-ramsey.jpg",
       "backdrop": "https://images.justwatch.com/backdrop/357719968/s1440/the-murder-of-jonbenet-ramsey.jpg",
       "trailerYoutubeId": null,
       "watchUrl": "https://www.netflix.com/title/82925778",
-      "isMustWatch": true,
-      "isDailyPick": true,
+      "isMustWatch": false,
+      "isDailyPick": false,
       "mood": "Mind-Bender",
       "source": "ottalert"
     },
@@ -734,7 +816,7 @@
       "genre": [
         "Drama"
       ],
-      "imdbRating": 8.2,
+      "imdbRating": 7.4,
       "certification": "U/A 13+",
       "duration": "45m",
       "director": "Marek Lechki, Mateusz Rakowicz",
@@ -747,7 +829,7 @@
       "backdrop": "https://images.justwatch.com/backdrop/355489569/s1440/the-riot.jpg",
       "trailerYoutubeId": "XDijWrfR0-I",
       "watchUrl": "https://www.netflix.com/title/81756630",
-      "isMustWatch": true,
+      "isMustWatch": false,
       "isDailyPick": true,
       "mood": "Feel Good",
       "source": "ottalert"
@@ -847,10 +929,10 @@
       "platform": "netflix",
       "platformName": "Netflix",
       "releaseDate": "2026-12-04",
-      "releaseDateFormatted": "Just Out (4 Dec)",
+      "releaseDateFormatted": "4 Dec 2026",
       "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
       "countdownHours": 0,
       "genre": [
         "Drama",
@@ -894,10 +976,10 @@
       "platform": "prime",
       "platformName": "Prime Video",
       "releaseDate": "2026-12-04",
-      "releaseDateFormatted": "Just Out (4 Dec)",
+      "releaseDateFormatted": "4 Dec 2026",
       "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
       "countdownHours": 0,
       "genre": [
         "Action & Adventure",
@@ -909,10 +991,8 @@
       "duration": "1h 54m",
       "director": "Adam Shankman",
       "cast": [
-        "Alan Ritchson",
         "Arnold Schwarzenegger",
-        "Awkwafina",
-        "Michael Cyril Creighton"
+        "Alan Ritchson"
       ],
       "synopsis": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "poster": "https://images.justwatch.com/poster/356486805/s718/the-man-with-the-bag.jpg",
@@ -936,10 +1016,10 @@
       "platform": "zee5",
       "platformName": "ZEE5",
       "releaseDate": "2026-12-04",
-      "releaseDateFormatted": "Just Out (4 Dec)",
+      "releaseDateFormatted": "4 Dec 2026",
       "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
       "countdownHours": 0,
       "genre": [
         "Drama",
@@ -975,10 +1055,10 @@
       "platform": "netflix",
       "platformName": "Netflix",
       "releaseDate": "2026-12-04",
-      "releaseDateFormatted": "Just Out (4 Dec)",
+      "releaseDateFormatted": "4 Dec 2026",
       "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
       "countdownHours": 0,
       "genre": [
         "Comedy",
@@ -1065,7 +1145,7 @@
         "Drama",
         "Romance"
       ],
-      "imdbRating": 6.6,
+      "imdbRating": 6.5,
       "certification": "U/A 13+",
       "duration": "53m",
       "director": "Euros Lyn",
@@ -1748,8 +1828,8 @@
       "duration": "23m",
       "director": "Featured Crew",
       "cast": [
-        "Prasanna Bisht",
-        "Danesh Razvi"
+        "Shivam Verma",
+        "Prasanna Bisht"
       ],
       "synopsis": "Teen Tigada is an emotional drama about ambition, unexpected love, and the meaning of family.",
       "poster": "https://images.justwatch.com/poster/357260760/s718/teen-tigada.jpg",
@@ -2401,6 +2481,52 @@
       "source": "ottalert"
     },
     {
+      "id": "ott-movie-itlluarjuna",
+      "title": "Itllu Arjuna",
+      "type": "Movie",
+      "primaryLanguage": "Telugu",
+      "audioLanguages": [
+        "Telugu",
+        "Tamil",
+        "Hindi",
+        "Kannada",
+        "Malayalam"
+      ],
+      "hasSubtitles": true,
+      "platform": "hotstar",
+      "platformName": "JioHotstar",
+      "releaseDate": "2026-11-12",
+      "releaseDateFormatted": "12 Nov 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": 9.7,
+      "certification": "UA16+",
+      "duration": "2h 44m",
+      "director": "Mahesh Uppala",
+      "cast": [
+        "Anaswara Rajan",
+        "Vennela Kishore",
+        "Mukesh Rishi",
+        "Kalaiyarasan"
+      ],
+      "synopsis": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past — until an unexpected encounter draws him into a massive criminal plot.",
+      "poster": "https://images.justwatch.com/poster/358272628/s718/itllu-arjuna.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/357623168/s1440/itllu-arjuna.jpg",
+      "trailerYoutubeId": "ODlW6PdzAYE",
+      "watchUrl": "https://www.hotstar.com/in/movies/itllu-arjuna/1271729323",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Adrenaline Rush",
+      "source": "justwatch"
+    },
+    {
       "id": "ott-series-cunkoncinema",
       "title": "Cunk on Cinema",
       "type": "Series",
@@ -2707,7 +2833,8 @@
         "Telugu",
         "Hindi",
         "Kannada",
-        "Malayalam"
+        "Malayalam",
+        "English"
       ],
       "hasSubtitles": true,
       "platform": "hotstar",
@@ -2816,7 +2943,7 @@
         "Drama",
         "Romance"
       ],
-      "imdbRating": 7.2,
+      "imdbRating": 7.3,
       "certification": "U/A 13+",
       "duration": "40m",
       "director": "Featured Crew",
@@ -2862,7 +2989,7 @@
         "Comedy",
         "Crime"
       ],
-      "imdbRating": 7.9,
+      "imdbRating": 7.8,
       "certification": "UA16+",
       "duration": "2h 29m",
       "director": "Jithu Madhavan",
@@ -3524,6 +3651,48 @@
       "source": "justwatch"
     },
     {
+      "id": "ott-series-apsara",
+      "title": "Apsara",
+      "type": "Series",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "hotstar",
+      "platformName": "JioHotstar",
+      "releaseDate": "2026-10-21",
+      "releaseDateFormatted": "21 Oct 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Drama",
+        "Fantasy",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 8.9,
+      "certification": "UA13+",
+      "duration": "23m",
+      "director": "Featured Crew",
+      "cast": [
+        "Samiksha Jaiswal",
+        "Paras Kalnawat",
+        "Anushka Merchande",
+        "Adaa Khan"
+      ],
+      "synopsis": "Braving modern-day evils, power-blessed Sunheri is the sole protector of her celestial clan! But her blood sister Dhara stands in her way! Can she fight her?",
+      "poster": "https://images.justwatch.com/poster/356291521/s718/apsara.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/356846716/s1440/apsara.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.hotstar.com/in/1271714337",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Mind-Bender",
+      "source": "justwatch"
+    },
+    {
       "id": "ott-series-phony",
       "title": "Phony",
       "type": "Series",
@@ -3611,6 +3780,48 @@
       "source": "justwatch"
     },
     {
+      "id": "ott-movie-prahaartheuntoldstoryofujjwa",
+      "title": "Prahaar: The Untold Story of Ujjwal Nikam",
+      "type": "Movie",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-10-16",
+      "releaseDateFormatted": "16 Oct 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Crime",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": 8.5,
+      "certification": "UA16+",
+      "duration": "2h 21m",
+      "director": "Avinash Arun",
+      "cast": [
+        "Rajkummar Rao",
+        "Wamiqa Gabbi",
+        "Jaideep Ahlawat",
+        "Sikandar Kher"
+      ],
+      "synopsis": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
+      "poster": "https://images.justwatch.com/poster/350092131/s718/prahaar.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/355390418/s1440/prahaar.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.netflix.com/title/83075035",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Mind-Bender",
+      "source": "justwatch"
+    },
+    {
       "id": "ott-movie-desu7",
       "title": "DeSu7",
       "type": "Movie",
@@ -3632,7 +3843,7 @@
         "Drama",
         "Mystery & Thriller"
       ],
-      "imdbRating": 5.4,
+      "imdbRating": 5.3,
       "certification": "UA16+",
       "duration": "2h 46m",
       "director": "Dev",
@@ -4084,48 +4295,6 @@
       "source": "justwatch"
     },
     {
-      "id": "ott-movie-poojamerijaan",
-      "title": "Pooja Meri Jaan",
-      "type": "Movie",
-      "primaryLanguage": "Hindi",
-      "audioLanguages": [
-        "Hindi"
-      ],
-      "hasSubtitles": true,
-      "platform": "zee5",
-      "platformName": "ZEE5",
-      "releaseDate": "2026-10-02",
-      "releaseDateFormatted": "2 Oct 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Crime",
-        "Mystery & Thriller",
-        "Romance"
-      ],
-      "imdbRating": 7.5,
-      "certification": "A",
-      "duration": "1h 58m",
-      "director": "Vipasha Arvind, Navjot Gulati",
-      "cast": [
-        "Mrunal Thakur",
-        "Huma Qureshi",
-        "Vikram Singh Chauhan",
-        "Vijay Raaz"
-      ],
-      "synopsis": "After Pooja rejects Aniket’s romantic advances, his subsequent death by suicide leaves her facing accusations. As lawyer and friend Sana investigates the circumstances surrounding the incident, questions of obsession, consent, responsibility and the truth behind Pooja’s relationship with Aniket begin to emerge.",
-      "poster": "https://images.justwatch.com/poster/355090377/s718/pooja-meri-jaan.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/355130082/s1440/pooja-meri-jaan.jpg",
-      "trailerYoutubeId": "4CkyV7dqE98",
-      "watchUrl": "https://www.zee5.com/movies/details/pooja-meri-jaan/0-0-1z51080125",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Mind-Bender",
-      "source": "justwatch"
-    },
-    {
       "id": "ott-series-war",
       "title": "War",
       "type": "Series",
@@ -4425,6 +4594,52 @@
       "source": "justwatch"
     },
     {
+      "id": "ott-movie-aaram",
+      "title": "Aaram",
+      "type": "Movie",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi",
+        "Kannada",
+        "Malayalam",
+        "Tamil",
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "sonyliv",
+      "platformName": "Sony LIV",
+      "releaseDate": "2026-09-25",
+      "releaseDateFormatted": "25 Sept 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 6.8,
+      "certification": "UA16+",
+      "duration": "2h 30m",
+      "director": "Featured Crew",
+      "cast": [
+        "Saiju Kurup",
+        "Siddique",
+        "Askar Ali",
+        "Sudhi Koppa"
+      ],
+      "synopsis": "An honest police officer finds himself ensnared in a web of guilt, fear, and moral conflict as institutional pressure and personal integrity collide.",
+      "poster": "https://images.justwatch.com/poster/354661872/s718/aaram-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/359070710/s1440/aaram-2026.jpg",
+      "trailerYoutubeId": "H3dGr4NUFvw",
+      "watchUrl": "https://www.sonyliv.com/movies/aaram-1090557920",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Mind-Bender",
+      "source": "justwatch"
+    },
+    {
       "id": "ott-movie-avengersendgameencore",
       "title": "Avengers Endgame: Encore",
       "type": "Movie",
@@ -4551,47 +4766,6 @@
       "source": "justwatch"
     },
     {
-      "id": "ott-movie-possiblelove",
-      "title": "Possible Love",
-      "type": "Movie",
-      "primaryLanguage": "English",
-      "audioLanguages": [
-        "English"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-09-23",
-      "releaseDateFormatted": "23 Sept 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": 7.5,
-      "certification": "A",
-      "duration": "2h 44m",
-      "director": "Lee Chang-dong",
-      "cast": [
-        "Jeon Do-yeon",
-        "Sul Kyung-gu",
-        "Zo In-sung",
-        "Cho Yeo-jeong"
-      ],
-      "synopsis": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment.",
-      "poster": "https://images.justwatch.com/poster/347600686/s718/possible-love.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/347600688/s1440/possible-love.jpg",
-      "trailerYoutubeId": "zd3qXH9qN70",
-      "watchUrl": "https://www.netflix.com/title/82106490",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Feel Good",
-      "source": "justwatch"
-    },
-    {
       "id": "ott-series-youth",
       "title": "Youth",
       "type": "Series",
@@ -4670,6 +4844,46 @@
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Laugh Riot",
+      "source": "justwatch"
+    },
+    {
+      "id": "ott-series-saregamapa2026",
+      "title": "Sa Re Ga Ma Pa 2026",
+      "type": "Series",
+      "primaryLanguage": "Tamil",
+      "audioLanguages": [
+        "Tamil"
+      ],
+      "hasSubtitles": true,
+      "platform": "zee5",
+      "platformName": "ZEE5",
+      "releaseDate": "2026-09-19",
+      "releaseDateFormatted": "19 Sept 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Web Series"
+      ],
+      "imdbRating": 7.5,
+      "certification": "U/A 13+",
+      "duration": "1h 8m",
+      "director": "Featured Crew",
+      "cast": [
+        "Shreyas Talpade",
+        "Kumar Sanu",
+        "Shankar Mahadevan",
+        "Javed Ali"
+      ],
+      "synopsis": "A grand stage where extraordinary voices compete to become India's next singing icon.",
+      "poster": "https://images.justwatch.com/poster/355208602/s718/sa-re-ga-ma-pa-2026.jpg",
+      "backdrop": "https://images.justwatch.com/poster/355208602/s718/sa-re-ga-ma-pa-2026.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.zee5.com/tv-shows/details/sa-re-ga-ma-pa-2026/0-6-4z51084572/sa-re-ga-ma-pa-2026-december-12-2026/0-1-6z51120501",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Family Binge",
       "source": "justwatch"
     },
     {
@@ -4838,54 +5052,6 @@
       "isMustWatch": false,
       "isDailyPick": false,
       "mood": "Laugh Riot",
-      "source": "justwatch"
-    },
-    {
-      "id": "ott-series-neagley",
-      "title": "Neagley",
-      "type": "Series",
-      "primaryLanguage": "English",
-      "audioLanguages": [
-        "English",
-        "Hindi",
-        "Japanese",
-        "Kannada",
-        "Malayalam",
-        "Tamil",
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-09-16",
-      "releaseDateFormatted": "16 Sept 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Action & Adventure",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": 7.6,
-      "certification": "U/A 13+",
-      "duration": "49m",
-      "director": "Gary Fleder, MJ Bassett",
-      "cast": [
-        "Maria Sten",
-        "Greyston Holt",
-        "Adeline Rudolph",
-        "Jasper Jones"
-      ],
-      "synopsis": "Neagley, drawing from her experience with Jack Reacher and the 110 Special Investigators, embarks on a perilous mission to expose a sinister threat, risking her life to unravel the mystery.",
-      "poster": "https://images.justwatch.com/poster/354898861/s718/neagley.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/346871386/s1440/neagley.jpg",
-      "trailerYoutubeId": "e4R4guZS0WU",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0c878a9a-52c2-480f-bc3e-5f833b511f87",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Adrenaline Rush",
       "source": "justwatch"
     },
     {
@@ -5671,47 +5837,6 @@
       "source": "justwatch"
     },
     {
-      "id": "ott-series-yehfitoortera",
-      "title": "Yeh Fitoor Tera",
-      "type": "Series",
-      "primaryLanguage": "Hindi",
-      "audioLanguages": [
-        "Hindi"
-      ],
-      "hasSubtitles": true,
-      "platform": "hotstar",
-      "platformName": "JioHotstar",
-      "releaseDate": "2026-08-05",
-      "releaseDateFormatted": "5 Aug 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": 8.7,
-      "certification": "UA13+",
-      "duration": "25m",
-      "director": "Featured Crew",
-      "cast": [
-        "Ishaan Dhawan",
-        "Debchandrima Singha Roy",
-        "Sanjeev Seth",
-        "Aman Verma"
-      ],
-      "synopsis": "Saumya, a reclusive young woman burdened by traumatic past fears, lives a quiet life shielded from the world. Everything changes when she meets Jeet, a bold, free-spirited rebel who enters her life with fierce intensity.",
-      "poster": "https://images.justwatch.com/poster/354526503/s718/yeh-fitoor-tera.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/348278998/s1440/yeh-fitoor-tera.jpg",
-      "trailerYoutubeId": "qt7PUsnJIvI",
-      "watchUrl": "https://www.hotstar.com/in/1641029374",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Feel Good",
-      "source": "justwatch"
-    },
-    {
       "id": "ott-series-sterlingpoint",
       "title": "Sterling Point",
       "type": "Series",
@@ -5924,53 +6049,15 @@
       "source": "justwatch"
     },
     {
-      "id": "ott-movie-uttardaputtar",
-      "title": "Uttar Da Puttar",
-      "type": "Movie",
-      "primaryLanguage": "Hindi",
-      "audioLanguages": [
-        "Hindi"
-      ],
-      "hasSubtitles": true,
-      "platform": "hotstar",
-      "platformName": "JioHotstar",
-      "releaseDate": "2026-07-24",
-      "releaseDateFormatted": "24 Jul 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": 7.6,
-      "certification": "U/A 13+",
-      "duration": "1h 43m",
-      "director": "Featured Crew",
-      "cast": [
-        "Annu Kapoor",
-        "Rukhsar Rehman",
-        "Brijendra Kala",
-        "Pavan Malhotra"
-      ],
-      "synopsis": "Vastu, destiny and daily life, where unexpected events challenge beliefs about luck, direction and the power to shape your own future.",
-      "poster": "https://images.justwatch.com/poster/347841161/s718/uttar-da-puttar.jpg",
-      "backdrop": "https://images.justwatch.com/poster/347841161/s718/uttar-da-puttar.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.hotstar.com/in/movies/uttar-da-puttar/1271727883",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Laugh Riot",
-      "source": "justwatch"
-    },
-    {
       "id": "ott-movie-jananayagan",
       "title": "Jana Nayagan",
       "type": "Movie",
-      "primaryLanguage": "Hindi",
+      "primaryLanguage": "Kannada",
       "audioLanguages": [
-        "Hindi"
+        "Kannada",
+        "Malayalam",
+        "Tamil",
+        "Telugu"
       ],
       "hasSubtitles": true,
       "platform": "zee5",
@@ -5986,7 +6073,7 @@
         "Drama",
         "Mystery & Thriller"
       ],
-      "imdbRating": 5.1,
+      "imdbRating": 5,
       "certification": "A",
       "duration": "3h 3m",
       "director": "H. Vinoth",
@@ -6000,7 +6087,7 @@
       "poster": "https://images.justwatch.com/poster/340627670/s718/thalapathy-69.jpg",
       "backdrop": "https://images.justwatch.com/backdrop/338403513/s1440/thalapathy-69.jpg",
       "trailerYoutubeId": null,
-      "watchUrl": "https://www.zee5.com/movies/details/jan-neta/0-0-1z51079741",
+      "watchUrl": "https://www.zee5.com/movies/details/jana-nayagan/0-0-1z51027985",
       "isMustWatch": false,
       "isDailyPick": false,
       "mood": "Adrenaline Rush",
@@ -6138,6 +6225,51 @@
       "watchUrl": "https://www.netflix.com/title/82682338",
       "isMustWatch": true,
       "isDailyPick": true,
+      "mood": "Adrenaline Rush",
+      "source": "justwatch"
+    },
+    {
+      "id": "ott-movie-supergirl",
+      "title": "Supergirl",
+      "type": "Movie",
+      "primaryLanguage": "English",
+      "audioLanguages": [
+        "English",
+        "Hindi",
+        "Tamil",
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "hotstar",
+      "platformName": "JioHotstar",
+      "releaseDate": "2026-06-24",
+      "releaseDateFormatted": "24 Jun 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Action & Adventure",
+        "Fantasy",
+        "Science-Fiction"
+      ],
+      "imdbRating": 5.8,
+      "certification": "UA16+",
+      "duration": "1h 48m",
+      "director": "Craig Gillespie",
+      "cast": [
+        "Milly Alcock",
+        "Eve Ridley",
+        "Matthias Schoenaerts",
+        "Jason Momoa"
+      ],
+      "synopsis": "When an unexpected and ruthless adversary strikes too close to home, Kara Zor-El, aka Supergirl, reluctantly joins forces with an unlikely companion on an epic, interstellar journey of vengeance and justice.",
+      "poster": "https://images.justwatch.com/poster/346716416/s718/supergirl-woman-of-tomorrow.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/346900695/s1440/supergirl-woman-of-tomorrow.jpg",
+      "trailerYoutubeId": "YqdAEdkHrwo",
+      "watchUrl": "https://www.hotstar.com/in/movies/supergirl/1271725797",
+      "isMustWatch": false,
+      "isDailyPick": false,
       "mood": "Adrenaline Rush",
       "source": "justwatch"
     },
