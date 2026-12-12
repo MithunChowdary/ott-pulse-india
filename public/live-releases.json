@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T20:51:11.353Z",
-  "todayIST": "2026-12-12",
-  "count": 150,
+  "updatedAt": "2026-12-12T19:39:24.200Z",
+  "todayIST": "2026-12-13",
+  "count": 153,
   "sources": [
     "123telugu.com",
     "ottalert.com.in",
@@ -26,7 +26,7 @@
       "timing": "upcoming_series",
       "statusBadge": "Upcoming Series",
       "badgeColor": "bg-purple-500/20 text-purple-300 border-purple-500/30",
-      "countdownHours": 816,
+      "countdownHours": 792,
       "genre": [
         "Mystery & Thriller",
         "Science-Fiction"
@@ -65,7 +65,7 @@
       "timing": "next_week",
       "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 144,
+      "countdownHours": 120,
       "genre": [
         "Web Series"
       ],
@@ -103,7 +103,7 @@
       "timing": "next_week",
       "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 120,
+      "countdownHours": 96,
       "genre": [
         "Action & Adventure",
         "Drama",
@@ -128,6 +128,45 @@
       "source": "123telugu"
     },
     {
+      "id": "ott-movie-enerepeat",
+      "title": "ENE Repeat",
+      "type": "Movie",
+      "primaryLanguage": "Telugu",
+      "audioLanguages": [
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-12-17",
+      "releaseDateFormatted": "17 Dec 2026",
+      "timing": "next_week",
+      "statusBadge": "Releasing Next Week",
+      "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
+      "countdownHours": 96,
+      "genre": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": 7.2,
+      "certification": "UA16+",
+      "duration": "2h 35m",
+      "director": "Tharun Bhascker",
+      "cast": [
+        "Vishwak Sen",
+        "Anil Ravipudi"
+      ],
+      "synopsis": "Vivek and his friends reunite years after their Goa misadventure for a new journey. As they navigate life challenges, impulsive plans, and unexpected escapades, chaos ensues once again.",
+      "poster": "https://images.justwatch.com/poster/357201929/s718/ene-repeat.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/358340415/s1440/ene-repeat.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.netflix.com/in/",
+      "isMustWatch": false,
+      "isDailyPick": true,
+      "mood": "Laugh Riot",
+      "source": "123telugu"
+    },
+    {
       "id": "ott-series-callmebae",
       "title": "Call Me Bae Season 2",
       "type": "Series",
@@ -148,7 +187,7 @@
       "timing": "next_week",
       "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 120,
+      "countdownHours": 96,
       "genre": [
         "Comedy",
         "Drama",
@@ -190,9 +229,8 @@
       "timing": "next_week",
       "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 120,
+      "countdownHours": 96,
       "genre": [
-        "Action & Adventure",
         "Crime",
         "Mystery & Thriller"
       ],
@@ -206,12 +244,12 @@
       ],
       "synopsis": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
       "poster": "https://images.justwatch.com/poster/357758301/s718/chor-nikal-ke-bhaga-2.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/358132834/s1440/chor-nikal-ke-bhaga-2.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/359155039/s1440/chor-nikal-ke-bhaga-2.jpg",
       "trailerYoutubeId": "GdQmEBFxuJg",
       "watchUrl": "https://www.netflix.com/in/",
       "isMustWatch": true,
       "isDailyPick": true,
-      "mood": "Adrenaline Rush",
+      "mood": "Mind-Bender",
       "source": "123telugu"
     },
     {
@@ -230,7 +268,7 @@
       "timing": "next_week",
       "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 120,
+      "countdownHours": 96,
       "genre": [
         "Drama",
         "Kids & Family",
@@ -268,11 +306,11 @@
       "platform": "etvwin",
       "platformName": "ETV Win",
       "releaseDate": "2026-12-13",
-      "releaseDateFormatted": "In 1 Day (13 Dec)",
+      "releaseDateFormatted": "Today (13 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 1 Day",
+      "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 24,
+      "countdownHours": 6,
       "genre": [
         "Drama"
       ],
@@ -305,8 +343,8 @@
       "hasSubtitles": true,
       "platform": "netflix",
       "platformName": "Netflix",
-      "releaseDate": "2026-12-12",
-      "releaseDateFormatted": "Today (12 Dec)",
+      "releaseDate": "2026-12-13",
+      "releaseDateFormatted": "Today (13 Dec)",
       "timing": "next_day",
       "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
@@ -337,50 +375,6 @@
       "source": "ottalert"
     },
     {
-      "id": "ott-movie-nayyinavelli",
-      "title": "Nayyi Navelli",
-      "type": "Movie",
-      "primaryLanguage": "Hindi",
-      "audioLanguages": [
-        "Hindi",
-        "Tamil",
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-12-12",
-      "releaseDateFormatted": "Today (12 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
-      "genre": [
-        "Action & Adventure",
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": 5.3,
-      "certification": "UA16+",
-      "duration": "2h 18m",
-      "director": "Balaji Mohan",
-      "cast": [
-        "Yami Gautam Dhar",
-        "Anurag Thakur",
-        "Adinath Kothare",
-        "Sushmita Mukherjee"
-      ],
-      "synopsis": "Yami Gautam Dhar’s horror-comedy about a new bride suspected of being a witch opened in theatres on October 16, 2026. It is an Amazon MGM Studios film, so it will stream on Prime Video. The streaming date has not been announced yet.",
-      "poster": "https://images.justwatch.com/poster/355579824/s718/nayyi-navelli-2026.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/355386715/s1440/nayyi-navelli-2026.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.74741fc7-d42b-4189-bebb-2735a371c05b",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Laugh Riot",
-      "source": "ottalert"
-    },
-    {
       "id": "ott-movie-itluarjuna",
       "title": "Itlu Arjuna",
       "type": "Movie",
@@ -406,7 +400,7 @@
         "Crime",
         "Drama"
       ],
-      "imdbRating": 9.7,
+      "imdbRating": 9.3,
       "certification": "UA16+",
       "duration": "2h 44m",
       "director": "Mahesh Uppala",
@@ -455,7 +449,7 @@
       "cast": [
         "Sabi"
       ],
-      "synopsis": "Social media fame Mouli’s second movie, Donga Naa Koduku, was later renamed DNK due to censor issues. The movie has now started streaming on Netflix. The film didn’t get much attention in theatres, but it is now available in five languages on OTT – Telugu, Hindi, Tamil, Kannada and Malayalam. This could help the movie ",
+      "synopsis": "DNK streaming in Telugu on Netflix.",
       "poster": "https://m.media-amazon.com/images/M/MV5BYTMyNTAwYzMtNzVjYy00OWZiLTkwZWYtMzJkODZkMDVmYmI4XkEyXkFqcGc@._V1_.jpg",
       "backdrop": "https://m.media-amazon.com/images/M/MV5BYTMyNTAwYzMtNzVjYy00OWZiLTkwZWYtMzJkODZkMDVmYmI4XkEyXkFqcGc@._V1_.jpg",
       "trailerYoutubeId": null,
@@ -490,7 +484,7 @@
         "Drama",
         "History"
       ],
-      "imdbRating": 9.5,
+      "imdbRating": 8.1,
       "certification": "A",
       "duration": "2h 34m",
       "director": "Sampath Nandi",
@@ -536,12 +530,12 @@
       "duration": "2h 8m",
       "director": "Featured Crew",
       "cast": [
-        "Rakesh Varre",
-        "Satya"
+        "Satya",
+        "Dayanand Reddy"
       ],
       "synopsis": "A self-defence coach falls for a gentle girl who finds lost things, until a wild, fearless woman starts appearing at every turn. To win his love, he must face a past she wont talk about and a rival he cant fight.",
       "poster": "https://images.justwatch.com/poster/357155772/s718/maya-lady.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/359050530/s1440/maya-lady.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/359160056/s1440/maya-lady.jpg",
       "trailerYoutubeId": null,
       "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1a7d92e9-af6d-41c9-964f-54579eedd02d",
       "isMustWatch": true,
@@ -571,7 +565,7 @@
         "Drama",
         "History"
       ],
-      "imdbRating": 8.5,
+      "imdbRating": 8.3,
       "certification": "UA16+",
       "duration": "2h 21m",
       "director": "Avinash Arun",
@@ -580,13 +574,57 @@
         "Jaideep Ahlawat"
       ],
       "synopsis": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
-      "poster": "https://images.justwatch.com/poster/350092131/s718/prahaar.jpg",
+      "poster": "https://images.justwatch.com/poster/359158404/s718/prahaar.jpg",
       "backdrop": "https://images.justwatch.com/backdrop/355390418/s1440/prahaar.jpg",
       "trailerYoutubeId": null,
       "watchUrl": "https://www.netflix.com/title/83075035",
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Mind-Bender",
+      "source": "123telugu"
+    },
+    {
+      "id": "ott-movie-nayyinavelli",
+      "title": "Nayyi Navelli",
+      "type": "Movie",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi",
+        "Telugu",
+        "Tamil"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-12-11",
+      "releaseDateFormatted": "Just Out (11 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Action & Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": 5.2,
+      "certification": "UA16+",
+      "duration": "2h 18m",
+      "director": "Balaji Mohan",
+      "cast": [
+        "Yami Gautam Dhar",
+        "Anurag Thakur",
+        "Adinath Kothare",
+        "Sushmita Mukherjee"
+      ],
+      "synopsis": "Yami Gautam Dhar’s horror-comedy about a new bride suspected of being a witch opened in theatres on October 16, 2026. It is an Amazon MGM Studios film, so it will stream on Prime Video. The streaming date has not been announced yet.",
+      "poster": "https://images.justwatch.com/poster/359134399/s718/nayyi-navelli-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/359134402/s1440/nayyi-navelli-2026.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.74741fc7-d42b-4189-bebb-2735a371c05b",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Laugh Riot",
       "source": "123telugu"
     },
     {
@@ -630,6 +668,48 @@
       "source": "ottalert"
     },
     {
+      "id": "ott-series-tantara",
+      "title": "Tantara",
+      "type": "Series",
+      "primaryLanguage": "English",
+      "audioLanguages": [
+        "English"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-12-11",
+      "releaseDateFormatted": "Just Out (11 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Drama",
+        "History",
+        "War & Military"
+      ],
+      "imdbRating": 8.5,
+      "certification": "UA16+",
+      "duration": "50m",
+      "director": "Lee Yoon-jung",
+      "cast": [
+        "Song Hye-kyo",
+        "Gong Yoo",
+        "Kim Seol-hyun",
+        "Cha Seung-won"
+      ],
+      "synopsis": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "poster": "https://images.justwatch.com/poster/358305120/s718/tantara.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/341850550/s1440/tantara.jpg",
+      "trailerYoutubeId": "jotnnMcKTBU",
+      "watchUrl": "https://www.netflix.com/title/81987919",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Feel Good",
+      "source": "justwatch"
+    },
+    {
       "id": "ott-movie-bouma",
       "title": "Bouma",
       "type": "Movie",
@@ -652,19 +732,19 @@
         "Horror",
         "Mystery & Thriller"
       ],
-      "imdbRating": 8.2,
+      "imdbRating": 7.6,
       "certification": "A",
       "duration": "1h 55m",
-      "director": "Featured Crew",
+      "director": "Rejin S Babu",
       "cast": [
         "Dileesh Pothan",
         "Sagar Surya"
       ],
-      "synopsis": "Bound to an estate shrouded in tragic secrets, a struggling singer journeys to a place she barely remembers, only to find the line between her past and present blurring.",
+      "synopsis": "Celine inherits Rose Villa and returns to learn she was Sunset, who survived a 1997 gathering where guests ate human flesh and then died from Datura fumes, and a present-day probe into missing women pulls her back toward the estate.",
       "poster": "https://images.justwatch.com/poster/356133907/s718/bouma-2026.jpg",
-      "backdrop": "https://images.justwatch.com/poster/356133907/s718/bouma-2026.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.netflix.com/in/",
+      "backdrop": "https://images.justwatch.com/backdrop/357571250/s1440/bouma-2026.jpg",
+      "trailerYoutubeId": "0PT0kKtYqvg",
+      "watchUrl": "https://www.netflix.com/title/83532698",
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Spine Chiller",
@@ -732,13 +812,15 @@
         "Drama",
         "Mystery & Thriller"
       ],
-      "imdbRating": 6.9,
+      "imdbRating": 7,
       "certification": "U/A 13+",
       "duration": "55m",
       "director": "Anne Sewitsky",
       "cast": [
         "Melissa McCarthy",
-        "Clive Owen"
+        "Clive Owen",
+        "Emily Mitchell",
+        "Garrett Hedlund"
       ],
       "synopsis": "A limited series with Melissa McCarthy as Patsy Ramsey and Clive Owen as John Ramsey, arriving weeks before the 30th anniversary of the case. Netflix lists the release date as December 10.",
       "poster": "https://images.justwatch.com/poster/358413307/s718/the-murder-of-jonbenet-ramsey.jpg",
@@ -746,7 +828,7 @@
       "trailerYoutubeId": null,
       "watchUrl": "https://www.netflix.com/title/82925778",
       "isMustWatch": false,
-      "isDailyPick": false,
+      "isDailyPick": true,
       "mood": "Mind-Bender",
       "source": "ottalert"
     },
@@ -788,7 +870,7 @@
       "synopsis": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
       "poster": "https://images.justwatch.com/poster/320121482/s718/maxton-hall-the-world-between-us.jpg",
       "backdrop": "https://images.justwatch.com/backdrop/338534389/s1440/maxton-hall-the-world-between-us.jpg",
-      "trailerYoutubeId": "l1zpR5-svQ0",
+      "trailerYoutubeId": "nAdH1yyUAbc",
       "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4859016b-9b99-4c45-bc30-c2c129422f25",
       "isMustWatch": true,
       "isDailyPick": true,
@@ -816,13 +898,13 @@
       "genre": [
         "Drama"
       ],
-      "imdbRating": 7.4,
+      "imdbRating": 7.3,
       "certification": "U/A 13+",
       "duration": "45m",
       "director": "Marek Lechki, Mateusz Rakowicz",
       "cast": [
-        "Joanna Scanlan",
-        "Rosalie Craig"
+        "Borys Szyc",
+        "Filip Pławiak"
       ],
       "synopsis": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
       "poster": "https://images.justwatch.com/poster/357160280/s718/the-riot.jpg",
@@ -888,10 +970,10 @@
       "platform": "netflix",
       "platformName": "Netflix",
       "releaseDate": "2026-12-05",
-      "releaseDateFormatted": "Just Out (5 Dec)",
+      "releaseDateFormatted": "5 Dec 2026",
       "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
       "countdownHours": 0,
       "genre": [
         "Drama",
@@ -1044,48 +1126,6 @@
       "source": "justwatch"
     },
     {
-      "id": "ott-movie-thegallerist",
-      "title": "The Gallerist",
-      "type": "Movie",
-      "primaryLanguage": "English",
-      "audioLanguages": [
-        "English"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-12-04",
-      "releaseDateFormatted": "4 Dec 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "imdbRating": 5.5,
-      "certification": "UA16+",
-      "duration": "1h 34m",
-      "director": "Cathy Yan",
-      "cast": [
-        "Natalie Portman",
-        "Jenna Ortega",
-        "Catherine Zeta-Jones",
-        "Da'Vine Joy Randolph"
-      ],
-      "synopsis": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
-      "poster": "https://images.justwatch.com/poster/358614025/s718/the-gallerist.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/340130808/s1440/the-gallerist.jpg",
-      "trailerYoutubeId": "2ZW9QDB_PHA",
-      "watchUrl": "https://www.netflix.com/title/82004845",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Laugh Riot",
-      "source": "justwatch"
-    },
-    {
       "id": "ott-series-panchayat",
       "title": "Panchayat Season 5",
       "type": "Series",
@@ -1145,7 +1185,7 @@
         "Drama",
         "Romance"
       ],
-      "imdbRating": 6.5,
+      "imdbRating": 6.6,
       "certification": "U/A 13+",
       "duration": "53m",
       "director": "Euros Lyn",
@@ -1186,13 +1226,13 @@
         "Crime",
         "Drama"
       ],
-      "imdbRating": 8.8,
+      "imdbRating": 8.7,
       "certification": "U/A 13+",
       "duration": "28m",
       "director": "Featured Crew",
       "cast": [
         "Renée Arora",
-        "Manish Gaharwar"
+        "Akshay Bhagat"
       ],
       "synopsis": "Twins Anuj and Aditya Kalra are seen as rebel and reliable. When a friend dies, Anuj takes blame for Aditya's crime and is jailed. Two years later he returns to silence, a lost love now with his brother, and a town that calls him criminal.",
       "poster": "https://images.justwatch.com/poster/358357323/s718/kiska-kasoor.jpg",
@@ -1479,7 +1519,7 @@
         "Drama",
         "Mystery & Thriller"
       ],
-      "imdbRating": 6.4,
+      "imdbRating": 6.5,
       "certification": "U/A 13+",
       "duration": "57m",
       "director": "Jonathan van Tulleken, Ariel Kleiman",
@@ -1524,7 +1564,7 @@
         "Drama",
         "Romance"
       ],
-      "imdbRating": 8.3,
+      "imdbRating": 7.5,
       "certification": "U/A 13+",
       "duration": "1h 0m",
       "director": "Lee Hyung-min",
@@ -1823,7 +1863,7 @@
         "Drama",
         "Romance"
       ],
-      "imdbRating": 7.2,
+      "imdbRating": 7.3,
       "certification": "U/A 13+",
       "duration": "23m",
       "director": "Featured Crew",
@@ -2011,6 +2051,45 @@
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Laugh Riot",
+      "source": "justwatch"
+    },
+    {
+      "id": "ott-series-thecircle",
+      "title": "The Circle",
+      "type": "Series",
+      "primaryLanguage": "English",
+      "audioLanguages": [
+        "English"
+      ],
+      "hasSubtitles": true,
+      "platform": "hotstar",
+      "platformName": "JioHotstar",
+      "releaseDate": "2026-11-17",
+      "releaseDateFormatted": "17 Nov 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Reality TV"
+      ],
+      "imdbRating": 5.9,
+      "certification": "U/A 13+",
+      "duration": "44m",
+      "director": "Featured Crew",
+      "cast": [
+        "Tinx",
+        "Hannah Brown",
+        "Dominic DeAngelis"
+      ],
+      "synopsis": "“The Circle” is back with a brand-new home on Hulu, reimagined as a fast-turnaround interactive event. For the first time, celebrities enter the ultimate game of popularity, playing alongside civilians, raising the stakes and the strategy like never before. Some players compete as themselves, while others are catfishing and doing whatever it takes to win. This time, America isn’t just watching. Viewers have the power to stir the pot and influence the game in real time. This is a new era for the groundbreaking competition, where fame, strategy and popularity collide in the biggest season of “The Circle” yet.",
+      "poster": "https://images.justwatch.com/poster/358306172/s718/the-circle-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/358306174/s1440/the-circle-2026.jpg",
+      "trailerYoutubeId": "4PUKxO4fwSc",
+      "watchUrl": "https://www.hotstar.com/in/1271724629",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Family Binge",
       "source": "justwatch"
     },
     {
@@ -2357,6 +2436,89 @@
       "source": "ottalert"
     },
     {
+      "id": "ott-movie-johndoe",
+      "title": "John Doe",
+      "type": "Movie",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-11-13",
+      "releaseDateFormatted": "13 Nov 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Action & Adventure",
+        "Crime",
+        "Horror"
+      ],
+      "imdbRating": 7.9,
+      "certification": "UA16+",
+      "duration": "2h 29m",
+      "director": "Madhumita",
+      "cast": [
+        "Arjun Das",
+        "Sanchana Natarajan",
+        "Zaara Vineeth",
+        "Anupama Kumar"
+      ],
+      "synopsis": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
+      "poster": "https://images.justwatch.com/poster/359136330/s718/john-doe.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/359136331/s1440/john-doe.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.netflix.com/title/83156323",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Spine Chiller",
+      "source": "justwatch"
+    },
+    {
+      "id": "ott-movie-donganaakoduku",
+      "title": "Donga Naa Koduku",
+      "type": "Movie",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-11-13",
+      "releaseDateFormatted": "13 Nov 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Comedy",
+        "Crime"
+      ],
+      "imdbRating": 8.9,
+      "certification": "UA16+",
+      "duration": "2h 30m",
+      "director": "Featured Crew",
+      "cast": [
+        "Mouli",
+        "Sushmita Shetty",
+        "Ali",
+        "Raghu Babu"
+      ],
+      "synopsis": "A young man with a compulsive stealing habit brings trouble upon his family, who must deal with the consequences of his actions.",
+      "poster": "https://images.justwatch.com/poster/356695955/s718/donga-naa-koduku-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/359157877/s1440/donga-naa-koduku-2026.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.netflix.com/title/82811453",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Laugh Riot",
+      "source": "justwatch"
+    },
+    {
       "id": "ott-series-121212",
       "title": "12 12 12",
       "type": "Series",
@@ -2506,7 +2668,7 @@
         "Crime",
         "Drama"
       ],
-      "imdbRating": 9.7,
+      "imdbRating": 9.3,
       "certification": "UA16+",
       "duration": "2h 44m",
       "director": "Mahesh Uppala",
@@ -2524,6 +2686,48 @@
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Adrenaline Rush",
+      "source": "justwatch"
+    },
+    {
+      "id": "ott-movie-bouma2026",
+      "title": "Bouma 2026",
+      "type": "Movie",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-11-12",
+      "releaseDateFormatted": "12 Nov 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Crime",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 7.6,
+      "certification": "A",
+      "duration": "1h 55m",
+      "director": "Rejin S Babu",
+      "cast": [
+        "Dileesh Pothan",
+        "Vineeth Radhakrishnan",
+        "Sagar Surya",
+        "Revathy Sharma"
+      ],
+      "synopsis": "Celine inherits Rose Villa and returns to learn she was Sunset, who survived a 1997 gathering where guests ate human flesh and then died from Datura fumes, and a present-day probe into missing women pulls her back toward the estate.",
+      "poster": "https://images.justwatch.com/poster/356133907/s718/bouma-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/357571250/s1440/bouma-2026.jpg",
+      "trailerYoutubeId": "0PT0kKtYqvg",
+      "watchUrl": "https://www.netflix.com/title/83532698",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Spine Chiller",
       "source": "justwatch"
     },
     {
@@ -2641,9 +2845,7 @@
       "director": "Sangeeth Sivan",
       "cast": [
         "Arjun Rampal",
-        "Priyamani",
-        "Rohit Chandel",
-        "Nakul Roshan Sandev"
+        "Rohit Chandel"
       ],
       "synopsis": "A suspended police officer tracks down a missing fortune and a dangerous secret.",
       "poster": "https://images.justwatch.com/poster/357177100/s718/blind-game-2026.jpg",
@@ -2943,7 +3145,7 @@
         "Drama",
         "Romance"
       ],
-      "imdbRating": 7.3,
+      "imdbRating": 7.2,
       "certification": "U/A 13+",
       "duration": "40m",
       "director": "Featured Crew",
@@ -3223,48 +3425,6 @@
       "source": "justwatch"
     },
     {
-      "id": "ott-series-deadendjob",
-      "title": "Dead-End Job",
-      "type": "Series",
-      "primaryLanguage": "English",
-      "audioLanguages": [
-        "English"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-10-30",
-      "releaseDateFormatted": "30 Oct 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Drama",
-        "Fantasy",
-        "Horror"
-      ],
-      "imdbRating": 6.9,
-      "certification": "UA16+",
-      "duration": "38m",
-      "director": "Kim Da-min",
-      "cast": [
-        "Lee Jae-wook",
-        "Go Min-si",
-        "Kim Min-ha",
-        "Lee Hee-jun"
-      ],
-      "synopsis": "When a man in his 30s, Byeon Hyeok Jun, trying to escape the quagmire of debt and starts a super high-value but secretive part-time job leading to an unfolding of unexpected events.",
-      "poster": "https://images.justwatch.com/poster/347833685/s718/dead-end-job.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/342631885/s1440/dead-end-job.jpg",
-      "trailerYoutubeId": "Sn2ZCxOxsN0",
-      "watchUrl": "https://www.netflix.com/title/81997887",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Spine Chiller",
-      "source": "justwatch"
-    },
-    {
       "id": "ott-series-nocturne",
       "title": "Nocturne",
       "type": "Series",
@@ -3305,6 +3465,48 @@
       "isMustWatch": false,
       "isDailyPick": true,
       "mood": "Mind-Bender",
+      "source": "justwatch"
+    },
+    {
+      "id": "ott-series-deadendjob",
+      "title": "Dead-End Job",
+      "type": "Series",
+      "primaryLanguage": "English",
+      "audioLanguages": [
+        "English"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-10-30",
+      "releaseDateFormatted": "30 Oct 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "imdbRating": 6.9,
+      "certification": "UA16+",
+      "duration": "38m",
+      "director": "Kim Da-min",
+      "cast": [
+        "Lee Jae-wook",
+        "Go Min-si",
+        "Kim Min-ha",
+        "Lee Hee-jun"
+      ],
+      "synopsis": "When a man in his 30s, Byeon Hyeok Jun, trying to escape the quagmire of debt and starts a super high-value but secretive part-time job leading to an unfolding of unexpected events.",
+      "poster": "https://images.justwatch.com/poster/347833685/s718/dead-end-job.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/342631885/s1440/dead-end-job.jpg",
+      "trailerYoutubeId": "Sn2ZCxOxsN0",
+      "watchUrl": "https://www.netflix.com/title/81997887",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Spine Chiller",
       "source": "justwatch"
     },
     {
@@ -3520,6 +3722,48 @@
       "source": "justwatch"
     },
     {
+      "id": "ott-movie-titans",
+      "title": "Titans",
+      "type": "Movie",
+      "primaryLanguage": "Malayalam",
+      "audioLanguages": [
+        "Malayalam"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-10-22",
+      "releaseDateFormatted": "22 Oct 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Comedy",
+        "Fantasy",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 5.5,
+      "certification": "UA16+",
+      "duration": "2h 35m",
+      "director": "Prince Joy",
+      "cast": [
+        "Jayasurya",
+        "Vinayakan",
+        "Sunny Wayne",
+        "Indrans"
+      ],
+      "synopsis": "Antony Yakuza and roommate Anwar pull one last job for respect in Fort Kochi. Their getaway driver Rejimon has hidden motives that turn a straightforward heist into a chaotic mix of crime, mystery, and fantasy.",
+      "poster": "https://images.justwatch.com/poster/346729857/s718/titans-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/358356538/s1440/titans-2026.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d478ae45-53d3-4017-b969-d4518e0ecb5b",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Laugh Riot",
+      "source": "justwatch"
+    },
+    {
       "id": "ott-series-varam",
       "title": "Varam",
       "type": "Series",
@@ -3565,48 +3809,6 @@
       "isMustWatch": false,
       "isDailyPick": false,
       "mood": "Mind-Bender",
-      "source": "justwatch"
-    },
-    {
-      "id": "ott-movie-titans",
-      "title": "Titans",
-      "type": "Movie",
-      "primaryLanguage": "Malayalam",
-      "audioLanguages": [
-        "Malayalam"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-10-22",
-      "releaseDateFormatted": "22 Oct 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Comedy",
-        "Fantasy",
-        "Mystery & Thriller"
-      ],
-      "imdbRating": 5.4,
-      "certification": "UA16+",
-      "duration": "2h 35m",
-      "director": "Prince Joy",
-      "cast": [
-        "Jayasurya",
-        "Vinayakan",
-        "Sunny Wayne",
-        "Indrans"
-      ],
-      "synopsis": "Antony Yakuza and roommate Anwar pull one last job for respect in Fort Kochi. Their getaway driver Rejimon has hidden motives that turn a straightforward heist into a chaotic mix of crime, mystery, and fantasy.",
-      "poster": "https://images.justwatch.com/poster/346729857/s718/titans-2026.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/358356538/s1440/titans-2026.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d478ae45-53d3-4017-b969-d4518e0ecb5b",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Laugh Riot",
       "source": "justwatch"
     },
     {
@@ -3672,7 +3874,7 @@
         "Fantasy",
         "Mystery & Thriller"
       ],
-      "imdbRating": 8.9,
+      "imdbRating": 9,
       "certification": "UA13+",
       "duration": "23m",
       "director": "Featured Crew",
@@ -3801,7 +4003,7 @@
         "Drama",
         "History"
       ],
-      "imdbRating": 8.5,
+      "imdbRating": 8.3,
       "certification": "UA16+",
       "duration": "2h 21m",
       "director": "Avinash Arun",
@@ -3812,7 +4014,7 @@
         "Sikandar Kher"
       ],
       "synopsis": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
-      "poster": "https://images.justwatch.com/poster/350092131/s718/prahaar.jpg",
+      "poster": "https://images.justwatch.com/poster/359158404/s718/prahaar.jpg",
       "backdrop": "https://images.justwatch.com/backdrop/355390418/s1440/prahaar.jpg",
       "trailerYoutubeId": null,
       "watchUrl": "https://www.netflix.com/title/83075035",
@@ -4077,48 +4279,6 @@
       "source": "justwatch"
     },
     {
-      "id": "ott-series-avatarsevenhavens",
-      "title": "Avatar: Seven Havens",
-      "type": "Series",
-      "primaryLanguage": "English",
-      "audioLanguages": [
-        "English"
-      ],
-      "hasSubtitles": true,
-      "platform": "hotstar",
-      "platformName": "JioHotstar",
-      "releaseDate": "2026-10-09",
-      "releaseDateFormatted": "9 Oct 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Action & Adventure",
-        "Animation",
-        "Fantasy"
-      ],
-      "imdbRating": 8.1,
-      "certification": "U/A 13+",
-      "duration": "23m",
-      "director": "Kenji Ono, Jen Bennett",
-      "cast": [
-        "Saheli Khan",
-        "Aishwarya 'Aishu' Devan",
-        "Major Curda",
-        "Akshay Khanna"
-      ],
-      "synopsis": "In a world shattered by a devastating cataclysm, a young Earthbender discovers she's the new Avatar after Korra. But in this dangerous era, that title marks her as humanity's destroyer, not its savior. Hunted by both human and spirit enemies, she and her long-lost twin must uncover their mysterious origins and save the Seven Havens before civilization's last strongholds collapse.",
-      "poster": "https://images.justwatch.com/poster/348584130/s718/avatar-seven-havens.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/332514302/s1440/avatar-seven-havens.jpg",
-      "trailerYoutubeId": "nhdh962_ee0",
-      "watchUrl": "https://www.hotstar.com/in/1271714399",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Adrenaline Rush",
-      "source": "justwatch"
-    },
-    {
       "id": "ott-series-cupertino",
       "title": "Cupertino",
       "type": "Series",
@@ -4253,6 +4413,44 @@
       "source": "justwatch"
     },
     {
+      "id": "ott-series-ishqaishqa",
+      "title": "Ishqa Ishqa",
+      "type": "Series",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-10-02",
+      "releaseDateFormatted": "2 Oct 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Romance"
+      ],
+      "imdbRating": 8.2,
+      "certification": "U/A 13+",
+      "duration": "23m",
+      "director": "Featured Crew",
+      "cast": [
+        "Helly Shah",
+        "Satyajeet Dubey"
+      ],
+      "synopsis": "Successful writer Kabir dates Suhani, who brings peace to his life. While writing the sequel to his hit novel Ishqa Ishqa, inspired by childhood love Arohi, her return brings fresh inspiration but threatens his relationship with Suhani.",
+      "poster": "https://images.justwatch.com/poster/355267204/s718/ishqa-ishqa.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/355258505/s1440/ishqa-ishqa.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.329d20dd-269d-4609-90a6-4da4d8d37745",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Feel Good",
+      "source": "justwatch"
+    },
+    {
       "id": "ott-movie-anakapalli",
       "title": "Anakapalli",
       "type": "Movie",
@@ -4292,6 +4490,48 @@
       "isMustWatch": false,
       "isDailyPick": false,
       "mood": "Adrenaline Rush",
+      "source": "justwatch"
+    },
+    {
+      "id": "ott-movie-poojamerijaan",
+      "title": "Pooja Meri Jaan",
+      "type": "Movie",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "zee5",
+      "platformName": "ZEE5",
+      "releaseDate": "2026-10-02",
+      "releaseDateFormatted": "2 Oct 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Crime",
+        "Mystery & Thriller",
+        "Romance"
+      ],
+      "imdbRating": 7.5,
+      "certification": "A",
+      "duration": "1h 58m",
+      "director": "Vipasha Arvind, Navjot Gulati",
+      "cast": [
+        "Mrunal Thakur",
+        "Huma Qureshi",
+        "Vikram Singh Chauhan",
+        "Vijay Raaz"
+      ],
+      "synopsis": "After Pooja rejects Aniket’s romantic advances, his subsequent death by suicide leaves her facing accusations. As lawyer and friend Sana investigates the circumstances surrounding the incident, questions of obsession, consent, responsibility and the truth behind Pooja’s relationship with Aniket begin to emerge.",
+      "poster": "https://images.justwatch.com/poster/355090377/s718/pooja-meri-jaan.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/355130082/s1440/pooja-meri-jaan.jpg",
+      "trailerYoutubeId": "4CkyV7dqE98",
+      "watchUrl": "https://www.zee5.com/movies/details/pooja-meri-jaan/0-0-1z51080125",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Mind-Bender",
       "source": "justwatch"
     },
     {
@@ -4506,16 +4746,20 @@
       "source": "justwatch"
     },
     {
-      "id": "ott-movie-dorothy",
-      "title": "Dorothy",
+      "id": "ott-movie-aaram",
+      "title": "Aaram",
       "type": "Movie",
       "primaryLanguage": "Hindi",
       "audioLanguages": [
-        "Hindi"
+        "Hindi",
+        "Kannada",
+        "Malayalam",
+        "Tamil",
+        "Telugu"
       ],
       "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
+      "platform": "sonyliv",
+      "platformName": "Sony LIV",
       "releaseDate": "2026-09-25",
       "releaseDateFormatted": "25 Sept 2026",
       "timing": "last_month",
@@ -4523,28 +4767,28 @@
       "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
       "countdownHours": 0,
       "genre": [
-        "Action & Adventure",
         "Crime",
-        "Drama"
+        "Drama",
+        "Mystery & Thriller"
       ],
-      "imdbRating": 7.6,
-      "certification": "A",
-      "duration": "2h 26m",
-      "director": "Karthik Subbaraj",
+      "imdbRating": 7,
+      "certification": "UA16+",
+      "duration": "2h 30m",
+      "director": "Featured Crew",
       "cast": [
-        "Sananth",
-        "Rishikanth",
-        "Keerthy Suresh",
-        "Ramachandran Durairaj"
+        "Saiju Kurup",
+        "Siddique",
+        "Askar Ali",
+        "Sudhi Koppa"
       ],
-      "synopsis": "In rural Tamil Nadu, two inseparable childhood friends navigate a world shaped by caste, violence and toxic masculinity, until a compassionate woman enters their lives and quietly challenges the social order around them.",
-      "poster": "https://images.justwatch.com/poster/354931013/s718/dorothy-2026.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/356305383/s1440/dorothy-2026.jpg",
-      "trailerYoutubeId": "jcBG6U5iX8Y",
-      "watchUrl": "https://www.netflix.com/title/83238479",
-      "isMustWatch": true,
+      "synopsis": "An honest police officer finds himself ensnared in a web of guilt, fear, and moral conflict as institutional pressure and personal integrity collide.",
+      "poster": "https://images.justwatch.com/poster/354661872/s718/aaram-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/359070710/s1440/aaram-2026.jpg",
+      "trailerYoutubeId": "H3dGr4NUFvw",
+      "watchUrl": "https://www.sonyliv.com/movies/aaram-1090557920",
+      "isMustWatch": false,
       "isDailyPick": true,
-      "mood": "Adrenaline Rush",
+      "mood": "Mind-Bender",
       "source": "justwatch"
     },
     {
@@ -4591,52 +4835,6 @@
       "isMustWatch": false,
       "isDailyPick": false,
       "mood": "Laugh Riot",
-      "source": "justwatch"
-    },
-    {
-      "id": "ott-movie-aaram",
-      "title": "Aaram",
-      "type": "Movie",
-      "primaryLanguage": "Hindi",
-      "audioLanguages": [
-        "Hindi",
-        "Kannada",
-        "Malayalam",
-        "Tamil",
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "sonyliv",
-      "platformName": "Sony LIV",
-      "releaseDate": "2026-09-25",
-      "releaseDateFormatted": "25 Sept 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Crime",
-        "Drama",
-        "Mystery & Thriller"
-      ],
-      "imdbRating": 6.8,
-      "certification": "UA16+",
-      "duration": "2h 30m",
-      "director": "Featured Crew",
-      "cast": [
-        "Saiju Kurup",
-        "Siddique",
-        "Askar Ali",
-        "Sudhi Koppa"
-      ],
-      "synopsis": "An honest police officer finds himself ensnared in a web of guilt, fear, and moral conflict as institutional pressure and personal integrity collide.",
-      "poster": "https://images.justwatch.com/poster/354661872/s718/aaram-2026.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/359070710/s1440/aaram-2026.jpg",
-      "trailerYoutubeId": "H3dGr4NUFvw",
-      "watchUrl": "https://www.sonyliv.com/movies/aaram-1090557920",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Mind-Bender",
       "source": "justwatch"
     },
     {
@@ -4847,46 +5045,6 @@
       "source": "justwatch"
     },
     {
-      "id": "ott-series-saregamapa2026",
-      "title": "Sa Re Ga Ma Pa 2026",
-      "type": "Series",
-      "primaryLanguage": "Tamil",
-      "audioLanguages": [
-        "Tamil"
-      ],
-      "hasSubtitles": true,
-      "platform": "zee5",
-      "platformName": "ZEE5",
-      "releaseDate": "2026-09-19",
-      "releaseDateFormatted": "19 Sept 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Web Series"
-      ],
-      "imdbRating": 7.5,
-      "certification": "U/A 13+",
-      "duration": "1h 8m",
-      "director": "Featured Crew",
-      "cast": [
-        "Shreyas Talpade",
-        "Kumar Sanu",
-        "Shankar Mahadevan",
-        "Javed Ali"
-      ],
-      "synopsis": "A grand stage where extraordinary voices compete to become India's next singing icon.",
-      "poster": "https://images.justwatch.com/poster/355208602/s718/sa-re-ga-ma-pa-2026.jpg",
-      "backdrop": "https://images.justwatch.com/poster/355208602/s718/sa-re-ga-ma-pa-2026.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.zee5.com/tv-shows/details/sa-re-ga-ma-pa-2026/0-6-4z51084572/sa-re-ga-ma-pa-2026-december-12-2026/0-1-6z51120501",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Family Binge",
-      "source": "justwatch"
-    },
-    {
       "id": "ott-movie-happyjourney",
       "title": "Happy Journey",
       "type": "Movie",
@@ -5052,6 +5210,54 @@
       "isMustWatch": false,
       "isDailyPick": false,
       "mood": "Laugh Riot",
+      "source": "justwatch"
+    },
+    {
+      "id": "ott-series-neagley",
+      "title": "Neagley",
+      "type": "Series",
+      "primaryLanguage": "English",
+      "audioLanguages": [
+        "English",
+        "Hindi",
+        "Japanese",
+        "Kannada",
+        "Malayalam",
+        "Tamil",
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-09-16",
+      "releaseDateFormatted": "16 Sept 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": 7.6,
+      "certification": "U/A 13+",
+      "duration": "49m",
+      "director": "Gary Fleder, MJ Bassett",
+      "cast": [
+        "Maria Sten",
+        "Greyston Holt",
+        "Adeline Rudolph",
+        "Jasper Jones"
+      ],
+      "synopsis": "Neagley, drawing from her experience with Jack Reacher and the 110 Special Investigators, embarks on a perilous mission to expose a sinister threat, risking her life to unravel the mystery.",
+      "poster": "https://images.justwatch.com/poster/354898861/s718/neagley.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/346871386/s1440/neagley.jpg",
+      "trailerYoutubeId": "e4R4guZS0WU",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0c878a9a-52c2-480f-bc3e-5f833b511f87",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Adrenaline Rush",
       "source": "justwatch"
     },
     {
@@ -5530,48 +5736,6 @@
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Laugh Riot",
-      "source": "justwatch"
-    },
-    {
-      "id": "ott-movie-thedogstars",
-      "title": "The Dog Stars",
-      "type": "Movie",
-      "primaryLanguage": "English",
-      "audioLanguages": [
-        "English"
-      ],
-      "hasSubtitles": true,
-      "platform": "hotstar",
-      "platformName": "JioHotstar",
-      "releaseDate": "2026-08-26",
-      "releaseDateFormatted": "26 Aug 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Action & Adventure",
-        "Mystery & Thriller",
-        "Science-Fiction"
-      ],
-      "imdbRating": 6.2,
-      "certification": "U/A 13+",
-      "duration": "1h 58m",
-      "director": "Ridley Scott",
-      "cast": [
-        "Jacob Elordi",
-        "Josh Brolin",
-        "Margaret Qualley",
-        "Guy Pearce"
-      ],
-      "synopsis": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
-      "poster": "https://images.justwatch.com/poster/346657270/s718/the-dog-stars.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/348665952/s1440/the-dog-stars.jpg",
-      "trailerYoutubeId": "-xSxaE1ClEE",
-      "watchUrl": "https://www.hotstar.com/in/movies/the-dog-stars/1271630349",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Adrenaline Rush",
       "source": "justwatch"
     },
     {
@@ -6139,51 +6303,6 @@
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Laugh Riot",
-      "source": "justwatch"
-    },
-    {
-      "id": "ott-movie-nightborn",
-      "title": "Nightborn",
-      "type": "Movie",
-      "primaryLanguage": "English",
-      "audioLanguages": [
-        "English",
-        "Hindi",
-        "Tamil",
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-07-01",
-      "releaseDateFormatted": "1 Jul 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Drama",
-        "Horror",
-        "Mystery & Thriller"
-      ],
-      "imdbRating": 5.6,
-      "certification": "U/A 13+",
-      "duration": "1h 32m",
-      "director": "Hanna Bergholm",
-      "cast": [
-        "Rupert Grint",
-        "Seidi Haarla",
-        "Pamela Tola",
-        "Pirkko Saisio"
-      ],
-      "synopsis": "In Finnish forest, Saga and her husband Jon embark on a new chapter as parents. But Saga's joy is overshadowed by a chilling suspicion about their newborn, unbeknownst to Jon, causing a rift as she alone grapples with the disturbing truth.",
-      "poster": "https://images.justwatch.com/poster/348491054/s718/nightborn.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/344755493/s1440/nightborn.jpg",
-      "trailerYoutubeId": "dWePsu_Kd9c",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6bf3653c-03d0-4b01-a94f-7da7cfcd306d",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Spine Chiller",
       "source": "justwatch"
     },
     {
