@@ -4,3 +4,4 @@ dist/
 *.log
 .env
 .env.local
+OTT_PULSE_PROJECT_GUIDE.txt

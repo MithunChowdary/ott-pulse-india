@@ -15,7 +15,7 @@ export function ViewTabs({ activeTab, setActiveTab, counts }) {
     { id: 'next_day', label: 'Next Day / Soon', icon: Zap, count: counts.next_day },
     { id: 'next_week', label: 'Next Week', icon: Calendar, count: counts.next_week },
     { id: 'upcoming_series', label: 'Web Series', icon: Tv, count: counts.upcoming_series },
-    { id: 'last_month', label: 'Recent / Last Month', icon: History, count: counts.last_month },
+    { id: 'last_month', label: 'New Releases', icon: History, count: counts.last_month },
     { id: 'daily_pick', label: 'Daily Suggestions', icon: Sparkles, count: counts.daily_pick },
     { id: 'all', label: 'All Releases', icon: Layers, count: counts.all }
   ];

@@ -78,7 +78,7 @@ export function HeroSpotlight({
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs font-mono text-zinc-400">
               <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-mono-950 border border-mono-800 text-amber-400 font-semibold">
                 <Star className="w-3 h-3 fill-current" />
-                {current.imdbRating}
+                {current.imdbRating != null ? current.imdbRating : 'NR'}
               </span>
               <span className="text-white font-semibold">{current.primaryLanguage}</span>
               <span>•</span>

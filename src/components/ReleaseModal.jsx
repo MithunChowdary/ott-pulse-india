@@ -113,7 +113,7 @@ export function ReleaseModal({
 
               <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-mono font-bold text-amber-400 bg-mono-950 border border-mono-800">
                 <Star className="w-3.5 h-3.5 fill-current" />
-                {release.imdbRating} IMDb
+                {release.imdbRating != null ? `${release.imdbRating} IMDb` : 'Unrated'}
               </span>
 
               <span className="px-2.5 py-1 rounded-full text-xs font-mono bg-mono-950 text-zinc-300 border border-mono-800">
@@ -134,9 +134,17 @@ export function ReleaseModal({
               <h2 className="font-display font-bold text-3xl sm:text-4xl text-white">
                 {release.title}
               </h2>
-              <div className="flex items-center gap-2 text-sm text-zinc-400 font-medium mt-1.5">
+              <div className="flex flex-wrap items-center gap-2 text-sm text-zinc-400 font-medium mt-1.5">
                 <Calendar className="w-4 h-4 text-zinc-300" />
-                <span>Release Date: <strong className="font-mono text-white">{release.releaseDateFormatted}</strong> ({release.releaseDate})</span>
+                <span>
+                  OTT Date: <strong className="font-mono text-white">{release.releaseDateFormatted}</strong>
+                  {release.releaseDate ? ` (${release.releaseDate})` : ''}
+                </span>
+                {release.theatricalReleaseDate && release.theatricalReleaseDate !== release.releaseDate && (
+                  <span className="text-xs font-mono text-zinc-500">
+                    • Theatrical: {release.theatricalReleaseDate}
+                  </span>
+                )}
               </div>
             </div>
 

@@ -97,7 +97,7 @@ export function ReleaseCard({
         <div className="absolute bottom-2 left-2 right-2 sm:bottom-2.5 sm:left-2.5 sm:right-2.5 flex items-center justify-between gap-1.5 text-[10px] sm:text-[11px]">
           <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-black/80 backdrop-blur-sm text-amber-400 font-mono font-bold shrink-0 border border-white/10">
             <Star className="w-3 h-3 fill-current" />
-            {release.imdbRating}
+            {release.imdbRating != null ? release.imdbRating : 'NR'}
           </span>
 
           <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[9px] sm:text-[10px] font-mono font-bold bg-white text-black shadow-sm truncate min-w-0 max-w-[110px] sm:max-w-[140px]">

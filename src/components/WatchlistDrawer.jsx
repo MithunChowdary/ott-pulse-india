@@ -105,7 +105,7 @@ export function WatchlistDrawer({
                         </span>
                         <span className="text-[11px] font-mono text-amber-400 font-bold flex items-center gap-0.5">
                           <Star className="w-3 h-3 fill-current" />
-                          {release.imdbRating}
+                          {release.imdbRating != null ? release.imdbRating : 'NR'}
                         </span>
                       </div>
 

@@ -4,7 +4,7 @@ import { PLATFORMS } from '../data/platformsData';
 
 export function PlatformFilter({ activePlatform, setActivePlatform, getPlatformCount }) {
   return (
-    <div className="flex items-center gap-2 overflow-x-auto pb-3 mb-6 scrollbar-none">
+    <div className="flex items-center gap-2 overflow-x-auto pb-3 mb-3 scrollbar-none">
       <div className="flex items-center gap-1.5 pr-3 border-r border-mono-700 shrink-0 text-zinc-500">
         <Tv2 className="w-3.5 h-3.5" />
         <span className="text-[11px] font-mono font-semibold uppercase tracking-wider">Platform</span>

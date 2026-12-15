@@ -5,17 +5,26 @@ import { VisitorWidget } from './components/VisitorWidget';
 import { ViewTabs } from './components/ViewTabs';
 import { LanguageFilter } from './components/LanguageFilter';
 import { PlatformFilter } from './components/PlatformFilter';
+import { GenreFilter } from './components/GenreFilter';
 import { ReleaseCard } from './components/ReleaseCard';
 import { ReleaseModal } from './components/ReleaseModal';
 import { DailyMoodPicker } from './components/DailyMoodPicker';
 import { WatchlistDrawer } from './components/WatchlistDrawer';
 import { Footer } from './components/Footer';
+import { DATE_SCOPES } from './data/releasesData';
+import { filterAndCountReleases } from './utils/filterReleases';
 import { 
   Search, 
   CheckCircle,
   Clock,
-  ArrowUpDown
+  ArrowUpDown,
+  Calendar,
+  ChevronLeft,
+  ChevronRight,
+  RotateCcw
 } from 'lucide-react';
+
+const PAGE_SIZE = 24;
 
 export function App() {
   // Daily Static Snapshot State
@@ -26,9 +35,12 @@ export function App() {
   const [activeTab, setActiveTab] = useState('upcoming');
   const [activeLanguage, setActiveLanguage] = useState('all');
   const [activePlatform, setActivePlatform] = useState('all');
+  const [activeGenre, setActiveGenre] = useState('all');
+  const [activeDateScope, setActiveDateScope] = useState('all');
   // Automatically set Latest First by default
   const [sortBy, setSortBy] = useState('newest');
   const [searchQuery, setSearchQuery] = useState('');
+  const [currentPage, setCurrentPage] = useState(1);
 
   const [selectedRelease, setSelectedRelease] = useState(null);
   const [trailerRelease, setTrailerRelease] = useState(null);
@@ -61,7 +73,14 @@ export function App() {
     let mounted = true;
 
     function recomputeClientTiming(item) {
-      if (!item.releaseDate || !/^\d{4}-\d{2}-\d{2}$/.test(item.releaseDate)) return item;
+      if (item.isDateConfirmed === false || !item.releaseDate || !/^\d{4}-\d{2}-\d{2}$/.test(item.releaseDate)) {
+        return {
+          ...item,
+          timing: item.timing || 'tba',
+          releaseDateFormatted: item.releaseDateFormatted || 'TBA',
+          statusBadge: item.statusBadge || 'Date TBA',
+        };
+      }
       const nowStr = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
       const todayIST = new Date(`${nowStr}T00:00:00+05:30`);
       const target = new Date(`${item.releaseDate}T00:00:00+05:30`);
@@ -139,111 +158,72 @@ export function App() {
     });
   };
 
+  useEffect(() => {
+    setCurrentPage(1);
+  }, [activeTab, activeLanguage, activePlatform, activeGenre, activeDateScope, searchQuery, sortBy]);
+
+  const {
+    uniqueReleases,
+    matchingReleases: filteredReleases,
+    tabCounts: counts,
+    languageCounts,
+    platformCounts,
+    genreCounts,
+    availableGenres,
+  } = useMemo(() => {
+    return filterAndCountReleases(releases, {
+      activeTab,
+      activeLanguage,
+      activePlatform,
+      activeGenre,
+      activeDateScope,
+      searchQuery,
+      sortBy,
+    });
+  }, [releases, activeTab, activeLanguage, activePlatform, activeGenre, activeDateScope, searchQuery, sortBy]);
+
+  const totalPages = Math.max(1, Math.ceil(filteredReleases.length / PAGE_SIZE));
+  const safePage = Math.min(currentPage, totalPages);
+  const paginatedReleases = useMemo(() => {
+    const start = (safePage - 1) * PAGE_SIZE;
+    return filteredReleases.slice(start, start + PAGE_SIZE);
+  }, [filteredReleases, safePage]);
+
+  const hasExtraFilters =
+    activeLanguage !== 'all' ||
+    activePlatform !== 'all' ||
+    activeGenre !== 'all' ||
+    activeDateScope !== 'all' ||
+    searchQuery.trim() !== '';
+
+  const resetAllFilters = (targetTab = 'all') => {
+    setSearchQuery('');
+    setActiveLanguage('all');
+    setActivePlatform('all');
+    setActiveGenre('all');
+    setActiveDateScope('all');
+    setActiveTab(targetTab);
+    setCurrentPage(1);
+  };
+
   const featuredReleases = useMemo(() => {
-    if (!releases.length) return [];
-    const spotlights = releases.filter(r => r.isMustWatch);
-    return (spotlights.length ? spotlights : releases).slice(0, 6);
-  }, [releases]);
-
-  const filteredReleases = useMemo(() => {
-    const filtered = releases.filter((item) => {
-      if (searchQuery.trim() !== '') {
-        const query = searchQuery.toLowerCase();
-        const matchesTitle = item.title.toLowerCase().includes(query);
-        const matchesCast = (item.cast || []).some(c => c.toLowerCase().includes(query));
-        const matchesDirector = (item.director || '').toLowerCase().includes(query);
-        const matchesGenre = (item.genre || []).some(g => g.toLowerCase().includes(query));
-        const matchesPlatform = (item.platformName || '').toLowerCase().includes(query);
-        if (!matchesTitle && !matchesCast && !matchesDirector && !matchesGenre && !matchesPlatform) {
-          return false;
-        }
-      }
-
-      if (activeTab === 'upcoming') {
-        if (item.timing === 'last_month') return false;
-      } else if (activeTab === 'next_day') {
-        if (item.timing !== 'next_day') return false;
-      } else if (activeTab === 'next_week') {
-        if (item.timing !== 'next_week') return false;
-      } else if (activeTab === 'upcoming_series') {
-        if (item.timing !== 'upcoming_series' && item.type !== 'Series') return false;
-      } else if (activeTab === 'last_month') {
-        if (item.timing !== 'last_month') return false;
-      } else if (activeTab === 'daily_pick') {
-        if (!item.isDailyPick) return false;
-      }
-
-      if (activeLanguage !== 'all') {
-        const matchesPrimary = item.primaryLanguage === activeLanguage;
-        const matchesDubbed = (item.audioLanguages || []).includes(activeLanguage);
-        if (!matchesPrimary && !matchesDubbed) return false;
-      }
-
-      if (activePlatform !== 'all') {
-        if (item.platform !== activePlatform) return false;
-      }
-
-      return true;
-    });
-
-    const todayIST = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
-
-    return [...filtered].sort((a, b) => {
-      const dateA = a.releaseDate || '';
-      const dateB = b.releaseDate || '';
-
-      if (sortBy === 'newest') {
-        const aIsUpcoming = dateA > todayIST;
-        const bIsUpcoming = dateB > todayIST;
-        // Released & Today (<= todayIST) come first, latest-to-oldest; Upcoming (> todayIST) follow soonest-first
-        if (aIsUpcoming !== bIsUpcoming) return aIsUpcoming ? 1 : -1;
-        const dateCmp = aIsUpcoming
-          ? dateA.localeCompare(dateB)
-          : dateB.localeCompare(dateA);
-        if (dateCmp !== 0) return dateCmp;
-        return (b.imdbRating || 0) - (a.imdbRating || 0);
-      }
-      if (sortBy === 'soonest') {
-        const dateCmp = dateA.localeCompare(dateB);
-        return dateCmp !== 0 ? dateCmp : (b.imdbRating || 0) - (a.imdbRating || 0);
-      }
-      if (sortBy === 'rating') {
-        return (b.imdbRating || 0) - (a.imdbRating || 0);
-      }
-      const order = { next_day: 0, next_week: 1, upcoming_series: 2, last_month: 3 };
-      const diffOrder = (order[a.timing] ?? 4) - (order[b.timing] ?? 4);
-      if (diffOrder !== 0) return diffOrder;
-      if (a.timing !== 'last_month') {
-        return dateA.localeCompare(dateB);
-      }
-      return dateB.localeCompare(dateA);
-    });
-  }, [releases, activeTab, activeLanguage, activePlatform, searchQuery, sortBy]);
+    if (!uniqueReleases.length) return [];
+    const spotlights = uniqueReleases.filter(r => r.isMustWatch);
+    return (spotlights.length ? spotlights : uniqueReleases).slice(0, 6);
+  }, [uniqueReleases]);
 
   const savedWatchlistCount = useMemo(() => {
-    const validIds = new Set(releases.map(r => r.id));
+    const validIds = new Set(uniqueReleases.map(r => r.id));
     return watchlist.filter(id => validIds.has(id)).length;
-  }, [releases, watchlist]);
+  }, [uniqueReleases, watchlist]);
 
-  const counts = useMemo(() => ({
-    upcoming: releases.filter(r => r.timing !== 'last_month').length,
-    all: releases.length,
-    next_day: releases.filter(r => r.timing === 'next_day').length,
-    next_week: releases.filter(r => r.timing === 'next_week').length,
-    upcoming_series: releases.filter(r => r.timing === 'upcoming_series' || r.type === 'Series').length,
-    last_month: releases.filter(r => r.timing === 'last_month').length,
-    daily_pick: releases.filter(r => r.isDailyPick).length,
-  }), [releases]);
+  const globalUpcomingCount = useMemo(() => {
+    return uniqueReleases.filter(r => r.timing === 'next_day' || r.timing === 'next_week').length;
+  }, [uniqueReleases]);
 
-  const getLanguageCount = (langId) => {
-    if (langId === 'all') return releases.length;
-    return releases.filter(r => r.primaryLanguage === langId || (r.audioLanguages || []).includes(langId)).length;
-  };
+  const getLanguageCount = (langId) => languageCounts[langId] ?? 0;
 
-  const getPlatformCount = (platformId) => {
-    if (platformId === 'all') return releases.length;
-    return releases.filter(r => r.platform === platformId).length;
-  };
+  const getPlatformCount = (platformId) => platformCounts[platformId] ?? 0;
 
   const formattedSyncDate = meta.updatedAt
     ? new Date(meta.updatedAt).toLocaleDateString('en-IN', {
@@ -292,7 +272,7 @@ export function App() {
             </span>
             <span className="font-mono text-[11px] sm:text-xs text-zinc-300">
               <strong className="text-white">DAILY EDITION</strong>
-              {releases.length > 0 && ` • ${releases.length} live titles • Updated ${formattedSyncDate}`}
+              {uniqueReleases.length > 0 && ` • ${uniqueReleases.length} live titles • Updated ${formattedSyncDate}`}
             </span>
           </div>
           <div className="flex items-center gap-1.5 text-[11px] font-mono text-zinc-500">
@@ -330,8 +310,8 @@ export function App() {
                 </div>
                 <div className="lg:col-span-4">
                   <VisitorWidget
-                    totalReleases={releases.length}
-                    upcomingCount={counts.next_day + counts.next_week}
+                    totalReleases={uniqueReleases.length}
+                    upcomingCount={globalUpcomingCount}
                   />
                 </div>
               </div>
@@ -376,6 +356,14 @@ export function App() {
               getPlatformCount={getPlatformCount}
             />
 
+            {/* Genre Filter */}
+            <GenreFilter
+              activeGenre={activeGenre}
+              setActiveGenre={setActiveGenre}
+              availableGenres={availableGenres}
+              totalCount={genreCounts.all ?? filteredReleases.length}
+            />
+
             {/* Section Header */}
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6 pt-4 border-t border-mono-800">
               <div className="flex items-baseline gap-3">
@@ -385,7 +373,7 @@ export function App() {
                   {activeTab === 'next_day' && 'Dropping Next Day / Soon'}
                   {activeTab === 'next_week' && 'Coming Next Week'}
                   {activeTab === 'upcoming_series' && 'Upcoming & New Web Series'}
-                  {activeTab === 'last_month' && 'Recent & Last Month Hits'}
+                  {activeTab === 'last_month' && 'New Releases'}
                   {activeTab === 'daily_pick' && 'Daily Curated Suggestions'}
                 </h2>
                 <span className="font-mono px-2.5 py-0.5 rounded-full text-xs font-bold bg-mono-900 border border-mono-700 text-zinc-200">
@@ -393,10 +381,32 @@ export function App() {
                 </span>
               </div>
 
-              <div className="flex flex-wrap items-center gap-3 text-xs font-mono text-zinc-500">
-                <span>{activeLanguage === 'all' ? 'All Languages' : activeLanguage}</span>
-                <span>/</span>
-                <span>{activePlatform === 'all' ? 'All OTTs' : activePlatform.toUpperCase()}</span>
+              <div className="flex flex-wrap items-center gap-2.5 text-xs font-mono text-zinc-500">
+                {hasExtraFilters && (
+                  <button
+                    type="button"
+                    onClick={() => resetAllFilters(activeTab)}
+                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-mono-900 hover:bg-mono-800 border border-mono-700 text-zinc-200 transition-all"
+                  >
+                    <RotateCcw className="w-3 h-3" />
+                    <span>Clear filters</span>
+                  </button>
+                )}
+
+                <div className="inline-flex items-center gap-1.5">
+                  <Calendar className="w-3.5 h-3.5 text-zinc-400" />
+                  <select
+                    value={activeDateScope}
+                    onChange={(e) => setActiveDateScope(e.target.value)}
+                    aria-label="Filter by release date"
+                    className="bg-mono-900 border border-mono-700 rounded-full px-3 py-1 text-xs font-semibold text-white focus:outline-none focus:border-white cursor-pointer"
+                  >
+                    {DATE_SCOPES.map((ds) => (
+                      <option key={ds.id} value={ds.id}>{ds.label}</option>
+                    ))}
+                  </select>
+                </div>
+
                 <div className="inline-flex items-center gap-1.5 pl-2 border-l border-mono-800">
                   <ArrowUpDown className="w-3.5 h-3.5 text-zinc-400" />
                   <select
@@ -416,18 +426,85 @@ export function App() {
 
             {/* Releases Grid */}
             {filteredReleases.length > 0 ? (
-              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
-                {filteredReleases.map((release) => (
-                  <ReleaseCard
-                    key={release.id}
-                    release={release}
-                    onSelect={(rel) => setSelectedRelease(rel)}
-                    onOpenTrailer={(rel) => setTrailerRelease(rel)}
-                    isBookmarked={watchlist.includes(release.id)}
-                    onToggleWatchlist={toggleWatchlist}
-                  />
-                ))}
-              </div>
+              <>
+                <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
+                  {paginatedReleases.map((release) => (
+                    <ReleaseCard
+                      key={release.id}
+                      release={release}
+                      onSelect={(rel) => setSelectedRelease(rel)}
+                      onOpenTrailer={(rel) => setTrailerRelease(rel)}
+                      isBookmarked={watchlist.includes(release.id)}
+                      onToggleWatchlist={toggleWatchlist}
+                    />
+                  ))}
+                </div>
+
+                {totalPages > 1 && (
+                  <div className="mt-8 pt-6 border-t border-mono-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono">
+                    <span className="text-zinc-400">
+                      Showing {(safePage - 1) * PAGE_SIZE + 1}–{Math.min(safePage * PAGE_SIZE, filteredReleases.length)} of {filteredReleases.length} matching titles
+                    </span>
+
+                    <div className="flex items-center gap-1.5">
+                      <button
+                        type="button"
+                        disabled={safePage <= 1}
+                        onClick={() => {
+                          setCurrentPage(p => Math.max(1, p - 1));
+                          window.scrollTo({ top: 380, behavior: 'smooth' });
+                        }}
+                        className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-mono-900 border border-mono-700 text-white disabled:opacity-40 hover:border-white/50 transition-all"
+                      >
+                        <ChevronLeft className="w-3.5 h-3.5" />
+                        <span>Prev</span>
+                      </button>
+
+                      {Array.from({ length: totalPages }, (_, idx) => idx + 1)
+                        .filter(p => p === 1 || p === totalPages || Math.abs(p - safePage) <= 1)
+                        .reduce((acc, p, idx, arr) => {
+                          if (idx > 0 && p - arr[idx - 1] > 1) acc.push('...');
+                          acc.push(p);
+                          return acc;
+                        }, [])
+                        .map((item, idx) =>
+                          item === '...' ? (
+                            <span key={`ellipsis-${idx}`} className="px-2 text-zinc-500">...</span>
+                          ) : (
+                            <button
+                              type="button"
+                              key={item}
+                              onClick={() => {
+                                setCurrentPage(item);
+                                window.scrollTo({ top: 380, behavior: 'smooth' });
+                              }}
+                              className={`w-8 h-8 rounded-full font-bold transition-all border ${
+                                safePage === item
+                                  ? 'bg-white text-black border-white'
+                                  : 'bg-mono-900 text-zinc-300 border-mono-700 hover:border-white/50'
+                              }`}
+                            >
+                              {item}
+                            </button>
+                          )
+                        )}
+
+                      <button
+                        type="button"
+                        disabled={safePage >= totalPages}
+                        onClick={() => {
+                          setCurrentPage(p => Math.min(totalPages, p + 1));
+                          window.scrollTo({ top: 380, behavior: 'smooth' });
+                        }}
+                        className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-mono-900 border border-mono-700 text-white disabled:opacity-40 hover:border-white/50 transition-all"
+                      >
+                        <span>Next</span>
+                        <ChevronRight className="w-3.5 h-3.5" />
+                      </button>
+                    </div>
+                  </div>
+                )}
+              </>
             ) : (
               <div className="py-16 text-center rounded-2xl bg-mono-900 border border-mono-800 p-8 space-y-4">
                 <div className="w-16 h-16 mx-auto rounded-full bg-mono-950 border border-mono-800 flex items-center justify-center text-zinc-500">
@@ -441,12 +518,7 @@ export function App() {
                 </p>
                 <button
                   type="button"
-                  onClick={() => {
-                    setSearchQuery('');
-                    setActiveLanguage('all');
-                    setActivePlatform('all');
-                    setActiveTab('all');
-                  }}
+                  onClick={() => resetAllFilters('all')}
                   className="px-6 py-2.5 rounded-full font-bold text-xs sm:text-sm bg-white hover:bg-zinc-200 text-black transition-all"
                 >
                   Reset All Filters
@@ -500,7 +572,7 @@ export function App() {
         isOpen={isWatchlistOpen}
         onClose={() => setIsWatchlistOpen(false)}
         watchlistIds={watchlist}
-        allReleases={releases}
+        allReleases={uniqueReleases}
         onRemove={toggleWatchlist}
         onSelectRelease={(rel) => setSelectedRelease(rel)}
         onOpenTrailer={(rel) => setTrailerRelease(rel)}
