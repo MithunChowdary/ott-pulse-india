@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T03:01:33.813Z",
-  "todayIST": "2026-12-17",
-  "count": 296,
+  "updatedAt": "2026-12-18T03:01:40.159Z",
+  "todayIST": "2026-12-18",
+  "count": 299,
   "sources": [
     "123telugu.com",
     "ottalert.com.in",
@@ -9,33 +9,29 @@
     "IMDb"
   ],
   "syncReport": {
-    "startedAt": "2026-12-17T03:01:23.570Z",
-    "finishedAt": "2026-12-17T03:01:33.813Z",
-    "durationMs": 10243,
-    "newlyAddedCount": 9,
+    "startedAt": "2026-12-18T03:01:30.059Z",
+    "finishedAt": "2026-12-18T03:01:40.159Z",
+    "durationMs": 10100,
+    "newlyAddedCount": 5,
     "updatedCount": 0,
-    "unchangedCount": 287,
-    "preservedCount": 9,
-    "totalCount": 296,
+    "unchangedCount": 294,
+    "preservedCount": 23,
+    "totalCount": 299,
     "sourceCounts": {
-      "123telugu": 23,
+      "123telugu": 14,
       "ottalert": 28,
-      "justwatch": 384,
+      "justwatch": 389,
       "tmdb": 0
     },
     "skippedOrFailedSources": [
       "TMDB API skipped: TMDB_API_KEY / TMDB_ACCESS_TOKEN not configured"
     ],
     "newlyAddedSample": [
-      "O.M-Operation Mole",
-      "Rangbaaz",
-      "Alliance",
-      "Delivery Boy",
-      "Premala Conditions Apply",
-      "The Last Sunrise",
-      "A Love Other Than Yours",
-      "Los Hilos del Miedo",
-      "Good Morning STARTO"
+      "Ramayana: Rise of a Legend",
+      "Udta Teer",
+      "Avengers: Doomsday World Premiere",
+      "Steps",
+      "Monster: The Lizzie Borden Story"
     ],
     "updatedSample": []
   },
@@ -68,7 +64,7 @@
       "timing": "upcoming_series",
       "statusBadge": "Upcoming Series",
       "badgeColor": "bg-purple-500/20 text-purple-300 border-purple-500/30",
-      "countdownHours": 696,
+      "countdownHours": 672,
       "genre": [
         "Biography",
         "Crime",
@@ -96,7 +92,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-pushpakvimaan",
@@ -124,7 +120,7 @@
       "timing": "next_week",
       "statusBadge": "Coming Soon",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 480,
+      "countdownHours": 456,
       "genre": [
         "Comedy",
         "Drama"
@@ -151,7 +147,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-vishakha",
@@ -176,9 +172,9 @@
       "availabilityStatus": "upcoming_confirmed",
       "releaseDateFormatted": "25 Dec 2026",
       "timing": "next_week",
-      "statusBadge": "Coming Soon",
+      "statusBadge": "Releasing Next Week",
       "badgeColor": "bg-blue-500/20 text-blue-300 border-blue-500/30",
-      "countdownHours": 192,
+      "countdownHours": 168,
       "genre": [
         "Web Series"
       ],
@@ -204,7 +200,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-omoperationmole",
@@ -228,11 +224,11 @@
       "isDateConfirmed": true,
       "isDirectOtt": false,
       "availabilityStatus": "upcoming_confirmed",
-      "releaseDateFormatted": "In 1 Day (18 Dec)",
+      "releaseDateFormatted": "Today (18 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 1 Day",
+      "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 24,
+      "countdownHours": 6,
       "genre": [
         "Action & Adventure",
         "Crime",
@@ -253,16 +249,17 @@
       "poster": "https://images.justwatch.com/poster/359054473/s718/om-chapter-1.jpg",
       "backdrop": "https://images.justwatch.com/backdrop/357149406/s1440/om-chapter-1.jpg",
       "trailerYoutubeId": null,
-      "watchUrl": "https://www.netflix.com/in/",
+      "watchUrl": "https://www.netflix.com/title/82134625",
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Adrenaline Rush",
       "source": "123telugu",
       "sources": [
-        "123telugu"
+        "123telugu",
+        "justwatch"
       ],
       "lastUpdatedAt": "2026-12-17T03:01:33.777Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-killer",
@@ -285,11 +282,11 @@
       "isDateConfirmed": true,
       "isDirectOtt": false,
       "availabilityStatus": "upcoming_confirmed",
-      "releaseDateFormatted": "In 1 Day (18 Dec)",
+      "releaseDateFormatted": "Today (18 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 1 Day",
+      "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 24,
+      "countdownHours": 6,
       "genre": [
         "Action & Adventure",
         "Mystery & Thriller",
@@ -316,7 +313,7 @@
         "123telugu"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-akshayapatra",
@@ -339,11 +336,11 @@
       "isDateConfirmed": true,
       "isDirectOtt": false,
       "availabilityStatus": "upcoming_confirmed",
-      "releaseDateFormatted": "In 1 Day (18 Dec)",
+      "releaseDateFormatted": "Today (18 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 1 Day",
+      "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 24,
+      "countdownHours": 6,
       "genre": [
         "Drama"
       ],
@@ -368,7 +365,7 @@
         "123telugu"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-megaverse",
@@ -391,11 +388,11 @@
       "isDateConfirmed": true,
       "isDirectOtt": true,
       "availabilityStatus": "upcoming_confirmed",
-      "releaseDateFormatted": "In 1 Day (18 Dec)",
+      "releaseDateFormatted": "Today (18 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 1 Day",
+      "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 24,
+      "countdownHours": 6,
       "genre": [
         "Web Series"
       ],
@@ -420,7 +417,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-sathyavansavithiri",
@@ -444,11 +441,11 @@
       "isDateConfirmed": true,
       "isDirectOtt": false,
       "availabilityStatus": "upcoming_confirmed",
-      "releaseDateFormatted": "In 1 Day (18 Dec)",
+      "releaseDateFormatted": "Today (18 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 1 Day",
+      "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 24,
+      "countdownHours": 6,
       "genre": [
         "Crime",
         "Drama",
@@ -478,7 +475,7 @@
         "123telugu"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-rangbaaz",
@@ -501,11 +498,11 @@
       "isDateConfirmed": true,
       "isDirectOtt": false,
       "availabilityStatus": "upcoming_confirmed",
-      "releaseDateFormatted": "In 1 Day (18 Dec)",
+      "releaseDateFormatted": "Today (18 Dec)",
       "timing": "next_day",
-      "statusBadge": "Drops in 1 Day",
+      "statusBadge": "Releasing Today",
       "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 24,
+      "countdownHours": 6,
       "genre": [
         "Drama"
       ],
@@ -530,7 +527,7 @@
         "123telugu"
       ],
       "lastUpdatedAt": "2026-12-17T03:01:33.777Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-ramayana",
@@ -554,11 +551,11 @@
       "isDateConfirmed": true,
       "isDirectOtt": false,
       "availabilityStatus": "upcoming_confirmed",
-      "releaseDateFormatted": "Today (17 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
+      "releaseDateFormatted": "Just Out (17 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
       "genre": [
         "Action & Adventure",
         "Drama",
@@ -586,7 +583,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-enerepeat",
@@ -610,11 +607,11 @@
       "isDateConfirmed": true,
       "isDirectOtt": false,
       "availabilityStatus": "upcoming_confirmed",
-      "releaseDateFormatted": "Today (17 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
+      "releaseDateFormatted": "Just Out (17 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
       "genre": [
         "Comedy",
         "Drama"
@@ -630,12 +627,12 @@
         "Maganti Srinath",
         "Anisha Ambrose"
       ],
-      "synopsis": "<img decoding=\"async\" class=\"aligncenter size-full wp-image-859016\" src=\"https://cdn.123telugu.com/content/wp-content/uploads/2026/12/ENE.webp\" alt=\"\" width=\"1200\" height=\"630\" srcset=\"https://cdn.123telugu.com/content/wp-content/uploads/2026/12/ENE.webp 1200w, https://cdn.123telugu.com/content/wp-content/uploads/2026/",
+      "synopsis": "Vivek and his friends reunite years after their Goa misadventure for a new journey. As they navigate life challenges, impulsive plans, and unexpected escapades, chaos ensues once again.",
       "poster": "https://images.justwatch.com/poster/357201929/s718/ene-repeat.jpg",
       "backdrop": "https://images.justwatch.com/backdrop/359378296/s1440/ene-repeat.jpg",
       "trailerYoutubeId": null,
       "watchUrl": "https://www.netflix.com/title/83303747",
-      "isMustWatch": true,
+      "isMustWatch": false,
       "isDailyPick": true,
       "mood": "Laugh Riot",
       "source": "123telugu",
@@ -645,7 +642,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-callmebae",
@@ -673,11 +670,11 @@
       "isDateConfirmed": true,
       "isDirectOtt": true,
       "availabilityStatus": "upcoming_confirmed",
-      "releaseDateFormatted": "Today (17 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
+      "releaseDateFormatted": "Just Out (17 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
       "genre": [
         "Comedy",
         "Drama",
@@ -698,8 +695,8 @@
       "backdrop": "https://images.justwatch.com/backdrop/320446979/s1440/call-me-bae.jpg",
       "trailerYoutubeId": null,
       "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1def7006-86ec-4aa7-adfd-5232aaedc50f",
-      "isMustWatch": true,
-      "isDailyPick": true,
+      "isMustWatch": false,
+      "isDailyPick": false,
       "mood": "Laugh Riot",
       "source": "123telugu",
       "sources": [
@@ -707,7 +704,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-chornikalkebhaga2",
@@ -715,7 +712,7 @@
       "imdbId": "tt38354266",
       "justwatchId": "tm3047319",
       "title": "Chor Nikal Ke Bhaga 2",
-      "originalTitle": "Chor Nikal Ke Bhaga 2",
+      "originalTitle": "चोर निकल के भागा २",
       "type": "Movie",
       "primaryLanguage": "Hindi",
       "audioLanguages": [
@@ -730,39 +727,43 @@
       "isDateConfirmed": true,
       "isDirectOtt": false,
       "availabilityStatus": "upcoming_confirmed",
-      "releaseDateFormatted": "Today (17 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
+      "releaseDateFormatted": "Just Out (17 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
       "genre": [
         "Action & Adventure",
         "Crime",
-        "Mystery & Thriller"
+        "Drama"
       ],
       "imdbRating": 7.5,
       "certification": "U/A 13+",
-      "duration": "2h 15m",
+      "duration": "1h 52m",
       "director": "Ajay Singh",
       "cast": [
-        "Yami Gautam",
-        "Edward Apeagyei"
+        "Yami Gautam Dhar",
+        "Sunny Kaushal",
+        "Shreyaa Chaudhry",
+        "Sharad Kelkar",
+        "Indraneil Sengupta"
       ],
       "synopsis": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
       "poster": "https://images.justwatch.com/poster/357758301/s718/chor-nikal-ke-bhaga-2.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/359155039/s1440/chor-nikal-ke-bhaga-2.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/359253515/s1440/chor-nikal-ke-bhaga-2.jpg",
       "trailerYoutubeId": "GdQmEBFxuJg",
-      "watchUrl": "https://www.netflix.com/in/",
+      "watchUrl": "https://www.netflix.com/title/81786740",
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Adrenaline Rush",
       "source": "123telugu",
       "sources": [
         "123telugu",
+        "justwatch",
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-unaccustomedearth",
@@ -785,11 +786,11 @@
       "isDateConfirmed": true,
       "isDirectOtt": true,
       "availabilityStatus": "upcoming_confirmed",
-      "releaseDateFormatted": "Today (17 Dec)",
-      "timing": "next_day",
-      "statusBadge": "Releasing Today",
-      "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      "countdownHours": 6,
+      "releaseDateFormatted": "Just Out (17 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
       "genre": [
         "Drama",
         "Kids & Family",
@@ -797,29 +798,31 @@
       ],
       "imdbRating": 7.5,
       "certification": "U/A 13+",
-      "duration": "Season Release",
+      "duration": "46m",
       "director": "Ritesh Batra, Nisha Ganatra",
       "cast": [
         "Freida Pinto",
         "Siddharth",
         "Indraneil Sengupta",
-        "Parveen Kaur"
+        "Parveen Kaur",
+        "Sarayu Blue"
       ],
       "synopsis": "An eight-episode series based on Jhumpa Lahiri’s short stories about Indian American families, starring Freida Pinto and Siddharth. Madhuri Shekar is the showrunner and Ritesh Batra directs the first two episodes. Details are on Netflix Tudum.",
       "poster": "https://images.justwatch.com/poster/354789546/s718/unaccustomed-earth.jpg",
       "backdrop": "https://images.justwatch.com/backdrop/355112865/s1440/unaccustomed-earth.jpg",
       "trailerYoutubeId": "2UUB54kGsKM",
-      "watchUrl": "https://www.netflix.com/in/",
+      "watchUrl": "https://www.netflix.com/title/81594947",
       "isMustWatch": true,
       "isDailyPick": true,
       "mood": "Feel Good",
       "source": "ottalert",
       "sources": [
         "ottalert",
+        "justwatch",
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-darkchocolate",
@@ -875,7 +878,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-drishyamtheconclusion",
@@ -934,7 +937,62 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-movie-avengersdoomsdayworldpremier",
+      "tmdbId": 1870711,
+      "imdbId": null,
+      "justwatchId": "tm3058317",
+      "title": "Avengers: Doomsday World Premiere",
+      "originalTitle": "Avengers: Doomsday World Premiere",
+      "type": "Movie",
+      "primaryLanguage": "English",
+      "audioLanguages": [
+        "English"
+      ],
+      "hasSubtitles": true,
+      "platform": "hotstar",
+      "platformName": "JioHotstar",
+      "releaseDate": "2026-12-14",
+      "theatricalReleaseDate": "2026-12-14",
+      "ottReleaseDate": null,
+      "isDateConfirmed": true,
+      "isDirectOtt": false,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "Just Out (14 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Documentary"
+      ],
+      "imdbRating": null,
+      "certification": "U/A 13+",
+      "duration": "1h 22m",
+      "director": "Featured Crew",
+      "cast": [
+        "Reece Feldman",
+        "Tamara Krinsky",
+        "James Arthur M.",
+        "Letitia Wright",
+        "Simu Liu"
+      ],
+      "synopsis": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, additional members of the all-star cast, and special guests as they assemble to celebrate the highly anticipated film. Tune in for epic arrivals, big surprises, and special moments that Marvel fans will be talking about as the Countdown to Doomsday continues.",
+      "poster": "https://images.justwatch.com/poster/359129601/s718/avengers-doomsday-world-premiere.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/359054241/s1440/avengers-doomsday-world-premiere.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.hotstar.com/in/movies/avengers-doomsday-world-premiere/1271731631",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Family Binge",
+      "source": "justwatch",
+      "sources": [
+        "justwatch"
+      ],
+      "lastUpdatedAt": "2026-12-18T03:01:40.126Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-goodmorningstarto",
@@ -968,7 +1026,7 @@
       "imdbRating": null,
       "certification": "U",
       "duration": "17m",
-      "director": "Featured Crew",
+      "director": "TBA",
       "cast": [
         "Ensemble Cast"
       ],
@@ -985,7 +1043,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-17T03:01:33.777Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-lethamanasulu",
@@ -1038,7 +1096,474 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-series-drhassan",
+      "tmdbId": null,
+      "imdbId": "tt51408055",
+      "justwatchId": null,
+      "title": "Dr. Hassan",
+      "originalTitle": "Dr. Hassan",
+      "type": "Series",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi",
+        "Tamil",
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "hotstar",
+      "platformName": "JioHotstar",
+      "releaseDate": "2026-12-11",
+      "theatricalReleaseDate": null,
+      "ottReleaseDate": "2026-12-11",
+      "isDateConfirmed": true,
+      "isDirectOtt": true,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "Just Out (11 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Web Series"
+      ],
+      "imdbRating": 7.5,
+      "certification": "U/A 13+",
+      "duration": "Season Release",
+      "director": "Featured Crew",
+      "cast": [
+        "Nawazuddin Siddiqui",
+        "Jason Tham"
+      ],
+      "synopsis": "An Indian take on the medical drama House, with Nawazuddin Siddiqui as the brilliant but difficult Dr. Hassan and Dia Mirza also starring. Rohan Sippy directs. It was due on December 11, but JioHotstar has moved it to early 2027, with no new date yet. We will update this page when a date is announced.",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNDA1NDcwOGEtZjJlMC00ZmNmLTgzOWYtYmQyMjZlYjUxZjM2XkEyXkFqcGc@._V1_.jpg",
+      "backdrop": "https://m.media-amazon.com/images/M/MV5BNDA1NDcwOGEtZjJlMC00ZmNmLTgzOWYtYmQyMjZlYjUxZjM2XkEyXkFqcGc@._V1_.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.hotstar.com/in",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Family Binge",
+      "source": "ottalert",
+      "sources": [
+        "ottalert",
+        "existing"
+      ],
+      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-movie-nayyinavelli",
+      "tmdbId": 1654581,
+      "imdbId": "tt40855841",
+      "justwatchId": "tm2966386",
+      "title": "Nayyi Navelli",
+      "originalTitle": "नय्यी नवेल्ली",
+      "type": "Movie",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi",
+        "Tamil",
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-12-11",
+      "theatricalReleaseDate": "2026-10-16",
+      "ottReleaseDate": "2026-12-11",
+      "isDateConfirmed": true,
+      "isDirectOtt": false,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "Just Out (11 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": 5.1,
+      "certification": "U",
+      "duration": "2h 15m",
+      "director": "Balaji Mohan",
+      "cast": [
+        "Yami Gautam Dhar",
+        "Anurag Thakur",
+        "Adinath Kothare",
+        "Sushmita Mukherjee",
+        "Prateek Pachori"
+      ],
+      "synopsis": "Yami Gautam Dhar’s horror-comedy about a new bride suspected of being a witch opened in theatres on October 16, 2026. It is an Amazon MGM Studios film, so it will stream on Prime Video. The streaming date has not been announced yet.",
+      "poster": "https://images.justwatch.com/poster/359134399/s718/nayyi-navelli-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/359134402/s1440/nayyi-navelli-2026.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.74741fc7-d42b-4189-bebb-2735a371c05b",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Laugh Riot",
+      "source": "ottalert",
+      "sources": [
+        "ottalert",
+        "justwatch",
+        "123telugu",
+        "existing"
+      ],
+      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-movie-bhogi",
+      "tmdbId": 1450342,
+      "imdbId": "tt33056753",
+      "justwatchId": "tm1967252",
+      "title": "Bhogi",
+      "originalTitle": "భోగి",
+      "type": "Movie",
+      "primaryLanguage": "Telugu",
+      "audioLanguages": [
+        "Telugu",
+        "Hindi",
+        "Kannada",
+        "Malayalam",
+        "Tamil"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-12-11",
+      "theatricalReleaseDate": "2026-11-27",
+      "ottReleaseDate": "2026-12-11",
+      "isDateConfirmed": true,
+      "isDirectOtt": false,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "Just Out (11 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Action & Adventure",
+        "Drama",
+        "History"
+      ],
+      "imdbRating": 7.7,
+      "certification": "UA16+",
+      "duration": "2h 34m",
+      "director": "Sampath Nandi",
+      "cast": [
+        "Sharwanand",
+        "Anupama Parameswaran",
+        "Dimple Hayathi",
+        "Dayanand Reddy",
+        "Rohit Pathak"
+      ],
+      "synopsis": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
+      "poster": "https://images.justwatch.com/poster/359165303/s718/bhogi.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/358257104/s1440/bhogi.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ab4aeae-5cb1-47f2-8cbb-1076bf25f006",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Adrenaline Rush",
+      "source": "justwatch",
+      "sources": [
+        "justwatch",
+        "123telugu",
+        "existing"
+      ],
+      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-series-modelcolony",
+      "tmdbId": null,
+      "imdbId": "tt52938653",
+      "justwatchId": "ts567591",
+      "title": "Model Colony",
+      "originalTitle": "Model Colony",
+      "type": "Series",
+      "primaryLanguage": "Marathi",
+      "audioLanguages": [
+        "Marathi"
+      ],
+      "hasSubtitles": true,
+      "platform": "zee5",
+      "platformName": "ZEE5",
+      "releaseDate": "2026-12-11",
+      "theatricalReleaseDate": null,
+      "ottReleaseDate": "2026-12-11",
+      "isDateConfirmed": true,
+      "isDirectOtt": true,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "Just Out (11 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 6.8,
+      "certification": "U/A 13+",
+      "duration": "22m",
+      "director": "TBA",
+      "cast": [
+        "Bhagyashree Limaye",
+        "Ayush Sanjeev"
+      ],
+      "synopsis": "A newly married couple moves into a quiet row-house colony, but the woman suddenly goes missing, and her husband is accused of her murder. However, as evidences unfold, hidden truths emerge, revealing a long-buried honour killing case",
+      "poster": "https://images.justwatch.com/poster/358982693/s718/model-colony.jpg",
+      "backdrop": "https://images.justwatch.com/poster/358982693/s718/model-colony.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.zee5.com/web-series/details/model-colony/0-6-4z51116931/neighbours-by-chance/0-1-6z51116933",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Mind-Bender",
+      "source": "justwatch",
+      "sources": [
+        "justwatch",
+        "existing"
+      ],
+      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-movie-mayalady",
+      "tmdbId": 1808841,
+      "imdbId": "tt43738544",
+      "justwatchId": "tm3027307",
+      "title": "Maya Lady",
+      "originalTitle": "Maya Lady",
+      "type": "Movie",
+      "primaryLanguage": "Telugu",
+      "audioLanguages": [
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-12-11",
+      "theatricalReleaseDate": "2026-11-13",
+      "ottReleaseDate": "2026-12-11",
+      "isDateConfirmed": true,
+      "isDirectOtt": false,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "Just Out (11 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Comedy",
+        "Mystery & Thriller",
+        "Romance"
+      ],
+      "imdbRating": 9.2,
+      "certification": "U/A 13+",
+      "duration": "2h 8m",
+      "director": "TBA",
+      "cast": [
+        "Rakesh Varre",
+        "Satya",
+        "Madhumita Sarcar",
+        "Indraja",
+        "Suresh"
+      ],
+      "synopsis": "A self-defence coach falls for a gentle girl who finds lost things, until a wild, fearless woman starts appearing at every turn. To win his love, he must face a past she wont talk about and a rival he cant fight.",
+      "poster": "https://images.justwatch.com/poster/357155772/s718/maya-lady.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/359160056/s1440/maya-lady.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1a7d92e9-af6d-41c9-964f-54579eedd02d",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Laugh Riot",
+      "source": "justwatch",
+      "sources": [
+        "justwatch",
+        "123telugu",
+        "existing"
+      ],
+      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-movie-proxies",
+      "tmdbId": 1623160,
+      "imdbId": "tt38973703",
+      "justwatchId": "tm3018613",
+      "title": "Proxies",
+      "originalTitle": "En nombre de otro",
+      "type": "Movie",
+      "primaryLanguage": "Spanish",
+      "audioLanguages": [
+        "Spanish",
+        "English"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-12-11",
+      "theatricalReleaseDate": "2026-12-11",
+      "ottReleaseDate": null,
+      "isDateConfirmed": true,
+      "isDirectOtt": false,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "Just Out (11 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Crime",
+        "Drama",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 7.6,
+      "certification": "U/A 13+",
+      "duration": "2h 6m",
+      "director": "Oriol Paulo",
+      "cast": [
+        "Eduard Fernández",
+        "Mario Casas",
+        "Blanca Suárez",
+        "Nicolás Francella",
+        "Alexandra Jiménez"
+      ],
+      "synopsis": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "poster": "https://images.justwatch.com/poster/359186134/s718/proxies.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/358514217/s1440/proxies.jpg",
+      "trailerYoutubeId": "drVqSxPSa6w",
+      "watchUrl": "https://www.netflix.com/title/82061938",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Mind-Bender",
+      "source": "justwatch",
+      "sources": [
+        "justwatch"
+      ],
+      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-series-tantara",
+      "tmdbId": 256726,
+      "imdbId": "tt35685457",
+      "justwatchId": "ts437585",
+      "title": "Tantara",
+      "originalTitle": "천천히 강렬하게",
+      "type": "Series",
+      "primaryLanguage": "Korean",
+      "audioLanguages": [
+        "Korean",
+        "English"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-12-11",
+      "theatricalReleaseDate": null,
+      "ottReleaseDate": "2026-12-11",
+      "isDateConfirmed": true,
+      "isDirectOtt": true,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "Just Out (11 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Drama",
+        "History"
+      ],
+      "imdbRating": 8,
+      "certification": "UA16+",
+      "duration": "52m",
+      "director": "Lee Yoon-jung",
+      "cast": [
+        "Song Hye-kyo",
+        "Gong Yoo",
+        "Kim Seol-hyun",
+        "Cha Seung-won",
+        "Lee Hanee"
+      ],
+      "synopsis": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "poster": "https://images.justwatch.com/poster/358305120/s718/tantara.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/341850550/s1440/tantara.jpg",
+      "trailerYoutubeId": "jotnnMcKTBU",
+      "watchUrl": "https://www.netflix.com/title/81987919",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Feel Good",
+      "source": "justwatch",
+      "sources": [
+        "justwatch",
+        "existing"
+      ],
+      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-movie-badday",
+      "tmdbId": 1515392,
+      "imdbId": "tt37593192",
+      "justwatchId": "tm2967403",
+      "title": "Bad Day",
+      "originalTitle": "Bad Day",
+      "type": "Movie",
+      "primaryLanguage": "English",
+      "audioLanguages": [
+        "English"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-12-11",
+      "theatricalReleaseDate": "2026-12-11",
+      "ottReleaseDate": null,
+      "isDateConfirmed": true,
+      "isDirectOtt": false,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "Just Out (11 Dec)",
+      "timing": "last_month",
+      "statusBadge": "New This Week",
+      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Action & Adventure",
+        "Comedy"
+      ],
+      "imdbRating": 5.8,
+      "certification": "U/A 13+",
+      "duration": "1h 43m",
+      "director": "Jake Szymanski",
+      "cast": [
+        "Cameron Diaz",
+        "Rhenzy Feliz",
+        "Danielle Brooks",
+        "Jessica Belkin",
+        "Ed O'Neill"
+      ],
+      "synopsis": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "poster": "https://images.justwatch.com/poster/349104755/s718/bad-day-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/349103702/s1440/bad-day-2026.jpg",
+      "trailerYoutubeId": "zHSYXDLH4io",
+      "watchUrl": "https://www.netflix.com/title/81481306",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Laugh Riot",
+      "source": "justwatch",
+      "sources": [
+        "justwatch",
+        "existing"
+      ],
+      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-itluarjuna",
@@ -1097,7 +1622,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-dnk",
@@ -1154,129 +1679,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-movie-bhogi",
-      "tmdbId": 1450342,
-      "imdbId": "tt33056753",
-      "justwatchId": "tm1967252",
-      "title": "Bhogi",
-      "originalTitle": "భోగి",
-      "type": "Movie",
-      "primaryLanguage": "Telugu",
-      "audioLanguages": [
-        "Telugu",
-        "Hindi",
-        "Kannada",
-        "Malayalam",
-        "Tamil"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-12-11",
-      "theatricalReleaseDate": "2026-11-27",
-      "ottReleaseDate": "2026-12-11",
-      "isDateConfirmed": true,
-      "isDirectOtt": false,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "Just Out (11 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Action & Adventure",
-        "Drama",
-        "History"
-      ],
-      "imdbRating": 7.7,
-      "certification": "UA16+",
-      "duration": "2h 34m",
-      "director": "Sampath Nandi",
-      "cast": [
-        "Sharwanand",
-        "Anupama Parameswaran",
-        "Dimple Hayathi",
-        "Dayanand Reddy",
-        "Rohit Pathak"
-      ],
-      "synopsis": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
-      "poster": "https://images.justwatch.com/poster/359165303/s718/bhogi.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/358257104/s1440/bhogi.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ab4aeae-5cb1-47f2-8cbb-1076bf25f006",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Adrenaline Rush",
-      "source": "123telugu",
-      "sources": [
-        "123telugu",
-        "justwatch",
-        "existing"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-movie-mayalady",
-      "tmdbId": 1808841,
-      "imdbId": "tt43738544",
-      "justwatchId": "tm3027307",
-      "title": "Maya Lady",
-      "originalTitle": "Maya Lady",
-      "type": "Movie",
-      "primaryLanguage": "Telugu",
-      "audioLanguages": [
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-12-11",
-      "theatricalReleaseDate": "2026-11-13",
-      "ottReleaseDate": "2026-12-11",
-      "isDateConfirmed": true,
-      "isDirectOtt": false,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "Just Out (11 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Comedy",
-        "Mystery & Thriller",
-        "Romance"
-      ],
-      "imdbRating": 9.2,
-      "certification": "U/A 13+",
-      "duration": "2h 8m",
-      "director": "TBA",
-      "cast": [
-        "Rakesh Varre",
-        "Satya",
-        "Madhumita Sarcar",
-        "Indraja",
-        "Suresh"
-      ],
-      "synopsis": "A self-defence coach falls for a gentle girl who finds lost things, until a wild, fearless woman starts appearing at every turn. To win his love, he must face a past she wont talk about and a rival he cant fight.",
-      "poster": "https://images.justwatch.com/poster/357155772/s718/maya-lady.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/359160056/s1440/maya-lady.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1a7d92e9-af6d-41c9-964f-54579eedd02d",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Laugh Riot",
-      "source": "123telugu",
-      "sources": [
-        "123telugu",
-        "justwatch",
-        "existing"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-prahaar",
@@ -1331,463 +1734,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-movie-nayyinavelli",
-      "tmdbId": 1654581,
-      "imdbId": "tt40855841",
-      "justwatchId": "tm2966386",
-      "title": "Nayyi Navelli",
-      "originalTitle": "Nayyi Navelli",
-      "type": "Movie",
-      "primaryLanguage": "Telugu",
-      "audioLanguages": [
-        "Telugu",
-        "Hindi",
-        "Tamil"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-12-11",
-      "theatricalReleaseDate": "2026-10-16",
-      "ottReleaseDate": "2026-12-11",
-      "isDateConfirmed": true,
-      "isDirectOtt": false,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "Just Out (11 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Comedy",
-        "Drama",
-        "Fantasy"
-      ],
-      "imdbRating": 5.1,
-      "certification": "U",
-      "duration": "2h 15m",
-      "director": "Balaji Mohan",
-      "cast": [
-        "Yami Gautam Dhar",
-        "Anurag Thakur",
-        "Adinath Kothare",
-        "Sushmita Mukherjee",
-        "Prateek Pachori"
-      ],
-      "synopsis": "Yami Gautam Dhar’s horror-comedy about a new bride suspected of being a witch opened in theatres on October 16, 2026. It is an Amazon MGM Studios film, so it will stream on Prime Video. The streaming date has not been announced yet.",
-      "poster": "https://images.justwatch.com/poster/359134399/s718/nayyi-navelli-2026.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/359134402/s1440/nayyi-navelli-2026.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.74741fc7-d42b-4189-bebb-2735a371c05b",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Laugh Riot",
-      "source": "123telugu",
-      "sources": [
-        "123telugu",
-        "ottalert",
-        "justwatch",
-        "existing"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-series-drhassan",
-      "tmdbId": null,
-      "imdbId": "tt51408055",
-      "justwatchId": null,
-      "title": "Dr. Hassan",
-      "originalTitle": "Dr. Hassan",
-      "type": "Series",
-      "primaryLanguage": "Hindi",
-      "audioLanguages": [
-        "Hindi",
-        "Tamil",
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "hotstar",
-      "platformName": "JioHotstar",
-      "releaseDate": "2026-12-11",
-      "theatricalReleaseDate": null,
-      "ottReleaseDate": "2026-12-11",
-      "isDateConfirmed": true,
-      "isDirectOtt": true,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "Just Out (11 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Web Series"
-      ],
-      "imdbRating": 7.5,
-      "certification": "U/A 13+",
-      "duration": "Season Release",
-      "director": "Featured Crew",
-      "cast": [
-        "Nawazuddin Siddiqui",
-        "Jason Tham"
-      ],
-      "synopsis": "An Indian take on the medical drama House, with Nawazuddin Siddiqui as the brilliant but difficult Dr. Hassan and Dia Mirza also starring. Rohan Sippy directs. It was due on December 11, but JioHotstar has moved it to early 2027, with no new date yet. We will update this page when a date is announced.",
-      "poster": "https://m.media-amazon.com/images/M/MV5BNDA1NDcwOGEtZjJlMC00ZmNmLTgzOWYtYmQyMjZlYjUxZjM2XkEyXkFqcGc@._V1_.jpg",
-      "backdrop": "https://m.media-amazon.com/images/M/MV5BNDA1NDcwOGEtZjJlMC00ZmNmLTgzOWYtYmQyMjZlYjUxZjM2XkEyXkFqcGc@._V1_.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.hotstar.com/in",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Family Binge",
-      "source": "ottalert",
-      "sources": [
-        "ottalert",
-        "existing"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-series-modelcolony",
-      "tmdbId": null,
-      "imdbId": "tt52938653",
-      "justwatchId": "ts567591",
-      "title": "Model Colony",
-      "originalTitle": "Model Colony",
-      "type": "Series",
-      "primaryLanguage": "Marathi",
-      "audioLanguages": [
-        "Marathi"
-      ],
-      "hasSubtitles": true,
-      "platform": "zee5",
-      "platformName": "ZEE5",
-      "releaseDate": "2026-12-11",
-      "theatricalReleaseDate": null,
-      "ottReleaseDate": "2026-12-11",
-      "isDateConfirmed": true,
-      "isDirectOtt": true,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "Just Out (11 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Crime",
-        "Drama",
-        "Mystery & Thriller"
-      ],
-      "imdbRating": 6.8,
-      "certification": "U/A 13+",
-      "duration": "22m",
-      "director": "TBA",
-      "cast": [
-        "Bhagyashree Limaye",
-        "Ayush Sanjeev"
-      ],
-      "synopsis": "A newly married couple moves into a quiet row-house colony, but the woman suddenly goes missing, and her husband is accused of her murder. However, as evidences unfold, hidden truths emerge, revealing a long-buried honour killing case",
-      "poster": "https://images.justwatch.com/poster/358982693/s718/model-colony.jpg",
-      "backdrop": "https://images.justwatch.com/poster/358982693/s718/model-colony.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.zee5.com/web-series/details/model-colony/0-6-4z51116931/neighbours-by-chance/0-1-6z51116933",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Mind-Bender",
-      "source": "justwatch",
-      "sources": [
-        "justwatch",
-        "existing"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-movie-proxies",
-      "tmdbId": 1623160,
-      "imdbId": "tt38973703",
-      "justwatchId": "tm3018613",
-      "title": "Proxies",
-      "originalTitle": "En nombre de otro",
-      "type": "Movie",
-      "primaryLanguage": "Spanish",
-      "audioLanguages": [
-        "Spanish",
-        "English"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-12-11",
-      "theatricalReleaseDate": "2026-12-11",
-      "ottReleaseDate": null,
-      "isDateConfirmed": true,
-      "isDirectOtt": false,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "Just Out (11 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Crime",
-        "Drama",
-        "Mystery & Thriller"
-      ],
-      "imdbRating": 7.6,
-      "certification": "U/A 13+",
-      "duration": "2h 6m",
-      "director": "Oriol Paulo",
-      "cast": [
-        "Eduard Fernández",
-        "Mario Casas",
-        "Blanca Suárez",
-        "Nicolás Francella",
-        "Alexandra Jiménez"
-      ],
-      "synopsis": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "poster": "https://images.justwatch.com/poster/359186134/s718/proxies.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/358514217/s1440/proxies.jpg",
-      "trailerYoutubeId": "drVqSxPSa6w",
-      "watchUrl": "https://www.netflix.com/title/82061938",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Mind-Bender",
-      "source": "justwatch",
-      "sources": [
-        "justwatch"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-series-tantara",
-      "tmdbId": 256726,
-      "imdbId": "tt35685457",
-      "justwatchId": "ts437585",
-      "title": "Tantara",
-      "originalTitle": "천천히 강렬하게",
-      "type": "Series",
-      "primaryLanguage": "Korean",
-      "audioLanguages": [
-        "Korean",
-        "English"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-12-11",
-      "theatricalReleaseDate": null,
-      "ottReleaseDate": "2026-12-11",
-      "isDateConfirmed": true,
-      "isDirectOtt": true,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "Just Out (11 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Drama",
-        "History"
-      ],
-      "imdbRating": 8,
-      "certification": "UA16+",
-      "duration": "52m",
-      "director": "Lee Yoon-jung",
-      "cast": [
-        "Song Hye-kyo",
-        "Gong Yoo",
-        "Kim Seol-hyun",
-        "Cha Seung-won",
-        "Lee Hanee"
-      ],
-      "synopsis": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-      "poster": "https://images.justwatch.com/poster/358305120/s718/tantara.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/341850550/s1440/tantara.jpg",
-      "trailerYoutubeId": "jotnnMcKTBU",
-      "watchUrl": "https://www.netflix.com/title/81987919",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Feel Good",
-      "source": "justwatch",
-      "sources": [
-        "justwatch",
-        "existing"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-movie-badday",
-      "tmdbId": 1515392,
-      "imdbId": "tt37593192",
-      "justwatchId": "tm2967403",
-      "title": "Bad Day",
-      "originalTitle": "Bad Day",
-      "type": "Movie",
-      "primaryLanguage": "English",
-      "audioLanguages": [
-        "English"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-12-11",
-      "theatricalReleaseDate": "2026-12-11",
-      "ottReleaseDate": null,
-      "isDateConfirmed": true,
-      "isDirectOtt": false,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "Just Out (11 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Action & Adventure",
-        "Comedy"
-      ],
-      "imdbRating": 5.8,
-      "certification": "U/A 13+",
-      "duration": "1h 43m",
-      "director": "Jake Szymanski",
-      "cast": [
-        "Cameron Diaz",
-        "Rhenzy Feliz",
-        "Danielle Brooks",
-        "Jessica Belkin",
-        "Ed O'Neill"
-      ],
-      "synopsis": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "poster": "https://images.justwatch.com/poster/349104755/s718/bad-day-2026.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/349103702/s1440/bad-day-2026.jpg",
-      "trailerYoutubeId": "zHSYXDLH4io",
-      "watchUrl": "https://www.netflix.com/title/81481306",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Laugh Riot",
-      "source": "justwatch",
-      "sources": [
-        "justwatch",
-        "existing"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-movie-bouma",
-      "tmdbId": null,
-      "imdbId": "tt44878818",
-      "justwatchId": null,
-      "title": "Bouma",
-      "originalTitle": "Bouma",
-      "type": "Movie",
-      "primaryLanguage": "Telugu",
-      "audioLanguages": [
-        "Telugu",
-        "Malayalam"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-12-10",
-      "theatricalReleaseDate": null,
-      "ottReleaseDate": "2026-12-10",
-      "isDateConfirmed": true,
-      "isDirectOtt": false,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "Just Out (10 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Crime",
-        "Horror",
-        "Mystery & Thriller"
-      ],
-      "imdbRating": 7.4,
-      "certification": "A",
-      "duration": "1h 55m",
-      "director": "Rejin S Babu",
-      "cast": [
-        "Dileesh Pothan",
-        "Sagar Surya"
-      ],
-      "synopsis": "Celine inherits Rose Villa and returns to learn she was Sunset, who survived a 1997 gathering where guests ate human flesh and then died from Datura fumes, and a present-day probe into missing women pulls her back toward the estate.",
-      "poster": "https://images.justwatch.com/poster/356133907/s718/bouma-2026.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/357571250/s1440/bouma-2026.jpg",
-      "trailerYoutubeId": "0PT0kKtYqvg",
-      "watchUrl": "https://www.netflix.com/title/83532698",
-      "isMustWatch": false,
-      "isDailyPick": true,
-      "mood": "Spine Chiller",
-      "source": "123telugu",
-      "sources": [
-        "123telugu",
-        "existing"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-movie-eepaatakorinavaaru",
-      "tmdbId": null,
-      "imdbId": null,
-      "justwatchId": null,
-      "title": "Ee Paata Korinavaaru",
-      "originalTitle": "Ee Paata Korinavaaru",
-      "type": "Movie",
-      "primaryLanguage": "Telugu",
-      "audioLanguages": [
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "etvwin",
-      "platformName": "ETV Win",
-      "releaseDate": "2026-12-10",
-      "theatricalReleaseDate": null,
-      "ottReleaseDate": "2026-12-10",
-      "isDateConfirmed": true,
-      "isDirectOtt": false,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "Just Out (10 Dec)",
-      "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Drama",
-        "Music & Musical",
-        "Mystery & Thriller"
-      ],
-      "imdbRating": 9.2,
-      "certification": "U/A 13+",
-      "duration": "1h 55m",
-      "director": "Featured Crew",
-      "cast": [
-        "Harsha",
-        "Ammayra"
-      ],
-      "synopsis": "In a flooded village, a mysterious broadcast repeats endlessly. As residents investigate, they uncover erased identities and hidden truths in a tense thriller where reality shifts and nothing is as it seems.",
-      "poster": "https://images.justwatch.com/poster/354748112/s718/ee-paata-korinavaaru-nemalipaalem-nundi.jpg",
-      "backdrop": "https://images.justwatch.com/poster/354748112/s718/ee-paata-korinavaaru-nemalipaalem-nundi.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://www.justwatch.com/in",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Mind-Bender",
-      "source": "123telugu",
-      "sources": [
-        "123telugu",
-        "existing"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-themurderofjonbentramsey",
@@ -1810,10 +1757,10 @@
       "isDateConfirmed": true,
       "isDirectOtt": true,
       "availabilityStatus": "streaming",
-      "releaseDateFormatted": "Just Out (10 Dec)",
+      "releaseDateFormatted": "10 Dec 2026",
       "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
       "countdownHours": 0,
       "genre": [
         "Crime",
@@ -1846,7 +1793,118 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-movie-bouma",
+      "tmdbId": null,
+      "imdbId": "tt44878818",
+      "justwatchId": null,
+      "title": "Bouma",
+      "originalTitle": "Bouma",
+      "type": "Movie",
+      "primaryLanguage": "Telugu",
+      "audioLanguages": [
+        "Telugu",
+        "Malayalam"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-12-10",
+      "theatricalReleaseDate": null,
+      "ottReleaseDate": "2026-12-10",
+      "isDateConfirmed": true,
+      "isDirectOtt": false,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "10 Dec 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Crime",
+        "Horror",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 7.4,
+      "certification": "A",
+      "duration": "1h 55m",
+      "director": "Rejin S Babu",
+      "cast": [
+        "Dileesh Pothan",
+        "Sagar Surya"
+      ],
+      "synopsis": "Celine inherits Rose Villa and returns to learn she was Sunset, who survived a 1997 gathering where guests ate human flesh and then died from Datura fumes, and a present-day probe into missing women pulls her back toward the estate.",
+      "poster": "https://images.justwatch.com/poster/356133907/s718/bouma-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/357571250/s1440/bouma-2026.jpg",
+      "trailerYoutubeId": "0PT0kKtYqvg",
+      "watchUrl": "https://www.netflix.com/title/83532698",
+      "isMustWatch": false,
+      "isDailyPick": true,
+      "mood": "Spine Chiller",
+      "source": "123telugu",
+      "sources": [
+        "123telugu",
+        "existing"
+      ],
+      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-movie-eepaatakorinavaaru",
+      "tmdbId": null,
+      "imdbId": null,
+      "justwatchId": null,
+      "title": "Ee Paata Korinavaaru",
+      "originalTitle": "Ee Paata Korinavaaru",
+      "type": "Movie",
+      "primaryLanguage": "Telugu",
+      "audioLanguages": [
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "etvwin",
+      "platformName": "ETV Win",
+      "releaseDate": "2026-12-10",
+      "theatricalReleaseDate": null,
+      "ottReleaseDate": "2026-12-10",
+      "isDateConfirmed": true,
+      "isDirectOtt": false,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "10 Dec 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Drama",
+        "Music & Musical",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 9.2,
+      "certification": "U/A 13+",
+      "duration": "1h 55m",
+      "director": "Featured Crew",
+      "cast": [
+        "Harsha",
+        "Ammayra"
+      ],
+      "synopsis": "In a flooded village, a mysterious broadcast repeats endlessly. As residents investigate, they uncover erased identities and hidden truths in a tense thriller where reality shifts and nothing is as it seems.",
+      "poster": "https://images.justwatch.com/poster/354748112/s718/ee-paata-korinavaaru-nemalipaalem-nundi.jpg",
+      "backdrop": "https://images.justwatch.com/poster/354748112/s718/ee-paata-korinavaaru-nemalipaalem-nundi.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.justwatch.com/in",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Mind-Bender",
+      "source": "123telugu",
+      "sources": [
+        "123telugu",
+        "existing"
+      ],
+      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-timberlake",
@@ -1869,10 +1927,10 @@
       "isDateConfirmed": true,
       "isDirectOtt": true,
       "availabilityStatus": "streaming",
-      "releaseDateFormatted": "Just Out (10 Dec)",
+      "releaseDateFormatted": "10 Dec 2026",
       "timing": "last_month",
-      "statusBadge": "New This Week",
-      "badgeColor": "bg-rose-500/20 text-rose-300 border-rose-500/30",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
       "countdownHours": 0,
       "genre": [
         "Documentary"
@@ -1902,7 +1960,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-maxtonhall",
@@ -1961,7 +2019,7 @@
         "ottalert"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-theriot",
@@ -2014,7 +2072,7 @@
         "ottalert"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-onlymurdersinthebuilding",
@@ -2071,7 +2129,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-gift",
@@ -2128,7 +2186,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-osaathire",
@@ -2186,7 +2244,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-dalimb",
@@ -2240,7 +2298,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-srimathi",
@@ -2296,7 +2354,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-themanwiththebag",
@@ -2363,7 +2421,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-panchayat",
@@ -2415,7 +2473,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-prideandprejudice",
@@ -2474,7 +2532,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-kiskakasoor",
@@ -2508,7 +2566,7 @@
       ],
       "imdbRating": 8.7,
       "certification": "U/A 13+",
-      "duration": "28m",
+      "duration": "27m",
       "director": "TBA",
       "cast": [
         "Renée Arora",
@@ -2528,7 +2586,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-trinity",
@@ -2587,7 +2645,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-shubhshagunshehnaaiyan",
@@ -2644,7 +2702,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-theboywhostolebillions",
@@ -2696,7 +2754,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-dhaichaal",
@@ -2755,7 +2813,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-hanumanansh",
@@ -2812,7 +2870,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-deliveryboy",
@@ -2848,7 +2906,7 @@
       "imdbRating": 9.5,
       "certification": "UA16+",
       "duration": "2h 4m",
-      "director": "Featured Crew",
+      "director": "TBA",
       "cast": [
         "Radhika Sarathkumar",
         "Brigida Saga",
@@ -2869,59 +2927,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-17T03:01:33.777Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-movie-niram",
-      "tmdbId": null,
-      "imdbId": "tt38677070",
-      "justwatchId": "tm1900852",
-      "title": "Niram",
-      "originalTitle": "Niram",
-      "type": "Movie",
-      "primaryLanguage": "Tamil",
-      "audioLanguages": [
-        "Tamil"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-11-27",
-      "theatricalReleaseDate": "2026-11-27",
-      "ottReleaseDate": null,
-      "isDateConfirmed": true,
-      "isDirectOtt": false,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "27 Nov 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Crime",
-        "Mystery & Thriller"
-      ],
-      "imdbRating": 5.3,
-      "certification": "U/A 13+",
-      "duration": "2h 6m",
-      "director": "TBA",
-      "cast": [
-        "Ensemble Cast"
-      ],
-      "synopsis": "When multiple women disappear from a medical college, an investigator hunts for clues connecting the cases. Among the missing is a medical student who confronts her kidnapper.",
-      "poster": "https://images.justwatch.com/poster/336856001/s718/niram-2026.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/359205379/s1440/niram-2026.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3a5503c3-db5a-4695-a1cb-5d6db0e4d167",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Mind-Bender",
-      "source": "justwatch",
-      "sources": [
-        "justwatch"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-sathyameva",
@@ -2974,7 +2980,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-thehunchbacksoulofparis",
@@ -3030,7 +3036,59 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-movie-niram",
+      "tmdbId": null,
+      "imdbId": "tt38677070",
+      "justwatchId": "tm1900852",
+      "title": "Niram",
+      "originalTitle": "Niram",
+      "type": "Movie",
+      "primaryLanguage": "Tamil",
+      "audioLanguages": [
+        "Tamil"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-11-27",
+      "theatricalReleaseDate": "2026-11-27",
+      "ottReleaseDate": null,
+      "isDateConfirmed": true,
+      "isDirectOtt": false,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "27 Nov 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Crime",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 5.3,
+      "certification": "U/A 13+",
+      "duration": "2h 6m",
+      "director": "TBA",
+      "cast": [
+        "Ensemble Cast"
+      ],
+      "synopsis": "When multiple women disappear from a medical college, an investigator hunts for clues connecting the cases. Among the missing is a medical student who confronts her kidnapper.",
+      "poster": "https://images.justwatch.com/poster/336856001/s718/niram-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/359205379/s1440/niram-2026.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3a5503c3-db5a-4695-a1cb-5d6db0e4d167",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Mind-Bender",
+      "source": "justwatch",
+      "sources": [
+        "justwatch"
+      ],
+      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-thehuntingwives",
@@ -3085,7 +3143,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-foolnight",
@@ -3144,7 +3202,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-bladerunner2099",
@@ -3212,7 +3270,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-ninetosix",
@@ -3276,7 +3334,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-notebook90skadhalflashback",
@@ -3330,7 +3388,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-dig",
@@ -3386,7 +3444,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-thesubstitute",
@@ -3446,7 +3504,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-oobahscamsforabettertomorrow",
@@ -3481,7 +3539,7 @@
       ],
       "imdbRating": 7.8,
       "certification": "U/A 13+",
-      "duration": "31m",
+      "duration": "30m",
       "director": "Daniel Lucchesi",
       "cast": [
         "Oobah Butler"
@@ -3499,7 +3557,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-spark",
@@ -3553,7 +3611,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-418",
@@ -3611,7 +3669,67 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-movie-haiku",
+      "tmdbId": 1593350,
+      "imdbId": "tt39239818",
+      "justwatchId": "tm2985012",
+      "title": "Haiku",
+      "originalTitle": "ஹைக்கூ",
+      "type": "Movie",
+      "primaryLanguage": "Tamil",
+      "audioLanguages": [
+        "Tamil",
+        "Telugu",
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-11-20",
+      "theatricalReleaseDate": "2026-10-23",
+      "ottReleaseDate": null,
+      "isDateConfirmed": true,
+      "isDirectOtt": false,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "20 Nov 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": 6.1,
+      "certification": "UA13+",
+      "duration": "2h 23m",
+      "director": "TBA",
+      "cast": [
+        "Aegan",
+        "Femina George",
+        "Adhirchi Arun",
+        "Kalaivani Bhaskar",
+        "Fouzee"
+      ],
+      "synopsis": "A charismatic young man uses poetry to navigate the complex maze of modern romance to protect his fragile relationship. Later, he must overcome deep generational divides to keep his love alive.",
+      "poster": "https://images.justwatch.com/poster/346886198/s718/haiku-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/355390779/s1440/haiku-2026.jpg",
+      "trailerYoutubeId": "gjyunMGD5rA",
+      "watchUrl": "https://www.netflix.com/title/82714669",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Laugh Riot",
+      "source": "justwatch",
+      "sources": [
+        "justwatch",
+        "existing"
+      ],
+      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-premadaoorali",
@@ -3673,67 +3791,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-movie-haiku",
-      "tmdbId": 1593350,
-      "imdbId": "tt39239818",
-      "justwatchId": "tm2985012",
-      "title": "Haiku",
-      "originalTitle": "ஹைக்கூ",
-      "type": "Movie",
-      "primaryLanguage": "Tamil",
-      "audioLanguages": [
-        "Tamil",
-        "Telugu",
-        "Hindi"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-11-20",
-      "theatricalReleaseDate": "2026-10-23",
-      "ottReleaseDate": null,
-      "isDateConfirmed": true,
-      "isDirectOtt": false,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "20 Nov 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": 6.1,
-      "certification": "UA13+",
-      "duration": "2h 23m",
-      "director": "TBA",
-      "cast": [
-        "Aegan",
-        "Femina George",
-        "Adhirchi Arun",
-        "Kalaivani Bhaskar",
-        "Fouzee"
-      ],
-      "synopsis": "A charismatic young man uses poetry to navigate the complex maze of modern romance to protect his fragile relationship. Later, he must overcome deep generational divides to keep his love alive.",
-      "poster": "https://images.justwatch.com/poster/346886198/s718/haiku-2026.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/355390779/s1440/haiku-2026.jpg",
-      "trailerYoutubeId": "gjyunMGD5rA",
-      "watchUrl": "https://www.netflix.com/title/82714669",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Laugh Riot",
-      "source": "justwatch",
-      "sources": [
-        "justwatch",
-        "existing"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-teentigada",
@@ -3787,7 +3845,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-theblueroad",
@@ -3846,7 +3904,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-wayofthewarriorkid",
@@ -3908,7 +3966,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-perfectliars",
@@ -3974,7 +4032,64 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-movie-steps",
+      "tmdbId": 1595124,
+      "imdbId": "tt14413964",
+      "justwatchId": "tm1942506",
+      "title": "Steps",
+      "originalTitle": "Steps",
+      "type": "Movie",
+      "primaryLanguage": "English",
+      "audioLanguages": [
+        "English"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-11-20",
+      "theatricalReleaseDate": "2026-11-20",
+      "ottReleaseDate": null,
+      "isDateConfirmed": true,
+      "isDirectOtt": false,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "20 Nov 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Animation",
+        "Comedy",
+        "Fantasy"
+      ],
+      "imdbRating": 6.7,
+      "certification": "U/A 13+",
+      "duration": "1h 42m",
+      "director": "Alyce Tzue, John Ripa",
+      "cast": [
+        "Ali Wong",
+        "Amanda Seyfried",
+        "Stephanie Hsu",
+        "Nikki Glaser",
+        "Daniel Radcliffe"
+      ],
+      "synopsis": "Blamed for magical mischief at the Royal Ball, stepsister Lilith turns her sister into a frog. She must work with Cinderella and a troll to save the kingdom and prove villains deserve happy endings too.",
+      "poster": "https://images.justwatch.com/poster/354705133/s718/steps-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/340758378/s1440/steps-2026.jpg",
+      "trailerYoutubeId": "Y0RW8EW08Dk",
+      "watchUrl": "https://www.netflix.com/title/81212809",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Laugh Riot",
+      "source": "justwatch",
+      "sources": [
+        "justwatch"
+      ],
+      "lastUpdatedAt": "2026-12-18T03:01:40.126Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-thealtruists",
@@ -4032,7 +4147,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-lochudailchalisasural",
@@ -4090,7 +4205,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-mrmrsoffice",
@@ -4152,7 +4267,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-guardingstars",
@@ -4209,7 +4324,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-thecircle",
@@ -4263,7 +4378,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-jailer2",
@@ -4326,7 +4441,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-daayra",
@@ -4385,7 +4500,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-studentoftheyearafterdark",
@@ -4449,7 +4564,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-ranabaali",
@@ -4512,7 +4627,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-bandra",
@@ -4570,7 +4685,7 @@
         "ottalert"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-mrigaya15thehuntcontinues",
@@ -4627,7 +4742,7 @@
         "ottalert"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-parivarikmanuranjan",
@@ -4686,7 +4801,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-crazykalyanam",
@@ -4742,7 +4857,7 @@
         "ottalert"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-johndoe",
@@ -4801,7 +4916,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-donganaakoduku",
@@ -4858,7 +4973,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-121212",
@@ -4920,7 +5035,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-themosquitobowl",
@@ -4977,7 +5092,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-christmasswitch",
@@ -5033,7 +5148,7 @@
         "ottalert"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-pushpakavimanam",
@@ -5093,7 +5208,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-bouma2026",
@@ -5151,7 +5266,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-itlluarjuna",
@@ -5213,7 +5328,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-cunkoncinema",
@@ -5270,7 +5385,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-theringsofpower",
@@ -5322,7 +5437,7 @@
         "ottalert"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-blindgame",
@@ -5379,7 +5494,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-aliciaslaw",
@@ -5434,7 +5549,7 @@
         "ottalert"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-koffeewithkarans9e5",
@@ -5485,7 +5600,7 @@
         "ottalert"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-thebody",
@@ -5543,7 +5658,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-clashingthroughthesnow",
@@ -5609,7 +5724,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-mookuthiamman2",
@@ -5672,7 +5787,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-summerholidays",
@@ -5734,7 +5849,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-noorukodivaanavil",
@@ -5792,7 +5907,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-campusdrivers",
@@ -5858,7 +5973,69 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-movie-ramayanariseofalegend",
+      "tmdbId": 656908,
+      "imdbId": "tt27988879",
+      "justwatchId": "tm847174",
+      "title": "Ramayana: Rise of a Legend",
+      "originalTitle": "रामायणम्",
+      "type": "Movie",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi",
+        "English",
+        "Kannada",
+        "Malayalam",
+        "Tamil",
+        "Telugu"
+      ],
+      "hasSubtitles": true,
+      "platform": "hotstar",
+      "platformName": "JioHotstar",
+      "releaseDate": "2026-11-05",
+      "theatricalReleaseDate": "2026-11-05",
+      "ottReleaseDate": null,
+      "isDateConfirmed": true,
+      "isDirectOtt": false,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "5 Nov 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Action & Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "imdbRating": 8.1,
+      "certification": "U",
+      "duration": "3h 15m",
+      "director": "Nitesh Tiwari",
+      "cast": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi",
+        "Ravi Dubey",
+        "Arun Govil"
+      ],
+      "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "poster": "https://images.justwatch.com/poster/357176145/s718/ramayana.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/356460805/s1440/ramayana.jpg",
+      "trailerYoutubeId": "1zip1rNaNYs",
+      "watchUrl": "https://www.hotstar.com/in/movies/ramayana/1271730918",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Adrenaline Rush",
+      "source": "justwatch",
+      "sources": [
+        "justwatch"
+      ],
+      "lastUpdatedAt": "2026-12-18T03:01:40.126Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-scene",
@@ -5920,7 +6097,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-thegreatest",
@@ -5982,7 +6159,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-astoryofderry",
@@ -6039,7 +6216,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-akka",
@@ -6098,7 +6275,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-rudravanamps",
@@ -6154,7 +6331,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-aadarshakutumbamhouseno47",
@@ -6213,7 +6390,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-cult",
@@ -6275,7 +6452,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-enemyofthesmuggler",
@@ -6333,7 +6510,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-nocturne",
@@ -6395,7 +6572,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-deadendjob",
@@ -6454,7 +6631,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-singgaramm",
@@ -6509,7 +6686,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-baththa",
@@ -6569,7 +6746,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-hostelhaadsa",
@@ -6625,7 +6802,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-themongoose",
@@ -6689,7 +6866,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-drivethepretenders",
@@ -6755,7 +6932,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-minimumwage",
@@ -6810,7 +6987,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-tamilidol",
@@ -6866,7 +7043,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-finaltable",
@@ -6928,7 +7105,64 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-movie-udtateer",
+      "tmdbId": 1375156,
+      "imdbId": "tt31806773",
+      "justwatchId": "tm2868398",
+      "title": "Udta Teer",
+      "originalTitle": "उड़ता तीर",
+      "type": "Movie",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-10-23",
+      "theatricalReleaseDate": "2026-10-23",
+      "ottReleaseDate": null,
+      "isDateConfirmed": true,
+      "isDirectOtt": false,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "23 Oct 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Action & Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "imdbRating": 6.7,
+      "certification": "UA13+",
+      "duration": "2h 17m",
+      "director": "Aakash Kaushik",
+      "cast": [
+        "Ayushmann Khurrana",
+        "Sara Ali Khan",
+        "Rahul Bose",
+        "Supriya Pilgaonkar",
+        "Brijendra Kala"
+      ],
+      "synopsis": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
+      "poster": "https://images.justwatch.com/poster/356424375/s718/udta-teer-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/355032285/s1440/udta-teer-2026.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://www.netflix.com/title/81902060",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Laugh Riot",
+      "source": "justwatch",
+      "sources": [
+        "justwatch"
+      ],
+      "lastUpdatedAt": "2026-12-18T03:01:40.126Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-gajabraat",
@@ -6963,7 +7197,7 @@
       ],
       "imdbRating": 5.9,
       "certification": "UA16+",
-      "duration": "2h 3m",
+      "duration": "2h 4m",
       "director": "Ritesh Shah",
       "cast": [
         "Manoj Bajpayee",
@@ -6985,7 +7219,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-duniyakithainthain",
@@ -7042,7 +7276,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-chaaryaar",
@@ -7098,7 +7332,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-orijinal",
@@ -7155,7 +7389,60 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-movie-shabari",
+      "tmdbId": 1866949,
+      "imdbId": "tt43638460",
+      "justwatchId": "tm3014403",
+      "title": "Shabari",
+      "originalTitle": "Shabari",
+      "type": "Movie",
+      "primaryLanguage": "Kannada",
+      "audioLanguages": [
+        "Kannada"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-10-23",
+      "theatricalReleaseDate": "2026-10-23",
+      "ottReleaseDate": null,
+      "isDateConfirmed": true,
+      "isDirectOtt": false,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "23 Oct 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Drama",
+        "Kids & Family",
+        "Mystery & Thriller"
+      ],
+      "imdbRating": 8.7,
+      "certification": "UA13+",
+      "duration": "2h 24m",
+      "director": "TBA",
+      "cast": [
+        "Ensemble Cast"
+      ],
+      "synopsis": "A family harbors dangerous secrets in this suspenseful mystery. As hidden truths begin to surface, the story unravels the dark complexities lurking beneath their seemingly ordinary lives.",
+      "poster": "https://images.justwatch.com/poster/355615397/s718/shabari.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/358997654/s1440/shabari.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.15088ed0-5df2-4285-8406-1554847c7d94",
+      "isMustWatch": true,
+      "isDailyPick": true,
+      "mood": "Mind-Bender",
+      "source": "justwatch",
+      "sources": [
+        "justwatch"
+      ],
+      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-shadowsofthetenninja",
@@ -7213,60 +7500,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-movie-shabari",
-      "tmdbId": 1866949,
-      "imdbId": "tt43638460",
-      "justwatchId": "tm3014403",
-      "title": "Shabari",
-      "originalTitle": "Shabari",
-      "type": "Movie",
-      "primaryLanguage": "Kannada",
-      "audioLanguages": [
-        "Kannada"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-10-23",
-      "theatricalReleaseDate": "2026-10-23",
-      "ottReleaseDate": null,
-      "isDateConfirmed": true,
-      "isDirectOtt": false,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "23 Oct 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Drama",
-        "Kids & Family",
-        "Mystery & Thriller"
-      ],
-      "imdbRating": 8.7,
-      "certification": "UA13+",
-      "duration": "2h 24m",
-      "director": "TBA",
-      "cast": [
-        "Ensemble Cast"
-      ],
-      "synopsis": "A family harbors dangerous secrets in this suspenseful mystery. As hidden truths begin to surface, the story unravels the dark complexities lurking beneath their seemingly ordinary lives.",
-      "poster": "https://images.justwatch.com/poster/355615397/s718/shabari.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/358997654/s1440/shabari.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.15088ed0-5df2-4285-8406-1554847c7d94",
-      "isMustWatch": true,
-      "isDailyPick": true,
-      "mood": "Mind-Bender",
-      "source": "justwatch",
-      "sources": [
-        "justwatch"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-varam",
@@ -7329,7 +7563,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-titans",
@@ -7386,7 +7620,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-matargashti",
@@ -7443,7 +7677,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-apsara",
@@ -7501,7 +7735,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-phony",
@@ -7559,7 +7793,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-loveindisguise",
@@ -7623,7 +7857,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-extraordinaryattorneyminami",
@@ -7679,7 +7913,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-16T00:21:43.683Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-loshilosdelmiedo",
@@ -7731,7 +7965,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-17T03:01:33.777Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-garividilakshmi",
@@ -7792,7 +8026,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-madaminspector",
@@ -7847,7 +8081,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-prahaartheuntoldstoryofujjwa",
@@ -7892,8 +8126,8 @@
         "Ashish Vidhyarthi"
       ],
       "synopsis": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
-      "poster": "https://images.justwatch.com/poster/359158404/s718/prahaar.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/355390418/s1440/prahaar.jpg",
+      "poster": "https://images.justwatch.com/poster/359474022/s718/prahaar.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/359474032/s1440/prahaar.jpg",
       "trailerYoutubeId": null,
       "watchUrl": "https://www.netflix.com/title/83075035",
       "isMustWatch": true,
@@ -7905,7 +8139,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-desu7",
@@ -7963,7 +8197,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-drones",
@@ -8024,7 +8258,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-tenzing",
@@ -8085,7 +8319,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-makemetingle",
@@ -8144,7 +8378,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-thetraitors",
@@ -8199,7 +8433,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-visionquest",
@@ -8260,7 +8494,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-dragonballsuperbeerus",
@@ -8323,7 +8557,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-100daysofdeception",
@@ -8382,7 +8616,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-mayookha",
@@ -8440,7 +8674,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-leasteligiblebachelor",
@@ -8497,7 +8731,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-comradekalyan",
@@ -8558,7 +8792,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-allpass",
@@ -8614,7 +8848,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-doctorxmafiainwhite",
@@ -8673,7 +8907,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-avatarsevenhavens",
@@ -8730,7 +8964,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-cupertino",
@@ -8786,7 +9020,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-eternallyyours",
@@ -8843,7 +9077,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-carrie",
@@ -8910,7 +9144,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-politicallupin",
@@ -8966,7 +9200,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-anbilavan",
@@ -9028,7 +9262,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-ishqaishqa",
@@ -9081,7 +9315,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-premkeetanu",
@@ -9136,7 +9370,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-donttroublethetrouble",
@@ -9193,7 +9427,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-avaraachansons",
@@ -9250,64 +9484,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-series-love",
-      "tmdbId": 302882,
-      "imdbId": "tt38674953",
-      "justwatchId": "ts505888",
-      "title": "#Love",
-      "originalTitle": "#Love",
-      "type": "Series",
-      "primaryLanguage": "Hindi",
-      "audioLanguages": [
-        "Hindi"
-      ],
-      "hasSubtitles": true,
-      "platform": "netflix",
-      "platformName": "Netflix",
-      "releaseDate": "2026-10-02",
-      "theatricalReleaseDate": null,
-      "ottReleaseDate": "2026-10-02",
-      "isDateConfirmed": true,
-      "isDirectOtt": true,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "2 Oct 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "imdbRating": 5.6,
-      "certification": "UA13+",
-      "duration": "33m",
-      "director": "Balaji Mohan",
-      "cast": [
-        "Arjun Das",
-        "Aishwarya Lekshmi",
-        "Namita Krishnamurthy",
-        "Harini Sundararajan",
-        "Nanditha Sreekumar"
-      ],
-      "synopsis": "Startup founder Tara and investor Matthew clash over their rival dating apps - hers based on compatibility, his on chemistry. They challenge each other to prove which approach works better.",
-      "poster": "https://images.justwatch.com/poster/338684116/s718/love-2026.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/354818494/s1440/love-2026.jpg",
-      "trailerYoutubeId": "VYuXkDVSZDU",
-      "watchUrl": "https://www.netflix.com/title/81680908",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Laugh Riot",
-      "source": "justwatch",
-      "sources": [
-        "justwatch"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-poojamerijaan",
@@ -9365,7 +9542,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-anakapalli",
@@ -9422,7 +9599,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-debipokkho",
@@ -9477,7 +9654,64 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-series-love",
+      "tmdbId": 302882,
+      "imdbId": "tt38674953",
+      "justwatchId": "ts505888",
+      "title": "#Love",
+      "originalTitle": "#Love",
+      "type": "Series",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-10-02",
+      "theatricalReleaseDate": null,
+      "ottReleaseDate": "2026-10-02",
+      "isDateConfirmed": true,
+      "isDirectOtt": true,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "2 Oct 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdbRating": 5.6,
+      "certification": "UA13+",
+      "duration": "33m",
+      "director": "Balaji Mohan",
+      "cast": [
+        "Arjun Das",
+        "Aishwarya Lekshmi",
+        "Namita Krishnamurthy",
+        "Harini Sundararajan",
+        "Nanditha Sreekumar"
+      ],
+      "synopsis": "Startup founder Tara and investor Matthew clash over their rival dating apps - hers based on compatibility, his on chemistry. They challenge each other to prove which approach works better.",
+      "poster": "https://images.justwatch.com/poster/338684116/s718/love-2026.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/354818494/s1440/love-2026.jpg",
+      "trailerYoutubeId": "VYuXkDVSZDU",
+      "watchUrl": "https://www.netflix.com/title/81680908",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Laugh Riot",
+      "source": "justwatch",
+      "sources": [
+        "justwatch"
+      ],
+      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-thellakaagitham",
@@ -9530,7 +9764,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-war",
@@ -9587,7 +9821,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-eastofeden",
@@ -9643,7 +9877,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-shayadyahihaipyaar",
@@ -9696,7 +9930,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-outside",
@@ -9751,7 +9985,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-thevvaanforceoftheforrest",
@@ -9809,7 +10043,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-aaram",
@@ -9871,7 +10105,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-hunkkaartheroar",
@@ -9934,7 +10168,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-dorothy",
@@ -9991,7 +10225,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-meesayamurukku2",
@@ -10053,7 +10287,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-dhoomakethu",
@@ -10110,65 +10344,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-movie-leninpandiyan",
-      "tmdbId": 1563192,
-      "imdbId": "tt38916037",
-      "justwatchId": "tm2950749",
-      "title": "Lenin Pandiyan",
-      "originalTitle": "Lenin Pandiyan",
-      "type": "Movie",
-      "primaryLanguage": "Tamil",
-      "audioLanguages": [
-        "Tamil",
-        "Telugu",
-        "Hindi"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-09-25",
-      "theatricalReleaseDate": "2026-09-25",
-      "ottReleaseDate": null,
-      "isDateConfirmed": true,
-      "isDirectOtt": false,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "25 Sept 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Crime",
-        "Romance"
-      ],
-      "imdbRating": 6.2,
-      "certification": "U",
-      "duration": "2h 11m",
-      "director": "TBA",
-      "cast": [
-        "Gangai Amaran",
-        "Roja Selvamani",
-        "Shrita Rao",
-        "George Mariyan",
-        "Aadukalam Naren"
-      ],
-      "synopsis": "Illegal sand mafia activities unite a group of affected farmers, a policeman serving punishment duty, the judiciary, and a corrupt businessman.",
-      "poster": "https://images.justwatch.com/poster/354752322/s718/lenin-pandiyan.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/357006701/s1440/lenin-pandiyan.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.228cb059-f206-497b-9ad2-1c1482411f36",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Mind-Bender",
-      "source": "justwatch",
-      "sources": [
-        "justwatch"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-avengersendgameencore",
@@ -10228,7 +10404,65 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-movie-leninpandiyan",
+      "tmdbId": 1563192,
+      "imdbId": "tt38916037",
+      "justwatchId": "tm2950749",
+      "title": "Lenin Pandiyan",
+      "originalTitle": "Lenin Pandiyan",
+      "type": "Movie",
+      "primaryLanguage": "Tamil",
+      "audioLanguages": [
+        "Tamil",
+        "Telugu",
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-09-25",
+      "theatricalReleaseDate": "2026-09-25",
+      "ottReleaseDate": null,
+      "isDateConfirmed": true,
+      "isDirectOtt": false,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "25 Sept 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Crime",
+        "Romance"
+      ],
+      "imdbRating": 6.2,
+      "certification": "U",
+      "duration": "2h 11m",
+      "director": "TBA",
+      "cast": [
+        "Gangai Amaran",
+        "Roja Selvamani",
+        "Shrita Rao",
+        "George Mariyan",
+        "Aadukalam Naren"
+      ],
+      "synopsis": "Illegal sand mafia activities unite a group of affected farmers, a policeman serving punishment duty, the judiciary, and a corrupt businessman.",
+      "poster": "https://images.justwatch.com/poster/354752322/s718/lenin-pandiyan.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/357006701/s1440/lenin-pandiyan.jpg",
+      "trailerYoutubeId": null,
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.228cb059-f206-497b-9ad2-1c1482411f36",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Mind-Bender",
+      "source": "justwatch",
+      "sources": [
+        "justwatch"
+      ],
+      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-shaquetrustnoone",
@@ -10286,7 +10520,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-theparadise",
@@ -10342,7 +10576,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-thelovehypothesis",
@@ -10407,7 +10641,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-brothers",
@@ -10466,7 +10700,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-16T00:21:43.683Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-possiblelove",
@@ -10523,7 +10757,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-lineoffire",
@@ -10580,7 +10814,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-familyfullhousewithrohitshar",
@@ -10636,7 +10870,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-saregamapa2026",
@@ -10683,7 +10917,7 @@
       "poster": "https://images.justwatch.com/poster/355208602/s718/sa-re-ga-ma-pa-2026.jpg",
       "backdrop": "https://images.justwatch.com/poster/355208602/s718/sa-re-ga-ma-pa-2026.jpg",
       "trailerYoutubeId": null,
-      "watchUrl": "https://www.zee5.com/tv-shows/details/sa-re-ga-ma-pa-2026/0-6-4z51084572/sa-re-ga-ma-pa-2026-december-13-2026/0-1-6z51120502",
+      "watchUrl": "https://www.zee5.com/tv-shows/details/sa-re-ga-ma-pa-2026/0-6-4z51084572/sa-re-ga-ma-pa-2026-december-19-2026/0-1-6z51122712",
       "isMustWatch": false,
       "isDailyPick": false,
       "mood": "Family Binge",
@@ -10692,7 +10926,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-happyjourney",
@@ -10752,7 +10986,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-thedarkheaven",
@@ -10811,7 +11045,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-vibe",
@@ -10871,7 +11105,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-ennavilai",
@@ -10927,7 +11161,63 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-series-monsterthelizziebordenstory",
+      "tmdbId": 299939,
+      "imdbId": null,
+      "justwatchId": "ts495294",
+      "title": "Monster: The Lizzie Borden Story",
+      "originalTitle": "Monster: The Lizzie Borden Story",
+      "type": "Series",
+      "primaryLanguage": "English",
+      "audioLanguages": [
+        "English"
+      ],
+      "hasSubtitles": true,
+      "platform": "netflix",
+      "platformName": "Netflix",
+      "releaseDate": "2026-09-17",
+      "theatricalReleaseDate": null,
+      "ottReleaseDate": "2026-09-17",
+      "isDateConfirmed": true,
+      "isDirectOtt": true,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "17 Sept 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": null,
+      "certification": "A",
+      "duration": "51m",
+      "director": "Sarah Adina Smith, Max Winkler",
+      "cast": [
+        "Ella Beatty",
+        "Vicky Krieps",
+        "Charlie Hunnam",
+        "Rebecca Hall",
+        "Billie Lourd"
+      ],
+      "synopsis": "Trapped in a cruel Victorian-era household, Lizzie Borden kills her parents in a gory ax murder that shocks the nation.",
+      "poster": "https://images.justwatch.com/poster/350565136/s718/monster-the-lizzie-borden-story.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/348762390/s1440/monster-the-lizzie-borden-story.jpg",
+      "trailerYoutubeId": "gYTzF1vna40",
+      "watchUrl": "https://www.netflix.com/title/82068293",
+      "isMustWatch": false,
+      "isDailyPick": false,
+      "mood": "Mind-Bender",
+      "source": "justwatch",
+      "sources": [
+        "justwatch"
+      ],
+      "lastUpdatedAt": "2026-12-18T03:01:40.126Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-waitinghai",
@@ -10982,7 +11272,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-neagley",
@@ -11049,7 +11339,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-aloveotherthanyours",
@@ -11111,7 +11401,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-17T03:01:33.777Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-pradhamadrishtiyakuttakkar",
@@ -11169,7 +11459,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-alibabaaur40bhoot",
@@ -11227,7 +11517,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-therevolutionaries",
@@ -11289,7 +11579,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-lastmanintower",
@@ -11345,7 +11635,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-mahendragirivarahi",
@@ -11405,7 +11695,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-aasha",
@@ -11465,7 +11755,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-panchanama",
@@ -11520,7 +11810,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-adkitta",
@@ -11572,7 +11862,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-chumbak",
@@ -11630,7 +11920,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-mandaadi",
@@ -11687,7 +11977,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-sardar2",
@@ -11748,7 +12038,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-theordinaryjackpot",
@@ -11806,7 +12096,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-thecourt",
@@ -11867,7 +12157,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-immortal",
@@ -11929,7 +12219,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-mirzapurthemovie",
@@ -11987,7 +12277,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-imgame",
@@ -12049,7 +12339,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-kikuchiranjeevi",
@@ -12107,7 +12397,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-hi",
@@ -12168,7 +12458,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-thedogstars",
@@ -12225,7 +12515,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-thelastsunrise",
@@ -12290,7 +12580,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-17T03:01:33.777Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-bethlehemkudumbaunit",
@@ -12352,7 +12642,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-modharathri",
@@ -12409,7 +12699,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-cleanupcompany",
@@ -12466,7 +12756,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-16T00:21:43.683Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-irumudi",
@@ -12523,7 +12813,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-khalifatheruler",
@@ -12584,7 +12874,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-lanterns",
@@ -12645,7 +12935,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-husharpittalu",
@@ -12696,7 +12986,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-vishwanathsons",
@@ -12755,7 +13045,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-awarapan2",
@@ -12812,7 +13102,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-agadha",
@@ -12873,7 +13163,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-operationsafedsagartheuntold",
@@ -12931,7 +13221,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-ayogya2",
@@ -12961,8 +13251,8 @@
       "countdownHours": 0,
       "genre": [
         "Action & Adventure",
-        "Drama",
-        "Romance"
+        "Comedy",
+        "Drama"
       ],
       "imdbRating": 7.3,
       "certification": "UA16+",
@@ -12979,13 +13269,13 @@
       "watchUrl": "https://www.zee5.com/movies/details/ayogya-2/0-0-1z51121170",
       "isMustWatch": false,
       "isDailyPick": true,
-      "mood": "Adrenaline Rush",
+      "mood": "Laugh Riot",
       "source": "justwatch",
       "sources": [
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-thudakkam",
@@ -13046,7 +13336,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-ourstickylove",
@@ -13104,7 +13394,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-dc",
@@ -13166,7 +13456,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-yehfitoortera",
@@ -13222,7 +13512,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-sterlingpoint",
@@ -13289,7 +13579,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-unmadham",
@@ -13350,7 +13640,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-azadi501",
@@ -13406,7 +13696,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-spidermanbrandnewday",
@@ -13473,7 +13763,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-baabaablacksheep",
@@ -13530,7 +13820,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-furious",
@@ -13587,7 +13877,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-musafircafe",
@@ -13644,7 +13934,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-adarshbaalvidyalaya",
@@ -13701,7 +13991,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-maxminmeowzaki",
@@ -13754,7 +14044,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-maharajahostel",
@@ -13812,7 +14102,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-bhootambhayyam",
@@ -13869,7 +14159,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-karavali",
@@ -13926,7 +14216,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-chennailovestory",
@@ -13986,7 +14276,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-motorcity",
@@ -14043,7 +14333,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-stuartfailstosavetheuniverse",
@@ -14100,7 +14390,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-jananayagan",
@@ -14113,10 +14403,10 @@
       "primaryLanguage": "Tamil",
       "audioLanguages": [
         "Tamil",
-        "Hindi",
         "Kannada",
         "Malayalam",
-        "Telugu"
+        "Telugu",
+        "Hindi"
       ],
       "hasSubtitles": true,
       "platform": "zee5",
@@ -14152,7 +14442,7 @@
       "poster": "https://images.justwatch.com/poster/340627670/s718/thalapathy-69.jpg",
       "backdrop": "https://images.justwatch.com/backdrop/338403513/s1440/thalapathy-69.jpg",
       "trailerYoutubeId": null,
-      "watchUrl": "https://www.zee5.com/movies/details/jan-neta/0-0-1z51079741",
+      "watchUrl": "https://www.zee5.com/movies/details/jana-nayagan/0-0-1z51027985",
       "isMustWatch": false,
       "isDailyPick": false,
       "mood": "Adrenaline Rush",
@@ -14162,7 +14452,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-ohsukumari",
@@ -14223,7 +14513,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-anbediana",
@@ -14284,7 +14574,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-mistermiddleclass",
@@ -14342,7 +14632,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-varavu",
@@ -14402,7 +14692,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-rideordie",
@@ -14468,7 +14758,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-dhamaal4",
@@ -14524,7 +14814,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-lenin",
@@ -14585,7 +14875,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-pritamandpedro",
@@ -14649,7 +14939,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-alpha",
@@ -14684,7 +14974,7 @@
       ],
       "imdbRating": 3.7,
       "certification": "UA16+",
-      "duration": "2h 21m",
+      "duration": "2h 20m",
       "director": "Shiv Rawail",
       "cast": [
         "Alia Bhatt",
@@ -14706,7 +14996,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-nagabandhamthesecrettreasure",
@@ -14764,7 +15054,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-welcometothejungle",
@@ -14821,62 +15111,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-series-alliance",
-      "tmdbId": 326367,
-      "imdbId": "tt40914930",
-      "justwatchId": "ts538033",
-      "title": "Alliance",
-      "originalTitle": "अलायन्स",
-      "type": "Series",
-      "primaryLanguage": "Hindi",
-      "audioLanguages": [
-        "Hindi"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-06-26",
-      "theatricalReleaseDate": null,
-      "ottReleaseDate": "2026-06-26",
-      "isDateConfirmed": true,
-      "isDirectOtt": true,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "26 Jun 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Reality TV"
-      ],
-      "imdbRating": 7.2,
-      "certification": "A",
-      "duration": "49m",
-      "director": "Tarun Panjwani",
-      "cast": [
-        "Kunal Kemmu",
-        "Daisy Shah",
-        "Niti Taylor",
-        "Nikhil Chinappa",
-        "Mini Mathur"
-      ],
-      "synopsis": "A competitive captive reality show blending high-stakes strategy, economy and psychological warfare. Sixteen celebrities are split into four teams, battling through physical and mental challenges to earn points-the only currency inside a mysterious HQ run by the System. Face the Ace's power, survive weekly votes, and rebuild alliances every reset.",
-      "poster": "https://images.justwatch.com/poster/346692021/s718/the-alliance.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/346697350/s1440/the-alliance.jpg",
-      "trailerYoutubeId": "XvCJ9g-XJgo",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e2041346-01f2-403b-872d-4b18d0c7d82b",
-      "isMustWatch": false,
-      "isDailyPick": true,
-      "mood": "Family Binge",
-      "source": "justwatch",
-      "sources": [
-        "justwatch"
-      ],
-      "lastUpdatedAt": "2026-12-17T03:01:33.777Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-agentkimreactivated",
@@ -14935,7 +15170,62 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
+    },
+    {
+      "id": "ott-series-alliance",
+      "tmdbId": 326367,
+      "imdbId": "tt40914930",
+      "justwatchId": "ts538033",
+      "title": "Alliance",
+      "originalTitle": "अलायन्स",
+      "type": "Series",
+      "primaryLanguage": "Hindi",
+      "audioLanguages": [
+        "Hindi"
+      ],
+      "hasSubtitles": true,
+      "platform": "prime",
+      "platformName": "Prime Video",
+      "releaseDate": "2026-06-26",
+      "theatricalReleaseDate": null,
+      "ottReleaseDate": "2026-06-26",
+      "isDateConfirmed": true,
+      "isDirectOtt": true,
+      "availabilityStatus": "streaming",
+      "releaseDateFormatted": "26 Jun 2026",
+      "timing": "last_month",
+      "statusBadge": "Streaming Now",
+      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
+      "countdownHours": 0,
+      "genre": [
+        "Reality TV"
+      ],
+      "imdbRating": 7.2,
+      "certification": "A",
+      "duration": "49m",
+      "director": "Tarun Panjwani",
+      "cast": [
+        "Kunal Kemmu",
+        "Daisy Shah",
+        "Niti Taylor",
+        "Nikhil Chinappa",
+        "Mini Mathur"
+      ],
+      "synopsis": "A competitive captive reality show blending high-stakes strategy, economy and psychological warfare. Sixteen celebrities are split into four teams, battling through physical and mental challenges to earn points-the only currency inside a mysterious HQ run by the System. Face the Ace's power, survive weekly votes, and rebuild alliances every reset.",
+      "poster": "https://images.justwatch.com/poster/346692021/s718/the-alliance.jpg",
+      "backdrop": "https://images.justwatch.com/backdrop/346697350/s1440/the-alliance.jpg",
+      "trailerYoutubeId": "XvCJ9g-XJgo",
+      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e2041346-01f2-403b-872d-4b18d0c7d82b",
+      "isMustWatch": false,
+      "isDailyPick": true,
+      "mood": "Family Binge",
+      "source": "justwatch",
+      "sources": [
+        "justwatch"
+      ],
+      "lastUpdatedAt": "2026-12-17T03:01:33.777Z",
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-premalaconditionsapply",
@@ -14990,7 +15280,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-17T03:01:33.777Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-supergirl",
@@ -15055,7 +15345,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-deewana",
@@ -15113,7 +15403,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-cocktail2",
@@ -15170,7 +15460,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-balantheboy",
@@ -15231,7 +15521,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-noorusami",
@@ -15288,7 +15578,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-chinnachinnaaasai",
@@ -15348,7 +15638,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-abhogahisaab",
@@ -15405,7 +15695,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-secretofkalinga",
@@ -15463,7 +15753,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-maaintibangaram",
@@ -15522,7 +15812,7 @@
         "existing"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-iwillfindyou",
@@ -15579,7 +15869,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-toystory5",
@@ -15639,7 +15929,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-habeebi",
@@ -15698,7 +15988,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-bharatbhhagyaviddhaata",
@@ -15754,7 +16044,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-governor",
@@ -15810,7 +16100,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-raakh",
@@ -15869,7 +16159,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-mainvaapasaaunga",
@@ -15926,7 +16216,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-disclosureday",
@@ -15988,7 +16278,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-everyyearafter",
@@ -16053,7 +16343,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-brown",
@@ -16110,7 +16400,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-parimalaandco",
@@ -16171,7 +16461,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-tumbadchimanjula",
@@ -16227,7 +16517,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-teachyoualesson",
@@ -16284,7 +16574,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-capefear",
@@ -16345,7 +16635,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-bandar",
@@ -16402,7 +16692,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-haijawanitohishqhonahai",
@@ -16459,7 +16749,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-peddi",
@@ -16516,7 +16806,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-hastinapurkeveer",
@@ -16568,7 +16858,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-notsuitableforwork",
@@ -16624,7 +16914,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-blast",
@@ -16681,7 +16971,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-thegreatgrandsuperheroaliens",
@@ -16740,7 +17030,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-karakkam",
@@ -16800,7 +17090,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-kattalan",
@@ -16861,7 +17151,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-brothersandsisters",
@@ -16922,7 +17212,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-spidernoir",
@@ -16988,7 +17278,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-series-satrangibadlekakhel",
@@ -17045,7 +17335,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-dose",
@@ -17104,7 +17394,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     },
     {
       "id": "ott-movie-ramanikalyanam",
@@ -17159,124 +17449,7 @@
         "justwatch"
       ],
       "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-movie-deoolband2",
-      "tmdbId": 1699574,
-      "imdbId": "tt41389703",
-      "justwatchId": "tm2884252",
-      "title": "Deool Band 2",
-      "originalTitle": "देऊळ बँड 2",
-      "type": "Movie",
-      "primaryLanguage": "Marathi",
-      "audioLanguages": [
-        "Marathi"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-05-21",
-      "theatricalReleaseDate": "2026-05-21",
-      "ottReleaseDate": null,
-      "isDateConfirmed": true,
-      "isDirectOtt": false,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "21 May 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": 7.2,
-      "certification": "U/A 13+",
-      "duration": "3h 2m",
-      "director": "Pravin Tarde",
-      "cast": [
-        "Mohan Joshi",
-        "Snehal Tarde",
-        "Mahesh Manjrekar",
-        "Pravin Tarde",
-        "Prasad Oak"
-      ],
-      "synopsis": "The story follows a farmer who decides to question and test his faith, setting off a journey filled with emotional and life-altering moments. At its core, the narrative centers on a woman who tirelessly struggles for her family, facing hardships with resilience, as her path ultimately leads her to confront the very idea of divine power",
-      "poster": "https://images.justwatch.com/poster/354896291/s718/deool-band-2.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/345752324/s1440/deool-band-2.jpg",
-      "trailerYoutubeId": null,
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1a2caf21-f902-4f33-b86e-cd5096683201",
-      "isMustWatch": false,
-      "isDailyPick": true,
-      "mood": "Laugh Riot",
-      "source": "justwatch",
-      "sources": [
-        "justwatch"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
-    },
-    {
-      "id": "ott-movie-gunche",
-      "tmdbId": 1375646,
-      "imdbId": "tt34385135",
-      "justwatchId": "tm1977332",
-      "title": "Gunche",
-      "originalTitle": "Gunche",
-      "type": "Movie",
-      "primaryLanguage": "Korean",
-      "audioLanguages": [
-        "Korean",
-        "English",
-        "Hindi",
-        "Tamil",
-        "Telugu"
-      ],
-      "hasSubtitles": true,
-      "platform": "prime",
-      "platformName": "Prime Video",
-      "releaseDate": "2026-05-21",
-      "theatricalReleaseDate": "2026-05-21",
-      "ottReleaseDate": null,
-      "isDateConfirmed": true,
-      "isDirectOtt": false,
-      "availabilityStatus": "streaming",
-      "releaseDateFormatted": "21 May 2026",
-      "timing": "last_month",
-      "statusBadge": "Streaming Now",
-      "badgeColor": "bg-teal-500/20 text-teal-300 border-teal-500/30",
-      "countdownHours": 0,
-      "genre": [
-        "Action & Adventure",
-        "Crime",
-        "Fantasy"
-      ],
-      "imdbRating": 6.5,
-      "certification": "A",
-      "duration": "2h 3m",
-      "director": "Yeon Sang-ho",
-      "cast": [
-        "Gianna Jun",
-        "Koo Kyo-hwan",
-        "Ji Chang-wook",
-        "Shin Hyun-been",
-        "Kim Shin-rock"
-      ],
-      "synopsis": "Professor Se Jeong attends a biotech conference, only to witness it spiral into catastrophe when a rapidly mutating virus is unleashed. As the outbreak spreads and the infected begin to transform, authorities seal off the entire facility.",
-      "poster": "https://images.justwatch.com/poster/345573063/s718/colony.jpg",
-      "backdrop": "https://images.justwatch.com/backdrop/344313303/s1440/colony.jpg",
-      "trailerYoutubeId": "Nfzlxhye4yY",
-      "watchUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3c1f5309-fd7a-4c32-89f3-f60f5a2f4694",
-      "isMustWatch": false,
-      "isDailyPick": false,
-      "mood": "Adrenaline Rush",
-      "source": "justwatch",
-      "sources": [
-        "justwatch"
-      ],
-      "lastUpdatedAt": "2026-12-15T10:22:46.974Z",
-      "lastVerifiedAt": "2026-12-17T03:01:33.777Z"
+      "lastVerifiedAt": "2026-12-18T03:01:40.126Z"
     }
   ]
 }
